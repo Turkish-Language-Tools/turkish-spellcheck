@@ -1,4 +1,4 @@
-# turkish-spellcheck
+# Turkish Spellcheck
 
 Turkish Hunspell spellcheck dictionary (`tr_TR.aff`, `tr_TR.dic`) built deterministically on top of [`tdd-ai/hunspell-tr`](https://github.com/tdd-ai/hunspell-tr), with TDK 2023+ alignment, circumflex support, acronyms, apostrophe suffixes, typo guards, and supplementary Zemberek lexicons.
 
