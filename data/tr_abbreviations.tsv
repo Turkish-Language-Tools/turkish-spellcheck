@@ -1,0 +1,89 @@
+# Standard Turkish prose, reference, and SI/unit abbreviations (added with NOSUGGEST;
+# case-sensitive SI symbols also get KEEPCASE).
+# Format: token<TAB>flags<TAB>note
+#   flags: nosuggest | keepcase_nosuggest
+vb	nosuggest	ve benzeri
+vs	nosuggest	vesaire
+vd	nosuggest	ve diğerleri
+bkz	nosuggest	bakınız
+örn	nosuggest	örneğin
+yy	nosuggest	yüzyıl
+sf	nosuggest	sayfa
+sh	nosuggest	sayfa
+sy	nosuggest	sayı
+bs	nosuggest	baskı
+böl	nosuggest	bölüm
+md	nosuggest	madde
+akt	nosuggest	aktaran
+çiz	nosuggest	çizen
+şek	nosuggest	şekil
+tbl	nosuggest	tablo
+ed	nosuggest	editör
+doç	nosuggest	doçent
+yb	nosuggest	yarbay
+yüzb	nosuggest	yüzbaşı
+bşk	nosuggest	başkan
+dk	nosuggest	dakika
+sn	nosuggest	saniye
+sa	nosuggest	saat
+san	nosuggest	saniye
+gr	nosuggest	gram
+kg	nosuggest	kilogram
+mg	nosuggest	miligram
+µg	keepcase_nosuggest	mikrogram
+km	nosuggest	kilometre
+cm	nosuggest	santimetre
+mm	nosuggest	milimetre
+µm	keepcase_nosuggest	mikrometre
+nm	nosuggest	nanometre
+lt	nosuggest	litre
+ml	nosuggest	mililitre
+cl	nosuggest	santilitre
+dl	nosuggest	desilitre
+mL	keepcase_nosuggest	mililitre (SI)
+cL	keepcase_nosuggest	santilitre (SI)
+dL	keepcase_nosuggest	desilitre (SI)
+ms	nosuggest	milisaniye
+µs	keepcase_nosuggest	mikrosaniye
+ns	nosuggest	nanosaniye
+Hz	keepcase_nosuggest	hertz
+kHz	keepcase_nosuggest	kilohertz
+MHz	keepcase_nosuggest	megahertz
+GHz	keepcase_nosuggest	gigahertz
+kW	keepcase_nosuggest	kilowatt
+MW	keepcase_nosuggest	megawatt
+GW	keepcase_nosuggest	gigawatt
+kWh	keepcase_nosuggest	kilowatt-saat
+kcal	nosuggest	kilokalori
+cal	nosuggest	kalori
+mV	keepcase_nosuggest	milivolt
+kV	keepcase_nosuggest	kilovolt
+mA	keepcase_nosuggest	miliamper
+kJ	keepcase_nosuggest	kilojoule
+MJ	keepcase_nosuggest	megajoule
+kN	keepcase_nosuggest	kilonewton
+Pa	keepcase_nosuggest	paskal
+kPa	keepcase_nosuggest	kilopaskal
+MPa	keepcase_nosuggest	megapaskal
+hPa	keepcase_nosuggest	hektopaskal
+dB	keepcase_nosuggest	desibel
+bps	nosuggest	bit/saniye
+kbps	nosuggest	kilobit/saniye
+Mbps	keepcase_nosuggest	megabit/saniye
+Gbps	keepcase_nosuggest	gigabit/saniye
+KB	keepcase_nosuggest	kilobayt
+MB	keepcase_nosuggest	megabayt
+GB	keepcase_nosuggest	gigabayt
+TB	keepcase_nosuggest	terabayt
+PB	keepcase_nosuggest	petabayt
+KiB	keepcase_nosuggest	kibibayt
+MiB	keepcase_nosuggest	mebibayt
+GiB	keepcase_nosuggest	gibibayt
+TiB	keepcase_nosuggest	tebibayt
+mol	nosuggest	mol
+lx	nosuggest	lüks
+lm	nosuggest	lümen
+kr	nosuggest	kuruş
+tl	nosuggest	Türk lirası
+TL	keepcase_nosuggest	Türk lirası
+faks	nosuggest	faks

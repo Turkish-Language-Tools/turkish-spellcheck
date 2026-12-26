@@ -174,6 +174,9 @@ def main():
         "Doğubayazıt", "Hakkâri", "Isparta", "Iğdır",
         # Acronyms
         "TBMM", "TDK", "TÜBİTAK", "YÖK", "UNESCO", "KVKK", "İTÜ", "ODTÜ", "HTTP", "JSON", "PDF",
+        # Prose, reference & unit abbreviations
+        "vb", "vs", "vd", "bkz", "örn", "yy", "sf", "dk", "sn", "sa", "san",
+        "kg", "km", "cm", "mm", "mg", "lt", "ml", "mL", "kWh", "MHz", "GHz", "Hz", "dB", "MB", "GB", "TB", "TL", "kr",
         # Standalone apostrophe-suffix fragments
         "nın", "ın", "daki", "dakiler", "yla", "yle", "ydı", "ydi",
         "ymış", "ymiş", "ysa", "yse", "lılar", "liler", "lular", "lüler",

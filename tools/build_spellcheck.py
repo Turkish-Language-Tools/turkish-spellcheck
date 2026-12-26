@@ -414,6 +414,23 @@ def main():
             if not existed:
                 added_proper += 1
 
+    # 2b. Standard Turkish & SI/unit abbreviations (NOSUGGEST; optional KEEPCASE).
+    abbr_path = args.data_dir / "tr_abbreviations.tsv"
+    added_abbr = 0
+    if abbr_path.exists():
+        for row in load_tsv_pairs(abbr_path):
+            tok = row[0]
+            mode = row[1] if len(row) > 1 else "nosuggest"
+            if mode == "keepcase_nosuggest":
+                existed = tok in roots
+                add_flag(roots_order, roots, tok, FLAG_KEEPCASE)
+                add_flag(roots_order, roots, tok, FLAG_NOSUGGEST)
+                if not existed:
+                    added_abbr += 1
+            elif not tdd_has_word(tok, roots, sfx_map):
+                add_flag(roots_order, roots, tok, FLAG_NOSUGGEST)
+                added_abbr += 1
+
     # 3. Missing standalone apostrophe-suffix fragments (NOSUGGEST only when absent from TDD).
     ap_suffixes = load_word_list(args.data_dir / "tr_apostrophe_suffixes.txt")
     added_ap = 0
@@ -488,7 +505,7 @@ def main():
 
     print(
         f"Built {args.out_dic} ({len(roots_order):,} entries, base={base_count:,}, "
-        f"+{added_circ} circ/core, +{added_tdk} tdk2023, +{added_acr} acronyms, "
+        f"+{added_circ} circ/core, +{added_tdk} tdk2023, +{added_acr} acronyms, +{added_abbr} abbrs, "
         f"+{added_proper} zemberek-proper, +{added_ap} apostrophe-suffixes, "
         f"{len(nosuggest_words)} nosuggest, {len(forbidden_words)} forbidden, "
         f"{synced_count} tdk_sync rules)"
