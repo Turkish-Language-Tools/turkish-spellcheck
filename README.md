@@ -1,1 +1,32 @@
 # turkish-spellcheck
+
+Turkish Hunspell spellcheck dictionary (`tr_TR.aff`, `tr_TR.dic`) built deterministically on top of [`tdd-ai/hunspell-tr`](https://github.com/tdd-ai/hunspell-tr), with TDK 2023+ alignment, circumflex support, acronyms, apostrophe suffixes, typo guards, and supplementary Zemberek lexicons.
+
+## Layout
+
+```text
+.
+├── tr_TR.aff                # Built Hunspell affix file
+├── tr_TR.dic                # Built Hunspell dictionary file
+├── README_tr_TR.txt         # Dictionary credits & license notice
+├── data/                    # Curated word banks, REP/TDK sync rules, proper nouns
+├── tools/                   # Deterministic builder, tests, benchmark, Zemberek importer
+├── upstream/hunspell-tr/    # Unmodified tdd-ai/hunspell-tr snapshot
+├── Makefile
+└── LICENSE.md               # MPL-2.0
+```
+
+## Build & Test
+
+```sh
+make build   # Rebuild tr_TR.aff and tr_TR.dic from upstream/hunspell-tr + data/
+make test    # Run structural and linguistic regression tests
+make bench   # Audit dictionaries and run trspell-10 benchmark (if hunspell CLI is installed)
+```
+
+> **Note:** `data/tdk_sync.tsv` is the canonical single source of truth for post-2023 TDK forms shared with `turkish-thesaurus`. Keep both repositories in sync whenever updating TDK entries.
+
+## Licensing
+
+- This repository, its build scripts, and `tr_TR.aff` / `tr_TR.dic` (derived from `tdd-ai/hunspell-tr`): **Mozilla Public License v2.0 (MPL-2.0)** — see [LICENSE.md](LICENSE.md).
+- Supplementary Zemberek word banks (`data/tr_circumflex_zemberek.tsv`, `data/tr_zemberek_core.tsv`, `data/tr_zemberek_proper.txt`) extracted from [`ahmetaa/zemberek-nlp`](https://github.com/ahmetaa/zemberek-nlp): **Apache License 2.0**.

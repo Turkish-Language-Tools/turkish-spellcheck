@@ -1,0 +1,2 @@
+# Non-preferred forms kept accepted with NOSUGGEST (60098) — currently empty because
+# post-2023 TDK policy strictly enforces replacements via data/tdk_sync.tsv.

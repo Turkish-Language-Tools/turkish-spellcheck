@@ -1,0 +1,104 @@
+# Verified Turkish & international acronyms / abbreviations (added with KEEPCASE).
+# Format: token<TAB>note
+# Note: Only unambiguous uppercase acronyms/abbreviations so lowercase typos stay flagged.
+AB	Avrupa Birliği
+ABD	Amerika Birleşik Devletleri
+AFAD	Afet ve Acil Durum Yönetimi Başkanlığı
+AİHM	Avrupa İnsan Hakları Mahkemesi
+AKM	Atatürk Kültür Merkezi
+API	Application Programming Interface
+ASELSAN	Askerî Elektronik Sanayi
+AYM	Anayasa Mahkemesi
+BDDK	Bankacılık Düzenleme ve Denetleme Kurumu
+BİST	Borsa İstanbul
+BM	Birleşmiş Milletler
+BOTAŞ	Boru Hatları ile Petrol Taşıma A.Ş.
+BTK	Bilgi Teknolojileri ve İletişim Kurumu
+CERN	European Organization for Nuclear Research
+CMK	Ceza Muhakemesi Kanunu
+CPU	Central Processing Unit
+CSS	Cascading Style Sheets
+ÇED	Çevresel Etki Değerlendirmesi
+DDK	Devlet Denetleme Kurulu
+DNS	Domain Name System
+DPT	Devlet Planlama Teşkilatı
+EPDK	Enerji Piyasası Düzenleme Kurumu
+ESA	European Space Agency
+EU	European Union
+GB	Gigabyte
+GİB	Gelir İdaresi Başkanlığı
+GPS	Global Positioning System
+GPU	Graphics Processing Unit
+GSYİH	Gayrisafi Yurt İçi Hasıla
+HMK	Hukuk Muhakemeleri Kanunu
+HSK	Hâkimler ve Savcılar Kurulu
+HTML	HyperText Markup Language
+HTTP	Hypertext Transfer Protocol
+HTTPS	HTTP Secure
+IBAN	International Bank Account Number
+IEEE	Institute of Electrical and Electronics Engineers
+IMF	International Monetary Fund
+ISO	International Organization for Standardization
+İSKİ	İstanbul Su ve Kanalizasyon İdaresi
+İTÜ	İstanbul Teknik Üniversitesi
+JSON	JavaScript Object Notation
+KDV	Katma Değer Vergisi
+KGM	Karayolları Genel Müdürlüğü
+KİK	Kamu İhale Kurumu
+KİT	Kamu İktisadi Teşebbüsü
+KPSS	Kamu Personeli Seçme Sınavı
+KVKK	Kişisel Verilerin Korunması Kanunu
+MB	Megabyte
+MEB	Millî Eğitim Bakanlığı
+MİT	Millî İstihbarat Teşkilatı
+NASA	National Aeronautics and Space Administration
+NATO	North Atlantic Treaty Organization
+ODTÜ	Orta Doğu Teknik Üniversitesi
+OECD	Organisation for Economic Co-operation and Development
+OS	Operating System
+ÖSYM	Ölçme, Seçme ve Yerleştirme Merkezi
+ÖTV	Özel Tüketim Vergisi
+PDF	Portable Document Format
+PTT	Posta ve Telgraf Teşkilatı
+RAM	Random Access Memory
+RTÜK	Radyo ve Televizyon Üst Kurulu
+SGK	Sosyal Güvenlik Kurumu
+SPK	Sermaye Piyasası Kurulu
+SQL	Structured Query Language
+SSD	Solid-State Drive
+SSH	Secure Shell
+SSL	Secure Sockets Layer
+TB	Terabyte
+TBK	Türk Borçlar Kanunu
+TBMM	Türkiye Büyük Millet Meclisi
+TC	Türkiye Cumhuriyeti
+TCDD	Türkiye Cumhuriyeti Devlet Demiryolları
+TCK	Türk Ceza Kanunu
+TCMB	Türkiye Cumhuriyet Merkez Bankası
+TDK	Türk Dil Kurumu
+TFF	Türkiye Futbol Federasyonu
+THY	Türk Hava Yolları
+TLS	Transport Layer Security
+TMK	Türk Medeni Kanunu
+TMSF	Tasarruf Mevduatı Sigorta Fonu
+TOBB	Türkiye Odalar ve Borsalar Birliği
+TOKİ	Toplu Konut İdaresi Başkanlığı
+TRT	Türkiye Radyo ve Televizyon Kurumu
+TSK	Türk Silahlı Kuvvetleri
+TTK	Türk Ticaret Kanunu
+TSE	Türk Standardları Enstitüsü
+TÜBİTAK	Türkiye Bilimsel ve Teknolojik Araştırma Kurumu
+TÜİK	Türkiye İstatistik Kurumu
+TÜRSAB	Türkiye Seyahat Acentaları Birliği
+UN	United Nations
+UNESCO	United Nations Educational, Scientific and Cultural Organization
+UNICEF	United Nations Children's Fund
+URL	Uniform Resource Locator
+USB	Universal Serial Bus
+UTF	Unicode Transformation Format
+VPN	Virtual Private Network
+WHO	World Health Organization
+XML	Extensible Markup Language
+YÖK	Yükseköğretim Kurulu
+YSK	Yüksek Seçim Kurulu
+YTB	Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı

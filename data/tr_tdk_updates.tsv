@@ -1,0 +1,9 @@
+# TDK 2023+ (12th edition Türkçe Sözlük) updates and core Turkish additions.
+# Format: word<TAB>class<TAB>note
+ünvan	noun_a	TDK 2023: replaced unvan
+kayyım	noun_a	TDK 2023: replaced kayyum
+yakantop	noun_u	TDK 2023: merged from yakan top
+Doğubayazıt	keepcase	TDK 2023: replaced Doğubeyazıt
+Hakkâri	keepcase	Turkish province missing in TDD (circumflex â)
+Isparta	keepcase	Turkish province missing in TDD
+Iğdır	keepcase	Turkish province missing in TDD

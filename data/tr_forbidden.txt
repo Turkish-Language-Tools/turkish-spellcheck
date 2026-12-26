@@ -1,0 +1,5 @@
+# Unambiguous typo leaks currently accepted by tdd-ai/hunspell-tr.
+# Added with FORBIDDENWORD flag (60099) so prefix-trie stems stay untouched.
+yada
+tükçe
+deyil

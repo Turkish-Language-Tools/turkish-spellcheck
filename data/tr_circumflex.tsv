@@ -1,0 +1,139 @@
+# Curated TDK-aligned Turkish circumflex (düzeltme işareti: â, î, û) words.
+# Format: word<TAB>class<TAB>note
+#
+# Classes (defined in tools/build_spellcheck.py with exact vowel/consonant harmony):
+#   invar      : invariable word (no suffixes)
+#   noun_a     : back-rounded-free consonant-ending noun/adj (kâr, dükkân, mekân, imkân, rüzgâr, ...)
+#   noun_a_t   : back noun ending in t -> d softening (kâğıt -> kâğıdı)
+#   noun_e     : front unrounded consonant-ending noun/adj (âlem, hâkim, âciz, âlim, ...)
+#   noun_e_p   : front unrounded noun ending in p -> b softening (kâtip -> kâtibi)
+#   noun_e_k   : back/front-ending vowel 'e' (hikâye, şahane-like)
+#   noun_av    : back vowel-ending (zekâ, gıda-like -> zekâsı)
+#   noun_u     : back rounded consonant-ending (mahkûm, sükût, meşgûl?)
+#   nispet_i   : nispet -î adjective (millî, resmî, dinî, ...)
+#   verb_ar    : special front/back-a words like kâr
+# Includes both current TDK circumflexes and retained older Ottoman/literary forms.
+hâlâ	invar	TDK: still/yet (distinct from hala = aunt)
+âdeta	invar	TDK: as if / virtually
+binaenaleyh	invar	TDK: therefore
+derhâl	invar	TDK: immediately
+bilhassa	invar	TDK: especially
+elân	invar	TDK: still/at present
+kâr	noun_a	TDK: profit (distinct from kar = snow)
+dükkân	noun_a	TDK: shop
+mekân	noun_a	TDK: place/venue
+imkân	noun_a	TDK: possibility/opportunity
+rüzgâr	noun_a	TDK: wind
+bekâr	noun_a	TDK: single/unmarried
+kâbus	noun_a	TDK: nightmare
+kâfir	noun_e	TDK: infidel/disbeliever
+kâhin	noun_e	TDK: oracle/seer
+kâinat	noun_a	TDK: universe (invar/noun_a)
+kâkül	noun_e_u	TDK: bangs/fringe (rounded front)
+kâmil	noun_e	TDK: mature/perfect
+kâtip	noun_e_p	TDK: clerk/scribe (kâtibi)
+kâğıt	noun_a_t	TDK: paper (kâğıdı)
+kâse	noun_e_v	TDK: bowl
+âlem	noun_e	TDK: world/realm (distinct from alem = emblem)
+âdet	noun_e	TDK: custom/tradition (distinct from adet = count)
+âlim	noun_e	TDK: scholar
+âmir	noun_e	TDK: superior/chief
+âşık	noun_a_k	TDK: lover/minstrel (âşığı)
+âciz	noun_e	TDK: helpless/unable
+âfet	noun_e	TDK: disaster
+âlemdar	noun_a	TDK: standard-bearer
+âsâr	noun_a	TDK: works/monuments
+yâr	noun_a	TDK: beloved (distinct from yar = cliff)
+yâd	noun_a	TDK: remembrance
+yâren	noun_e	TDK: close friend
+hikâye	noun_e_v	TDK: story
+şikâyet	noun_e	TDK: complaint
+inkâr	noun_a	TDK: denial
+efkâr	noun_a	TDK: sorrow/thoughts
+tezgâh	noun_a	TDK: workbench/counter
+güzergâh	noun_a	TDK: route
+ikametgâh	noun_a	TDK: residence
+günahkâr	noun_a	TDK: sinful
+fedakâr	noun_a	TDK: self-sacrificing
+sahtekâr	noun_a	TDK: fraudulent/cheat
+sanatkâr	noun_a	TDK: artist/craftsman
+bestekâr	noun_a	TDK: composer
+mükâfat	noun_a	TDK: reward
+tekâmül	noun_e_u	TDK: evolution/maturation
+hâkim	noun_e	TDK: judge (distinct from hakim = wise)
+hâl	noun_e	TDK: state/condition (hâli)
+hâkimiyet	noun_e	TDK: sovereignty
+hâlihazır	noun_a	TDK: present/current
+hâlihazırda	invar	TDK: currently
+hâlbuki	invar	TDK: whereas (variant alongside halbuki)
+herhâlde	invar	TDK: probably/certainly
+zekâ	noun_av	TDK: intelligence
+zekât	noun_a	TDK: alms (religious)
+selâ	noun_av	Ottoman/literary circumflex form (retained)
+mânâ	noun_av	Ottoman/literary circumflex form (retained)
+lâkap	noun_a_p	Ottoman/literary circumflex form (retained)
+lâkin	invar	Ottoman/literary circumflex form (retained)
+lâzım	noun_a	TDK: necessary (keeps circumflex)
+mahkûm	noun_u	TDK: convict/doomed
+sükût	noun_u	TDK: silence
+sükûn	noun_u	TDK: calm/tranquility
+sükûnet	noun_e	TDK: serenity
+hükûmet	noun_e	TDK: government (keeps circumflex)
+mezkûr	noun_u	TDK: aforementioned
+şükûfe	noun_e_v	TDK: blossom (literary)
+şûra	noun_av	TDK: council
+gûya	invar	TDK: supposedly
+millî	nispet_i	TDK: national
+resmî	nispet_i	TDK: official
+dinî	nispet_i	TDK: religious
+ilmî	nispet_i	TDK: scientific/scholarly
+siyasî	nispet_i	TDK: political
+tarihî	nispet_i	TDK: historical
+edebî	nispet_i	TDK: literary
+fikrî	nispet_i	TDK: intellectual
+askerî	nispet_i	TDK: military
+idarî	nispet_i	TDK: administrative
+malî	nispet_i	TDK: financial
+ticarî	nispet_i	TDK: commercial
+ahlakî	nispet_i	TDK: moral/ethical
+hukukî	nispet_i	TDK: legal
+zihnî	nispet_i	TDK: mental
+fennî	nispet_i	TDK: technical/scientific
+şahsî	nispet_i	TDK: personal
+ailevî	nispet_i	TDK: familial
+ebedî	nispet_i	TDK: eternal
+beşerî	nispet_i	TDK: human
+coğrafî	nispet_i	TDK: geographical
+felsefî	nispet_i	TDK: philosophical
+sanayî	nispet_i	Ottoman/literary circumflex form (retained)
+tıbbî	nispet_i	TDK: medical
+vicdanî	nispet_i	TDK: conscientious
+mahallî	nispet_i	TDK: local
+maddî	nispet_i	Ottoman/literary circumflex form (retained)
+manevî	nispet_i	TDK: spiritual/moral
+dahilî	nispet_i	TDK: internal
+haricî	nispet_i	TDK: external
+insanî	nispet_i	TDK: humane/human
+hayatî	nispet_i	TDK: vital
+ciddî	nispet_i	Ottoman/literary circumflex form (retained)
+küllî	nispet_i	TDK: total/complete
+cüzî	nispet_i	TDK: minor/partial
+tabiî	nispet_i	TDK: natural
+iktisadî	nispet_i	TDK: economic
+içtimaî	nispet_i	TDK: social
+mimarî	nispet_i	TDK: architectural
+sınaî	nispet_i	TDK: industrial
+ziraî	nispet_i	TDK: agricultural
+adlî	nispet_i	TDK: judicial
+malûm	noun_u	TDK: known
+malûmat	noun_a	TDK: information
+dâhil	noun_e	TDK: included
+dâhilen	invar	TDK: internally
+dâhi	nispet_i	TDK: genius
+hâriç	noun_e_c	TDK: outside/excluding (hârici)
+hâricen	invar	TDK: externally
+lânet	noun_e	Ottoman/literary circumflex form (retained)
+vâris	noun_e	TDK: heir
+vâkıf	noun_a	TDK: knowledgeable/aware
+zâhirî	nispet_i	TDK: apparent
+zât	noun_a	TDK: person/gentleman
