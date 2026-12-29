@@ -174,6 +174,7 @@ def main():
         "Doğubayazıt", "Hakkâri", "Isparta", "Iğdır",
         # Acronyms
         "TBMM", "TDK", "TÜBİTAK", "YÖK", "UNESCO", "KVKK", "İTÜ", "ODTÜ", "HTTP", "JSON", "PDF",
+        "DVD", "LCD", "LED", "SMS", "DNA", "PVC",
         # Roman numerals (canonical I–MMMCMXCIX)
         "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X",
         "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX",
@@ -198,6 +199,7 @@ def main():
         "nın", "ın", "daki", "dakiler", "yla", "yle", "ydı", "ydi",
         "ymış", "ymiş", "ysa", "yse", "lılar", "liler", "lular", "lüler",
         "sünüz", "yız", "yiz", "lar", "ler",
+        "nci", "ncı", "ncu", "ncü", "inci", "ıncı", "uncu", "üncü", "üncüsü", "ncide",
     ]
     missing = [w for w in must_accept if not expands_word(w, roots, sfx)]
     assert not missing, f"Expected words NOT accepted: {missing}"
