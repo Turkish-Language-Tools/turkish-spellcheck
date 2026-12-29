@@ -428,6 +428,17 @@ def main():
             if not existed:
                 added_proper += 1
 
+    # 2a. Turkish given names dictionary (KEEPCASE only so typos get name suggestions).
+    names_path = args.data_dir / "tr_names.tsv"
+    added_names = 0
+    if names_path.exists():
+        for row in load_tsv_pairs(names_path):
+            tok = row[0]
+            existed = tok in roots
+            add_flag(roots_order, roots, tok, FLAG_KEEPCASE)
+            if not existed:
+                added_names += 1
+
     # 2b. Standard Turkish & SI/unit abbreviations (NOSUGGEST; optional KEEPCASE).
     abbr_path = args.data_dir / "tr_abbreviations.tsv"
     added_abbr = 0
@@ -530,7 +541,7 @@ def main():
     print(
         f"Built {args.out_dic} ({len(roots_order):,} entries, base={base_count:,}, "
         f"+{added_circ} circ/core, +{added_tdk} tdk2023, +{added_acr} acronyms, +{added_abbr} abbrs, +{added_roman} roman, "
-        f"+{added_proper} zemberek-proper, +{added_ap} apostrophe-suffixes, "
+        f"+{added_proper} zemberek-proper, +{added_names} names, +{added_ap} apostrophe-suffixes, "
         f"{len(nosuggest_words)} nosuggest, {len(forbidden_words)} forbidden, "
         f"{synced_count} tdk_sync rules)"
     )

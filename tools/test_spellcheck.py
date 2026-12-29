@@ -178,6 +178,14 @@ def main():
         "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X",
         "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX",
         "XXI", "XXIV", "XXX", "XL", "L", "LX", "XC", "C", "CD", "D", "CM", "M", "MCMXXIII", "MMXXVI",
+        # Turkish given names (archaic, modern, contemporary & Öz Türkçe; boys, girls & unisex)
+        "Abdülhamit", "Abdülmecit", "Mübeccel", "Şükriye", "Taceddin", "Alaeddin", "Zübeyde", "Nebahat",
+        "Ahmet", "Mehmet", "Mustafa", "Ali", "Hüseyin", "İbrahim", "İsmail", "Ömer", "Yusuf", "Eymen",
+        "Fatma", "Ayşe", "Emine", "Hatice", "Zeynep", "Elif", "Defne", "Asya", "Ecrin", "Azra", "Nehir",
+        "Alya", "Mila", "Alin", "Aden", "Aren", "Atlas", "Karan", "Mirza", "Pars", "Lavin", "Efnan", "Elya",
+        "Göktuğ", "Alparslan", "Metehan", "Uras", "Poyraz", "Rüzgâr", "Balkın", "Çağıl", "Çağın",
+        "Kürşat", "Oğuzhan", "Aybüke", "Tomris", "Umay", "İlbay", "Aykız", "Gülbike", "Bengisu", "Bumin",
+        "İstemi", "Kültigin", "İlteriş", "Tuğrul", "Tuğçe", "Tuğba", "Ertuğrul", "Börteçine", "Alptekin",
         # Prose, reference & unit abbreviations
         "vb", "vs", "vd", "bkz", "örn", "yy", "sf", "dk", "sn", "sa", "san",
         "kg", "km", "cm", "mm", "mg", "lt", "ml", "mL", "B", "kB", "MB", "GB", "TB", "PB",
@@ -198,13 +206,17 @@ def main():
     for old_w in ("unvan", "kayyum", "doğubeyazıt", "herhalde", "makina", "yeşilzeytin", "yeşilbiber", "yeşilsoğan", "hasıraltı", "akzambak", "pilili", "Yürük"):
         assert old_w in roots and FLAG_FORBIDDEN in roots[old_w], f"Pre-2023 form {old_w!r} missing FORBIDDENWORD"
 
-    # Verify KEEPCASE on acronyms, proper nouns, and case-sensitive SI/IEC units
+    # Verify KEEPCASE on acronyms, proper nouns, names, and case-sensitive SI/IEC units
     for w in (
         "TBMM", "TDK", "TÜBİTAK", "YÖK", "UNESCO", "Doğubayazıt", "Hakkâri", "Isparta", "Iğdır",
         "kB", "PiB", "Kib", "THz", "PHz", "kV", "TV", "W", "PW", "kWsa", "PWsa", "kA", "PA", "RPM", "dBm",
         "I", "II", "III", "IV", "IX", "XIV", "XVIII", "XXI", "XL", "XC", "CD", "CM", "MMXXVI",
+        "Ahmet", "Mehmet", "Ayşe", "Zeynep", "Abdülhamit", "Tomris", "Alya", "Göktuğ", "Kürşat",
     ):
         assert w in roots and FLAG_KEEPCASE in roots[w], f"{w} missing KEEPCASE"
+    # Verify corrupted appendix spellings were excluded
+    for bad_nm in ("Çağil", "Çağin", "Kayyum"):
+        assert bad_nm not in roots, f"Bad/outdated name {bad_nm!r} should not be in roots"
     # Verify non-canonical Roman numeral is not added
     for bad_rn in ("IIII", "VV", "XXXX", "LL", "CCCC", "DD", "İİ", "İV", "XVİİİ"):
         assert bad_rn not in roots, f"Invalid Roman numeral {bad_rn!r} should not be in roots"
