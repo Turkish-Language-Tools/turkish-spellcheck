@@ -176,7 +176,12 @@ def main():
         "TBMM", "TDK", "TÜBİTAK", "YÖK", "UNESCO", "KVKK", "İTÜ", "ODTÜ", "HTTP", "JSON", "PDF",
         # Prose, reference & unit abbreviations
         "vb", "vs", "vd", "bkz", "örn", "yy", "sf", "dk", "sn", "sa", "san",
-        "kg", "km", "cm", "mm", "mg", "lt", "ml", "mL", "kWh", "MHz", "GHz", "Hz", "dB", "MB", "GB", "TB", "TL", "kr",
+        "kg", "km", "cm", "mm", "mg", "lt", "ml", "mL", "B", "kB", "MB", "GB", "TB", "PB",
+        "KiB", "MiB", "GiB", "TiB", "PiB", "kb", "Mb", "Gb", "Tb", "Pb",
+        "Kib", "Mib", "Gib", "Tib", "Pib", "Hz", "kHz", "MHz", "GHz", "THz", "PHz",
+        "V", "kV", "MV", "GV", "TV", "PV", "W", "kW", "MW", "GW", "TW", "PW",
+        "Wsa", "kWsa", "MWsa", "GWsa", "TWsa", "PWsa", "A", "kA", "MA", "GA", "TA", "PA",
+        "RPM", "dB", "dBm", "TL", "kr",
         # Standalone apostrophe-suffix fragments
         "nın", "ın", "daki", "dakiler", "yla", "yle", "ydı", "ydi",
         "ymış", "ymiş", "ysa", "yse", "lılar", "liler", "lular", "lüler",
@@ -189,9 +194,16 @@ def main():
     for old_w in ("unvan", "kayyum", "doğubeyazıt", "herhalde", "makina", "yeşilzeytin", "yeşilbiber", "yeşilsoğan", "hasıraltı", "akzambak", "pilili", "Yürük"):
         assert old_w in roots and FLAG_FORBIDDEN in roots[old_w], f"Pre-2023 form {old_w!r} missing FORBIDDENWORD"
 
-    # Verify KEEPCASE on acronyms and proper nouns
-    for w in ("TBMM", "TDK", "TÜBİTAK", "YÖK", "UNESCO", "Doğubayazıt", "Hakkâri", "Isparta", "Iğdır"):
+    # Verify KEEPCASE on acronyms, proper nouns, and case-sensitive SI/IEC units
+    for w in (
+        "TBMM", "TDK", "TÜBİTAK", "YÖK", "UNESCO", "Doğubayazıt", "Hakkâri", "Isparta", "Iğdır",
+        "kB", "PiB", "Kib", "THz", "PHz", "kV", "TV", "W", "PW", "kWsa", "PWsa", "kA", "PA", "RPM", "dBm",
+    ):
         assert w in roots and FLAG_KEEPCASE in roots[w], f"{w} missing KEEPCASE"
+
+    # Verify English-only unit variants were not added to the dictionary
+    for eng_u in ("kWh", "bps", "kbps", "Mbps", "Gbps", "KB"):
+        assert eng_u not in roots, f"English/non-SI unit {eng_u!r} should not be in roots"
 
     # Verify FORBIDDENWORD on unambiguous typo leaks
     for w in ("yada", "tükçe", "deyil"):
