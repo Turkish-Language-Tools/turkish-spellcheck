@@ -193,6 +193,20 @@ MAP_GROUPS = [
 BREAK_PATTERNS = ["-", "^-", "-$", "–", "—", "'", "\u2019"]
 
 
+def _int_to_roman(n):
+    vals = (
+        (1000, "M"), (900, "CM"), (500, "D"), (400, "CD"),
+        (100, "C"), (90, "XC"), (50, "L"), (40, "XL"),
+        (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I"),
+    )
+    out = []
+    for v, sym in vals:
+        c, n = divmod(n, v)
+        if c:
+            out.append(sym * c)
+    return "".join(out)
+
+
 def load_tsv_pairs(path):
     rows = []
     with open(path, encoding="utf-8") as f:
@@ -431,6 +445,16 @@ def main():
                 add_flag(roots_order, roots, tok, FLAG_NOSUGGEST)
                 added_abbr += 1
 
+    # 2c. Canonical Roman numerals I–MMMCMXCIX (KEEPCASE + NOSUGGEST).
+    added_roman = 0
+    for n in range(1, 4000):
+        rn = _int_to_roman(n)
+        existed = rn in roots
+        add_flag(roots_order, roots, rn, FLAG_KEEPCASE)
+        add_flag(roots_order, roots, rn, FLAG_NOSUGGEST)
+        if not existed:
+            added_roman += 1
+
     # 3. Missing standalone apostrophe-suffix fragments (NOSUGGEST only when absent from TDD).
     ap_suffixes = load_word_list(args.data_dir / "tr_apostrophe_suffixes.txt")
     added_ap = 0
@@ -505,7 +529,7 @@ def main():
 
     print(
         f"Built {args.out_dic} ({len(roots_order):,} entries, base={base_count:,}, "
-        f"+{added_circ} circ/core, +{added_tdk} tdk2023, +{added_acr} acronyms, +{added_abbr} abbrs, "
+        f"+{added_circ} circ/core, +{added_tdk} tdk2023, +{added_acr} acronyms, +{added_abbr} abbrs, +{added_roman} roman, "
         f"+{added_proper} zemberek-proper, +{added_ap} apostrophe-suffixes, "
         f"{len(nosuggest_words)} nosuggest, {len(forbidden_words)} forbidden, "
         f"{synced_count} tdk_sync rules)"

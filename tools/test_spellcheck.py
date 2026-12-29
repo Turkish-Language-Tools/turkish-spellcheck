@@ -174,6 +174,10 @@ def main():
         "Doğubayazıt", "Hakkâri", "Isparta", "Iğdır",
         # Acronyms
         "TBMM", "TDK", "TÜBİTAK", "YÖK", "UNESCO", "KVKK", "İTÜ", "ODTÜ", "HTTP", "JSON", "PDF",
+        # Roman numerals (canonical I–MMMCMXCIX)
+        "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X",
+        "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX",
+        "XXI", "XXIV", "XXX", "XL", "L", "LX", "XC", "C", "CD", "D", "CM", "M", "MCMXXIII", "MMXXVI",
         # Prose, reference & unit abbreviations
         "vb", "vs", "vd", "bkz", "örn", "yy", "sf", "dk", "sn", "sa", "san",
         "kg", "km", "cm", "mm", "mg", "lt", "ml", "mL", "B", "kB", "MB", "GB", "TB", "PB",
@@ -198,8 +202,12 @@ def main():
     for w in (
         "TBMM", "TDK", "TÜBİTAK", "YÖK", "UNESCO", "Doğubayazıt", "Hakkâri", "Isparta", "Iğdır",
         "kB", "PiB", "Kib", "THz", "PHz", "kV", "TV", "W", "PW", "kWsa", "PWsa", "kA", "PA", "RPM", "dBm",
+        "I", "II", "III", "IV", "IX", "XIV", "XVIII", "XXI", "XL", "XC", "CD", "CM", "MMXXVI",
     ):
         assert w in roots and FLAG_KEEPCASE in roots[w], f"{w} missing KEEPCASE"
+    # Verify non-canonical Roman numeral is not added
+    for bad_rn in ("IIII", "VV", "XXXX", "LL", "CCCC", "DD", "İİ", "İV", "XVİİİ"):
+        assert bad_rn not in roots, f"Invalid Roman numeral {bad_rn!r} should not be in roots"
 
     # Verify English-only unit variants were not added to the dictionary
     for eng_u in ("kWh", "bps", "kbps", "Mbps", "Gbps", "KB"):
