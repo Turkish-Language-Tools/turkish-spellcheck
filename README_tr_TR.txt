@@ -16,6 +16,7 @@ Overhaul & enhancements by LibreOffice Turkish Language Tools (2026):
     harmony and consonant softening SFX classes (flags 60000-60011).
   - Added TDK 2023+ updates (ünvan, kayyım, yakantop, Doğubayazıt).
   - Added Turkish & international uppercase acronyms (KEEPCASE).
+  - Added names and abbreviations of Turkish institutions (KEEPCASE).
   - Added missing standalone apostrophe-suffix fragments (NOSUGGEST) so
     ProperNoun'suffix works cleanly when LibreOffice splits on apostrophe.
   - Flagged unambiguous typo leaks (yada, tükçe, deyil) with FORBIDDENWORD

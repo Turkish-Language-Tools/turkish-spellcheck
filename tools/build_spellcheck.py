@@ -14,6 +14,7 @@ layers on:
 """
 
 import argparse
+import re
 from pathlib import Path
 
 FLAG_KEEPCASE = "60097"
@@ -301,6 +302,26 @@ def add_places(rows, roots_order, roots, sfx_map):
     return len(roots_order) - before
 
 
+def add_institutions(rows, roots_order, roots, sfx_map):
+    """Add data/tr_institutions.tsv: words of the names and the abbreviations (KEEPCASE)."""
+    before = len(roots_order)
+    for name, abbreviations, *_ in rows:
+        for token in re.split(r"[\s,-]+", f"{name} {abbreviations}"):
+            # Lowercase words (ve, için) and numbers need no entry.
+            if not token[:1].isupper() or token in roots:
+                continue
+            # A known lowercase word covers ORAN and Bakanlığı, but not mixed case (ÖzÜ).
+            regular_case = token.isupper() or tr_lower(token[1:]) == token[1:]
+            low = tr_lower(token)
+            if regular_case and not {FLAG_KEEPCASE, FLAG_FORBIDDEN} & set(roots.get(low, ())) and tdd_has_word(low, roots, sfx_map):
+                continue
+            add_flag(roots_order, roots, token, FLAG_KEEPCASE)
+            # Short abbreviations (AÜ, TBB, BARÜ) would crowd the suggestions for ordinary typos.
+            if token.isupper() and len(token) <= 4:
+                add_flag(roots_order, roots, token, FLAG_NOSUGGEST)
+    return len(roots_order) - before
+
+
 def add_flag(roots_order, roots, word, flag):
     if word in roots:
         if flag not in roots[word]:
@@ -575,6 +596,11 @@ def main():
                     flag = SFX_CLASSES[spell_cls][0]
                     add_flag(roots_order, roots, new_form, flag)
 
+    # 8. Institutions and their abbreviations (after 5 and 7: Makina is accepted although makina is forbidden).
+    added_institutions = add_institutions(
+        load_tsv_pairs(args.data_dir / "tr_institutions.tsv"), roots_order, roots, sfx_map
+    )
+
     # Write outputs cleanly (UTF-8, LF, no BOM).
     args.out_aff.parent.mkdir(parents=True, exist_ok=True)
     args.out_dic.parent.mkdir(parents=True, exist_ok=True)
@@ -602,7 +628,7 @@ def main():
 
     print(
         f"Built {args.out_dic} ({len(roots_order):,} entries, base={base_count:,}, "
-        f"+{added_circ} circ/core, +{added_tdk} tdk2023, +{added_acr} acronyms, +{added_abbr} abbrs, +{added_roman} roman, +{added_places} places, "
+        f"+{added_circ} circ/core, +{added_tdk} tdk2023, +{added_acr} acronyms, +{added_abbr} abbrs, +{added_roman} roman, +{added_places} places, +{added_institutions} institutions, "
         f"+{added_proper} zemberek-proper, +{added_names} names, +{added_ap} apostrophe-suffixes, "
         f"{len(nosuggest_words)} nosuggest, {len(forbidden_words)} forbidden, "
         f"{synced_count} tdk_sync rules)"

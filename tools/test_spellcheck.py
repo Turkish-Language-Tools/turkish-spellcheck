@@ -142,6 +142,32 @@ def check_places(path, roots, sfx):
     return len(lines)
 
 
+INSTITUTION_TYPES = {
+    "state", "ministry", "judiciary", "regulator", "agency", "security", "soe", "finance", "research", "municipal",
+    "regional", "professional", "business", "union", "party", "sport", "media", "ngo", "intergov", "trnc", "university",
+}
+
+
+def check_institutions(path, roots, sfx):
+    """Check the format of tr_institutions.tsv and that every name and abbreviation in it is accepted."""
+    lines = [s for s in path.read_text(encoding="utf-8").splitlines() if s and not s.startswith("#")]
+    seen = set()
+    for line in lines:
+        name, abbreviations, kind, status, checked = line.split("\t")
+        assert name not in seen, f"Duplicate institution {name}"
+        seen.add(name)
+        assert kind in INSTITUTION_TYPES and status in ("current", "former"), line
+        assert checked in ("wikipedia", "curated", ""), line
+        assert bool(checked) == bool(abbreviations), line
+        for token in re.split(r"[\s,-]+", f"{name} {abbreviations}"):
+            if not token[:1].isupper():
+                continue
+            low = token.replace("İ", "i").replace("I", "ı").lower()
+            forms = (token, low) if token.isupper() or token[1:] == low[1:] else (token,)
+            assert any(expands_word(w, roots, sfx) for w in forms), f"Missing {token} ({name})"
+    return len(lines)
+
+
 def main():
     parser = argparse.ArgumentParser(description="Validate generated Turkish Hunspell files")
     parser.add_argument("--aff", type=Path, required=True)
@@ -162,6 +188,7 @@ def main():
     assert "BREAK '\n" in aff_text and "BREAK \u2019\n" in aff_text, "Missing apostrophe BREAK rules"
 
     places = check_places(args.dic.parent / "data" / "tr_places.tsv", roots, sfx)
+    institutions = check_institutions(args.dic.parent / "data" / "tr_institutions.tsv", roots, sfx)
 
     must_accept = [
         # Places, -lı/-li forms and languages (data/tr_places.tsv)
@@ -200,6 +227,9 @@ def main():
         # Acronyms
         "TBMM", "TDK", "TÜBİTAK", "YÖK", "UNESCO", "KVKK", "İTÜ", "ODTÜ", "HTTP", "JSON", "PDF",
         "DVD", "LCD", "LED", "SMS", "DNA", "PVC",
+        # Institutions (data/tr_institutions.tsv)
+        "MASAK", "KOSGEB", "TÜSEB", "TÜRMOB", "ÇOMÜ", "MSGSÜ", "ESOGÜ", "ÖzÜ", "YÖDAK", "BOTAŞ", "İETT", "TİHEK",
+        "Danıştay", "Sayıştay", "Hacettepe", "Özyeğin", "Bezmiâlem", "Takasbank", "Yeşilay",
         # Every circumflex form suggested by the grammar checker must be accepted
         "hükûmetimiz", "hükûmetiniz", "hükûmetini", "hükûmetine", "hükûmetinin", "hükûmetinden", "hükûmetiyle",
         "hükûmetimizin", "hükûmetimize", "hükûmetlerini", "hükûmetlerinin", "hükûmetlerine", "hükûmetlerinde", "hükûmetlerinden",
@@ -276,6 +306,10 @@ def main():
     for w in ("yada", "tükçe", "deyil"):
         assert w in roots and FLAG_FORBIDDEN in roots[w], f"{w} missing FORBIDDENWORD"
 
+    # Official names are accepted (Makina Mühendisleri Odası); the grammar checker flags them elsewhere.
+    for w in ("Makina", "Etüd"):
+        assert FLAG_KEEPCASE in roots[w] and FLAG_FORBIDDEN in roots[w.lower()], f"{w} must be accepted only capitalized"
+
     # Verify NOSUGGEST on newly added apostrophe fragments, but NOT on common standalone words
     for w in ("nın", "ın", "daki", "dakiler"):
         assert FLAG_NOSUGGEST in roots[w], f"{w} missing NOSUGGEST"
@@ -285,7 +319,7 @@ def main():
     print(
         f"PASS: {len(roots):,} roots, {len(sfx):,} SFX flags, "
         f"directives={sorted(directives)}, blocks={declared}, "
-        f"{len(must_accept)}/{len(must_accept)} linguistic checks passed, {places} places present."
+        f"{len(must_accept)}/{len(must_accept)} linguistic checks passed, {places} places and {institutions} institutions present."
     )
     return 0
 

@@ -1,0 +1,1095 @@
+# Institutions of Türkiye and Northern Cyprus, with their abbreviations.
+# Format: name<TAB>abbreviations (comma-separated, may be empty)<TAB>type<TAB>status<TAB>checked
+# Types: state (parliament, presidency, election and advisory boards), ministry, judiciary, regulator, agency, security,
+#        soe (state companies, some later privatized), finance, research, municipal, regional (development agencies),
+#        professional (chambers), business, union, party, sport, media, ngo, intergov (international organizations that
+#        often appear in Turkish texts), trnc (Northern Cyprus), university.
+# Status: current, or former (closed, renamed or merged).
+# Checked: wikipedia = the abbreviation appears in Turkish Wikipedia, or is the university's domain name;
+#          curated = added by hand, not found there. Empty when there is no abbreviation.
+Türkiye Cumhuriyeti	TC	state	current	wikipedia
+Türkiye Büyük Millet Meclisi	TBMM	state	current	wikipedia
+Türkiye Cumhuriyeti Cumhurbaşkanlığı		state	current	
+Cumhurbaşkanlığı Kabinesi		state	current	
+Millî Güvenlik Kurulu	MGK	state	current	wikipedia
+Millî Güvenlik Kurulu Genel Sekreterliği		state	current	
+Devlet Denetleme Kurulu	DDK	state	current	wikipedia
+Devlet Arşivleri Başkanlığı		state	current	
+Millî Saraylar İdaresi Başkanlığı		state	current	
+İletişim Başkanlığı		state	current	
+Strateji ve Bütçe Başkanlığı	SBB	state	current	wikipedia
+Siber Güvenlik Başkanlığı		state	current	
+Savunma Sanayii Başkanlığı	SSB	state	current	wikipedia
+Diyanet İşleri Başkanlığı	DİB	state	current	wikipedia
+İklim Değişikliği Başkanlığı		state	current	
+Sağlık Endüstrileri Başkanlığı		state	current	
+Millî İstihbarat Teşkilatı	MİT	state	current	wikipedia
+Millî İstihbarat Akademisi	MİA	state	current	wikipedia
+Alevi-Bektaşi Kültür ve Cemevi Başkanlığı		state	current	
+Türkiye Varlık Fonu	TVF	state	current	wikipedia
+Cumhurbaşkanlığı Yatırım ve Finans Ofisi		state	current	
+Cumhurbaşkanlığı İletişim Merkezi	CİMER	state	current	wikipedia
+Yüksek İstişare Kurulu	YİK	state	current	wikipedia
+Yüksek Seçim Kurulu	YSK	state	current	wikipedia
+Hâkimler ve Savcılar Kurulu	HSK	state	current	wikipedia
+Kamu Denetçiliği Kurumu	KDK	state	current	wikipedia
+Yüksek Askerî Şûra	YAŞ	state	current	wikipedia
+Ekonomik ve Sosyal Konsey	ESK	state	current	curated
+Ekonomi Koordinasyon Kurulu	EKK	state	current	curated
+Cumhurbaşkanlığı Dijital Dönüşüm Ofisi	DDO	state	former	curated
+Cumhurbaşkanlığı İnsan Kaynakları Ofisi		state	former	
+Başbakanlık		state	former	
+Başbakanlık İletişim Merkezi	BİMER	state	former	wikipedia
+Cumhuriyet Senatosu		state	former	
+Millî Birlik Komitesi	MBK	state	former	wikipedia
+Devlet Planlama Teşkilatı	DPT	state	former	wikipedia
+Devlet Personel Başkanlığı	DPB	state	former	wikipedia
+Dış Ticaret Müsteşarlığı	DTM	state	former	curated
+Hazine Müsteşarlığı		state	former	
+Savunma Sanayii Müsteşarlığı	SSM	state	former	wikipedia
+Hâkimler ve Savcılar Yüksek Kurulu	HSYK	state	former	wikipedia
+Basın Yayın ve Enformasyon Genel Müdürlüğü	BYEGM	state	former	curated
+Türkiye Yatırım Destek ve Tanıtım Ajansı	TYDTA	state	former	curated
+Kamu Düzeni ve Güvenliği Müsteşarlığı	KDGM	state	former	wikipedia
+Adalet Bakanlığı		ministry	current	
+Aile ve Sosyal Hizmetler Bakanlığı	ASHB	ministry	current	wikipedia
+Çalışma ve Sosyal Güvenlik Bakanlığı	ÇSGB	ministry	current	wikipedia
+Çevre, Şehircilik ve İklim Değişikliği Bakanlığı	ÇŞİDB	ministry	current	curated
+Dışişleri Bakanlığı		ministry	current	
+Enerji ve Tabii Kaynaklar Bakanlığı	ETKB	ministry	current	curated
+Gençlik ve Spor Bakanlığı	GSB	ministry	current	wikipedia
+Hazine ve Maliye Bakanlığı	HMB	ministry	current	wikipedia
+İçişleri Bakanlığı		ministry	current	
+Kültür ve Turizm Bakanlığı	KTB	ministry	current	curated
+Millî Eğitim Bakanlığı	MEB	ministry	current	wikipedia
+Millî Savunma Bakanlığı	MSB	ministry	current	wikipedia
+Sağlık Bakanlığı		ministry	current	
+Sanayi ve Teknoloji Bakanlığı	STB	ministry	current	wikipedia
+Tarım ve Orman Bakanlığı	TOB	ministry	current	curated
+Ticaret Bakanlığı		ministry	current	
+Ulaştırma ve Altyapı Bakanlığı	UAB	ministry	current	wikipedia
+Maliye Bakanlığı		ministry	former	
+Ekonomi Bakanlığı		ministry	former	
+Kalkınma Bakanlığı		ministry	former	
+Avrupa Birliği Bakanlığı		ministry	former	
+Gümrük ve Ticaret Bakanlığı	GTB	ministry	former	curated
+Bayındırlık ve İskân Bakanlığı		ministry	former	
+Çevre ve Şehircilik Bakanlığı	ÇŞB	ministry	former	curated
+Orman ve Su İşleri Bakanlığı		ministry	former	
+Gıda, Tarım ve Hayvancılık Bakanlığı	GTHB	ministry	former	curated
+Bilim, Sanayi ve Teknoloji Bakanlığı	BSTB	ministry	former	curated
+Ulaştırma, Denizcilik ve Haberleşme Bakanlığı	UDHB	ministry	former	curated
+Aile ve Sosyal Politikalar Bakanlığı	ASPB	ministry	former	curated
+Aile, Çalışma ve Sosyal Hizmetler Bakanlığı	AÇSHB	ministry	former	curated
+Köy İşleri ve Kooperatifler Bakanlığı		ministry	former	
+Anayasa Mahkemesi	AYM	judiciary	current	wikipedia
+Yargıtay		judiciary	current	
+Danıştay		judiciary	current	
+Sayıştay		judiciary	current	
+Uyuşmazlık Mahkemesi		judiciary	current	
+Yargıtay Cumhuriyet Başsavcılığı		judiciary	current	
+Türkiye Adalet Akademisi	TAA	judiciary	current	wikipedia
+Adli Tıp Kurumu	ATK	judiciary	current	wikipedia
+Ceza ve Tevkifevleri Genel Müdürlüğü	CTE	judiciary	current	wikipedia
+Türkiye Noterler Birliği	TNB	judiciary	current	wikipedia
+Türkiye Barolar Birliği	TBB	judiciary	current	wikipedia
+Ulusal Yargı Ağı Bilişim Sistemi	UYAP	judiciary	current	wikipedia
+Askerî Yargıtay		judiciary	former	
+Askerî Yüksek İdare Mahkemesi	AYİM	judiciary	former	wikipedia
+Devlet Güvenlik Mahkemesi	DGM	judiciary	former	wikipedia
+İstiklal Mahkemeleri		judiciary	former	
+Bankacılık Düzenleme ve Denetleme Kurumu	BDDK	regulator	current	wikipedia
+Bilgi Teknolojileri ve İletişim Kurumu	BTK	regulator	current	wikipedia
+Enerji Piyasası Düzenleme Kurumu	EPDK	regulator	current	wikipedia
+Kamu İhale Kurumu	KİK	regulator	current	wikipedia
+Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumu	KGK	regulator	current	wikipedia
+Kişisel Verileri Koruma Kurumu	KVKK	regulator	current	wikipedia
+Nükleer Düzenleme Kurumu	NDK	regulator	current	wikipedia
+Radyo ve Televizyon Üst Kurulu	RTÜK	regulator	current	wikipedia
+Rekabet Kurumu		regulator	current	
+Sermaye Piyasası Kurulu	SPK	regulator	current	wikipedia
+Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu	SEDDK	regulator	current	wikipedia
+Tasarruf Mevduatı Sigorta Fonu	TMSF	regulator	current	wikipedia
+Türkiye İnsan Hakları ve Eşitlik Kurumu	TİHEK	regulator	current	wikipedia
+Tütün ve Alkol Piyasası Düzenleme Kurumu	TAPDK	regulator	former	wikipedia
+Telekomünikasyon İletişim Başkanlığı	TİB	regulator	former	wikipedia
+Şeker Kurumu		regulator	former	
+Türkiye Cumhuriyet Merkez Bankası	TCMB	agency	current	wikipedia
+Gelir İdaresi Başkanlığı	GİB	agency	current	wikipedia
+Özelleştirme İdaresi Başkanlığı	ÖİB	agency	current	wikipedia
+Darphane ve Damga Matbaası Genel Müdürlüğü		agency	current	
+Mali Suçları Araştırma Kurulu	MASAK	agency	current	wikipedia
+Vergi Denetim Kurulu	VDK	agency	current	curated
+Millî Piyango İdaresi	MPİ	agency	current	wikipedia
+Türkiye İstatistik Kurumu	TÜİK	agency	current	wikipedia
+Sosyal Güvenlik Kurumu	SGK	agency	current	wikipedia
+Türkiye İş Kurumu	İŞKUR	agency	current	wikipedia
+Mesleki Yeterlilik Kurumu	MYK	agency	current	wikipedia
+Çalışma ve Sosyal Güvenlik Eğitim ve Araştırma Merkezi	ÇASGEM	agency	current	curated
+İş Sağlığı ve Güvenliği Genel Müdürlüğü	İSGGM	agency	current	curated
+Afet ve Acil Durum Yönetimi Başkanlığı	AFAD	agency	current	wikipedia
+Göç İdaresi Başkanlığı		agency	current	
+Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü	NVİ	agency	current	wikipedia
+Tapu ve Kadastro Genel Müdürlüğü	TKGM	agency	current	wikipedia
+Meteoroloji Genel Müdürlüğü	MGM	agency	current	wikipedia
+Toplu Konut İdaresi Başkanlığı	TOKİ	agency	current	wikipedia
+Türkiye Çevre Ajansı	TÜÇA	agency	current	wikipedia
+Kentsel Dönüşüm Başkanlığı		agency	current	
+Devlet Su İşleri Genel Müdürlüğü	DSİ	agency	current	wikipedia
+Orman Genel Müdürlüğü	OGM	agency	current	wikipedia
+Doğa Koruma ve Millî Parklar Genel Müdürlüğü	DKMP	agency	current	curated
+Tarım ve Kırsal Kalkınmayı Destekleme Kurumu	TKDK	agency	current	wikipedia
+Türkiye Su Enstitüsü	SUEN	agency	current	wikipedia
+Atatürk Orman Çiftliği	AOÇ	agency	current	wikipedia
+Karayolları Genel Müdürlüğü	KGM	agency	current	wikipedia
+Sivil Havacılık Genel Müdürlüğü	SHGM	agency	current	wikipedia
+Ulaşım Emniyeti İnceleme Merkezi	UEİM	agency	current	curated
+Ana Arama Kurtarma Koordinasyon Merkezi	AAKKM	agency	current	curated
+Vakıflar Genel Müdürlüğü	VGM	agency	current	wikipedia
+Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı	YTB	agency	current	wikipedia
+Türk İşbirliği ve Koordinasyon Ajansı	TİKA	agency	current	wikipedia
+Türkiye Turizm Tanıtım ve Geliştirme Ajansı	TGA	agency	current	wikipedia
+Devlet Opera ve Balesi Genel Müdürlüğü	DOB	agency	current	curated
+Devlet Tiyatroları Genel Müdürlüğü	DT	agency	current	curated
+Kültür Varlıkları ve Müzeler Genel Müdürlüğü		agency	current	
+Millî Kütüphane		agency	current	
+Atatürk Kültür, Dil ve Tarih Yüksek Kurumu	AYK	agency	current	wikipedia
+Atatürk Araştırma Merkezi	ATAM	agency	current	wikipedia
+Atatürk Kültür Merkezi	AKM	agency	current	wikipedia
+Türk Dil Kurumu	TDK	agency	current	wikipedia
+Türk Tarih Kurumu	TTK	agency	current	wikipedia
+Yunus Emre Enstitüsü	YEE	agency	current	wikipedia
+Türkiye Maarif Vakfı	TMV	agency	current	curated
+Türkiye Yazma Eserler Kurumu	TÜYEK	agency	current	curated
+Yükseköğretim Kurulu	YÖK	agency	current	wikipedia
+Yükseköğretim Kalite Kurulu	YÖKAK	agency	current	wikipedia
+Ölçme, Seçme ve Yerleştirme Merkezi	ÖSYM	agency	current	wikipedia
+Talim ve Terbiye Kurulu	TTKB	agency	current	curated
+Eğitim Bilişim Ağı	EBA	agency	current	wikipedia
+Türkiye Ulusal Ajansı		agency	current	
+Millî Eğitim Bakanlığı Eğitim Teknolojileri Genel Müdürlüğü	YEĞİTEK	agency	current	curated
+Türkiye Bilimsel ve Teknolojik Araştırma Kurumu	TÜBİTAK	agency	current	wikipedia
+Türkiye Bilimler Akademisi	TÜBA	agency	current	wikipedia
+Türkiye Uzay Ajansı	TUA	agency	current	wikipedia
+Türkiye Enerji, Nükleer ve Maden Araştırma Kurumu	TENMAK	agency	current	wikipedia
+Türk Standardları Enstitüsü	TSE	agency	current	wikipedia
+Türk Akreditasyon Kurumu	TÜRKAK	agency	current	wikipedia
+Türk Patent ve Marka Kurumu	TÜRKPATENT	agency	current	wikipedia
+Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı	KOSGEB	agency	current	wikipedia
+Güneydoğu Anadolu Projesi Bölge Kalkınma İdaresi Başkanlığı	GAP	agency	current	curated
+Doğu Anadolu Projesi Bölge Kalkınma İdaresi Başkanlığı	DAP	agency	current	curated
+Doğu Karadeniz Projesi Bölge Kalkınma İdaresi Başkanlığı	DOKAP	agency	current	curated
+Konya Ovası Projesi Bölge Kalkınma İdaresi Başkanlığı	KOP	agency	current	curated
+Türkiye İlaç ve Tıbbi Cihaz Kurumu	TİTCK	agency	current	wikipedia
+Türkiye Sağlık Enstitüleri Başkanlığı	TÜSEB	agency	current	curated
+Türkiye Hudut ve Sahiller Sağlık Genel Müdürlüğü		agency	current	
+Halk Sağlığı Genel Müdürlüğü	HSGM	agency	current	curated
+Uluslararası Sağlık Hizmetleri Anonim Şirketi	USHAŞ	agency	current	wikipedia
+Spor Toto Teşkilat Başkanlığı		agency	current	
+Doğal Afet Sigortaları Kurumu	DASK	agency	current	wikipedia
+Tarım Sigortaları Havuzu	TARSİM	agency	current	wikipedia
+Basın İlan Kurumu	BİK	agency	current	wikipedia
+Maden Tetkik ve Arama Genel Müdürlüğü	MTA	agency	current	wikipedia
+Maden ve Petrol İşleri Genel Müdürlüğü	MAPEG	agency	current	curated
+Kredi ve Yurtlar Genel Müdürlüğü	KYGM	agency	current	wikipedia
+Avrupa Birliği Başkanlığı		agency	current	
+Strateji Geliştirme Başkanlığı	SGB	agency	current	curated
+İller İdaresi Genel Müdürlüğü		agency	current	
+Yerel Yönetimler Genel Müdürlüğü		agency	current	
+Millî Emlak Genel Müdürlüğü		agency	current	
+Tarımsal Araştırmalar ve Politikalar Genel Müdürlüğü	TAGEM	agency	current	curated
+Tarım Reformu Genel Müdürlüğü	TRGM	agency	current	curated
+Gıda ve Kontrol Genel Müdürlüğü	GKGM	agency	current	curated
+Tersaneler ve Kıyı Yapıları Genel Müdürlüğü		agency	current	
+Ulusal Siber Olaylara Müdahale Merkezi	USOM	agency	current	wikipedia
+Türk Kızılay		agency	current	
+Yeşilay		agency	current	
+Kredi Garanti Fonu	KGF	agency	current	curated
+Millî Prodüktivite Merkezi	MPM	agency	former	curated
+Sosyal Sigortalar Kurumu	SSK	agency	former	wikipedia
+Emekli Sandığı		agency	former	
+Esnaf ve Sanatkârlar ve Diğer Bağımsız Çalışanlar Sosyal Sigortalar Kurumu	BAĞ-KUR	agency	former	curated
+Devlet İstatistik Enstitüsü	DİE	agency	former	wikipedia
+İş ve İşçi Bulma Kurumu	İİBK	agency	former	curated
+Köy Hizmetleri Genel Müdürlüğü	KHGM	agency	former	curated
+Toprak ve Su İşleri Genel Müdürlüğü	TOPRAKSU	agency	former	curated
+Türkiye Atom Enerjisi Kurumu	TAEK	agency	former	wikipedia
+Ulusal Bor Araştırma Enstitüsü	BOREN	agency	former	wikipedia
+Elektrik İşleri Etüt İdaresi	EİEİ	agency	former	curated
+Yüksek Öğrenim Kredi ve Yurtlar Kurumu	KYK	agency	former	curated
+Sosyal Hizmetler ve Çocuk Esirgeme Kurumu	SHÇEK	agency	former	wikipedia
+Göç İdaresi Genel Müdürlüğü	GİGM	agency	former	curated
+Türk Patent Enstitüsü	TPE	agency	former	wikipedia
+İhracatı Geliştirme Etüd Merkezi	İGEME	agency	former	wikipedia
+Refik Saydam Hıfzıssıhha Merkezi Başkanlığı		agency	former	
+Türkiye Kamu Hastaneleri Kurumu	TKHK	agency	former	curated
+Türkiye Halk Sağlığı Kurumu	THSK	agency	former	curated
+Türkiye ve Orta Doğu Amme İdaresi Enstitüsü	TODAİE	agency	former	wikipedia
+Özel Çevre Koruma Kurumu	ÖÇKK	agency	former	curated
+Türk Silahlı Kuvvetleri	TSK	security	current	wikipedia
+Genelkurmay Başkanlığı		security	current	
+Kara Kuvvetleri Komutanlığı	KKK	security	current	wikipedia
+Deniz Kuvvetleri Komutanlığı	DZKK	security	current	wikipedia
+Hava Kuvvetleri Komutanlığı	HVKK	security	current	wikipedia
+Özel Kuvvetler Komutanlığı	ÖKK	security	current	curated
+Jandarma Genel Komutanlığı	JGK	security	current	curated
+Sahil Güvenlik Komutanlığı	SGK	security	current	wikipedia
+Emniyet Genel Müdürlüğü	EGM	security	current	wikipedia
+Polis Özel Harekât	PÖH	security	current	curated
+Jandarma Özel Harekât	JÖH	security	current	wikipedia
+Jandarma Özel Asayiş Komutanlığı	JÖAK	security	current	wikipedia
+Sualtı Taarruz	SAT	security	current	curated
+Sualtı Savunma	SAS	security	current	wikipedia
+Terörle Mücadele	TEM	security	current	curated
+Kaçakçılık ve Organize Suçlarla Mücadele	KOM	security	current	curated
+Harita Genel Müdürlüğü	HGM	security	current	curated
+Askerî Fabrikalar Genel Müdürlüğü	AFGM	security	current	curated
+Ordu Yardımlaşma Kurumu	OYAK	security	current	wikipedia
+Türk Silahlı Kuvvetlerini Güçlendirme Vakfı	TSKGV	security	current	wikipedia
+Kuzey Kıbrıs Türk Barış Kuvvetleri Komutanlığı	KTBK	security	current	curated
+Bayrak Garnizon Komutanlığı		security	current	
+Güvenlik ve Acil Durumlar Koordinasyon Merkezi	GAMER	security	current	curated
+Polis Bakım ve Yardım Sandığı	POLSAN	security	current	wikipedia
+Gülhane Askerî Tıp Akademisi	GATA	security	former	wikipedia
+Jandarma İstihbarat ve Terörle Mücadele	JİTEM	security	former	wikipedia
+Harita Genel Komutanlığı	HGK	security	former	wikipedia
+Boru Hatları ile Petrol Taşıma Anonim Şirketi	BOTAŞ	soe	current	wikipedia
+Türkiye Petrolleri Anonim Ortaklığı	TPAO	soe	current	wikipedia
+Elektrik Üretim Anonim Şirketi	EÜAŞ	soe	current	wikipedia
+Türkiye Elektrik İletim Anonim Şirketi	TEİAŞ	soe	current	wikipedia
+Türkiye Elektrik Dağıtım Anonim Şirketi	TEDAŞ	soe	current	wikipedia
+Türkiye Elektromekanik Sanayii Anonim Şirketi	TEMSAN	soe	current	curated
+Enerji Piyasaları İşletme Anonim Şirketi	EPİAŞ	soe	current	curated
+Türkiye Kömür İşletmeleri Kurumu	TKİ	soe	current	wikipedia
+Türkiye Taşkömürü Kurumu	TTK	soe	current	wikipedia
+Eti Maden İşletmeleri Genel Müdürlüğü		soe	current	
+Çay İşletmeleri Genel Müdürlüğü	ÇAYKUR	soe	current	wikipedia
+Toprak Mahsulleri Ofisi	TMO	soe	current	wikipedia
+Et ve Süt Kurumu	ESK	soe	current	wikipedia
+Tarım İşletmeleri Genel Müdürlüğü	TİGEM	soe	current	wikipedia
+Devlet Malzeme Ofisi	DMO	soe	current	wikipedia
+Devlet Hava Meydanları İşletmesi	DHMİ	soe	current	wikipedia
+Kıyı Emniyeti Genel Müdürlüğü	KEGM	soe	current	wikipedia
+Türkiye Cumhuriyeti Devlet Demiryolları	TCDD	soe	current	wikipedia
+Türkiye Raylı Sistem Araçları Sanayii Anonim Şirketi	TÜRASAŞ	soe	current	wikipedia
+Türkiye Denizcilik İşletmeleri	TDİ	soe	current	wikipedia
+Posta ve Telgraf Teşkilatı	PTT	soe	current	wikipedia
+Türksat	TÜRKSAT	soe	current	wikipedia
+Türk Telekom		soe	current	
+Türk Hava Yolları	THY	soe	current	wikipedia
+Makine ve Kimya Endüstrisi	MKE	soe	current	wikipedia
+Askerî Fabrika ve Tersane İşletme Anonim Şirketi	ASFAT	soe	current	curated
+ASELSAN	ASELSAN	soe	current	wikipedia
+Türk Havacılık ve Uzay Sanayii Anonim Şirketi	TUSAŞ,TAI	soe	current	curated
+TUSAŞ Motor Sanayii	TEI	soe	current	wikipedia
+HAVELSAN	HAVELSAN	soe	current	wikipedia
+ROKETSAN	ROKETSAN	soe	current	wikipedia
+İşbir Elektrik	İŞBİR	soe	current	curated
+Savunma Teknolojileri Mühendislik	STM	soe	current	wikipedia
+Türkiye Şeker Fabrikaları Anonim Şirketi	TÜRKŞEKER	soe	current	curated
+İhracat Kredi Garanti Anonim Şirketi	İGE	soe	current	curated
+Emlak Konut Gayrimenkul Yatırım Ortaklığı		soe	current	
+Togg	TOGG	soe	current	wikipedia
+Türkiye Petrol Rafinerileri Anonim Şirketi	TÜPRAŞ	soe	current	curated
+Petkim Petrokimya Holding	PETKİM	soe	current	wikipedia
+Türkiye Elektrik Kurumu	TEK	soe	former	wikipedia
+Türkiye Elektrik Ticaret ve Taahhüt Anonim Şirketi	TETAŞ	soe	former	wikipedia
+Tütün, Tütün Mamulleri, Tuz ve Alkol İşletmeleri	TEKEL	soe	former	wikipedia
+Makine ve Kimya Endüstrisi Kurumu	MKEK	soe	former	curated
+Türkiye Selüloz ve Kâğıt Fabrikaları	SEKA	soe	former	curated
+Et ve Balık Kurumu	EBK	soe	former	curated
+Süt Endüstrisi Kurumu	SEK	soe	former	wikipedia
+Petrol Ofisi Anonim Şirketi	POAŞ	soe	former	curated
+Türkiye Demiryolu Makinaları Sanayii	TÜDEMSAŞ	soe	former	wikipedia
+Türkiye Lokomotif ve Motor Sanayii	TÜLOMSAŞ	soe	former	curated
+Türkiye Vagon Sanayii	TÜVASAŞ	soe	former	curated
+Türkiye Gübre Sanayii Anonim Şirketi	TÜGSAŞ	soe	former	curated
+Türkiye Zirai Donatım Kurumu	TZDK	soe	former	wikipedia
+Türkiye Çimento ve Toprak Sanayii	ÇİTOSAN	soe	former	curated
+Türkiye Demir ve Çelik İşletmeleri	TDÇİ	soe	former	curated
+Ziraat Bankası		finance	current	
+Halkbank		finance	current	
+VakıfBank		finance	current	
+Türkiye İş Bankası		finance	current	
+Türk Eximbank		finance	current	
+İller Bankası	İLBANK	finance	current	wikipedia
+Türkiye Kalkınma ve Yatırım Bankası	TKYB	finance	current	curated
+Türkiye Sınai Kalkınma Bankası	TSKB	finance	current	wikipedia
+Türk Ekonomi Bankası	TEB	finance	current	wikipedia
+Türkiye Emlak Katılım Bankası		finance	current	
+Vakıf Katılım Bankası		finance	current	
+Ziraat Katılım Bankası		finance	current	
+Türkiye Finans Katılım Bankası		finance	current	
+Garanti BBVA	BBVA	finance	current	wikipedia
+Akbank		finance	current	
+Yapı Kredi	YKB	finance	current	curated
+DenizBank		finance	current	
+Kuveyt Türk		finance	current	
+Albaraka Türk		finance	current	
+Borsa İstanbul	BİST	finance	current	wikipedia
+Takasbank		finance	current	
+Merkezi Kayıt Kuruluşu	MKK	finance	current	curated
+Kamuyu Aydınlatma Platformu	KAP	finance	current	wikipedia
+Türkiye Elektronik Fon Alım Satım Platformu	TEFAS	finance	current	curated
+Bankalararası Kart Merkezi	BKM	finance	current	wikipedia
+Türkiye Bankalar Birliği	TBB	finance	current	wikipedia
+Türkiye Katılım Bankaları Birliği	TKBB	finance	current	wikipedia
+Türkiye Sermaye Piyasaları Birliği	TSPB	finance	current	wikipedia
+Türkiye Sigorta Birliği	TSB	finance	current	curated
+Sigorta Bilgi ve Gözetim Merkezi	SBM	finance	current	curated
+Emeklilik Gözetim Merkezi	EGM	finance	current	curated
+İstanbul Finans Merkezi	İFM	finance	current	wikipedia
+İstanbul Menkul Kıymetler Borsası	İMKB	finance	former	wikipedia
+Vadeli İşlem ve Opsiyon Borsası	VOB	finance	former	wikipedia
+TÜBİTAK Bilişim ve Bilgi Güvenliği İleri Teknolojiler Araştırma Merkezi	BİLGEM	research	current	curated
+Ulusal Elektronik ve Kriptoloji Araştırma Enstitüsü	UEKAE	research	current	curated
+TÜBİTAK Savunma Sanayii Araştırma ve Geliştirme Enstitüsü	SAGE	research	current	curated
+TÜBİTAK Uzay Teknolojileri Araştırma Enstitüsü	UZAY	research	current	curated
+TÜBİTAK Marmara Araştırma Merkezi	MAM	research	current	curated
+TÜBİTAK Ulusal Metroloji Enstitüsü	UME	research	current	curated
+TÜBİTAK Ulusal Akademik Ağ ve Bilgi Merkezi	ULAKBİM	research	current	curated
+TÜBİTAK Türkiye Sanayi Sevk ve İdare Enstitüsü	TÜSSİDE	research	current	curated
+Kandilli Rasathanesi ve Deprem Araştırma Enstitüsü	KRDAE	research	current	wikipedia
+İzmir Biyotıp ve Genom Merkezi	İBG	research	current	curated
+Türkiye Teknoloji Geliştirme Vakfı	TTGV	research	current	wikipedia
+Siyaset, Ekonomi ve Toplum Araştırmaları Vakfı	SETA	research	current	wikipedia
+Türkiye Ekonomi Politikaları Araştırma Vakfı	TEPAV	research	current	wikipedia
+Türkiye Ekonomik ve Sosyal Etüdler Vakfı	TESEV	research	current	wikipedia
+Avrasya İncelemeleri Merkezi	AVİM	research	current	wikipedia
+İslam Araştırmaları Merkezi	İSAM	research	current	curated
+İslam Tarih, Sanat ve Kültür Araştırma Merkezi	IRCICA	research	current	curated
+İslam Ülkeleri İstatistik, Ekonomik ve Sosyal Araştırma ve Eğitim Merkezi	SESRIC	research	current	wikipedia
+Türkiye Belediyeler Birliği	TBB	municipal	current	wikipedia
+Marmara Belediyeler Birliği	MBB	municipal	current	wikipedia
+İstanbul Büyükşehir Belediyesi	İBB	municipal	current	wikipedia
+Ankara Büyükşehir Belediyesi	ABB	municipal	current	wikipedia
+İzmir Büyükşehir Belediyesi	İZBB	municipal	current	wikipedia
+Ulaşım Koordinasyon Merkezi	UKOME	municipal	current	wikipedia
+Altyapı Koordinasyon Merkezi	AYKOME	municipal	current	curated
+Afet Koordinasyon Merkezi	AKOM	municipal	current	curated
+Yatırım İzleme ve Koordinasyon Başkanlığı	YİKOB	municipal	current	curated
+İstanbul Elektrik Tramvay ve Tünel İşletmeleri	İETT	municipal	current	wikipedia
+İstanbul Gaz Dağıtım Sanayi ve Ticaret Anonim Şirketi	İGDAŞ	municipal	current	curated
+İstanbul Deniz Otobüsleri	İDO	municipal	current	wikipedia
+İSPARK	İSPARK	municipal	current	wikipedia
+KİPTAŞ	KİPTAŞ	municipal	current	wikipedia
+İSTAÇ	İSTAÇ	municipal	current	wikipedia
+İSFALT	İSFALT	municipal	current	wikipedia
+İSTON	İSTON	municipal	current	curated
+İSBAK	İSBAK	municipal	current	wikipedia
+BİMTAŞ	BİMTAŞ	municipal	current	curated
+BELTUR	BELTUR	municipal	current	wikipedia
+Metro İstanbul		municipal	current	
+Elektrik, Gaz ve Otobüs İşletmesi	EGO	municipal	current	curated
+ESHOT Genel Müdürlüğü	ESHOT	municipal	current	wikipedia
+İZBETON	İZBETON	municipal	current	curated
+İZDENİZ	İZDENİZ	municipal	current	wikipedia
+İZFAŞ	İZFAŞ	municipal	current	curated
+BURULAŞ	BURULAŞ	municipal	current	wikipedia
+İstanbul Su ve Kanalizasyon İdaresi	İSKİ	municipal	current	wikipedia
+Ankara Su ve Kanalizasyon İdaresi	ASKİ	municipal	current	wikipedia
+İzmir Su ve Kanalizasyon İdaresi	İZSU	municipal	current	wikipedia
+Adana Su ve Kanalizasyon İdaresi	ASKİ	municipal	current	curated
+Antalya Su ve Atıksu İdaresi	ASAT	municipal	current	curated
+Aydın Su ve Kanalizasyon İdaresi	ASKİ	municipal	current	curated
+Balıkesir Su ve Kanalizasyon İdaresi	BASKİ	municipal	current	curated
+Bursa Su ve Kanalizasyon İdaresi	BUSKİ	municipal	current	curated
+Denizli Su ve Kanalizasyon İdaresi	DESKİ	municipal	current	curated
+Diyarbakır Su ve Kanalizasyon İdaresi	DİSKİ	municipal	current	curated
+Erzurum Su ve Kanalizasyon İdaresi	ESKİ	municipal	current	curated
+Eskişehir Su ve Kanalizasyon İdaresi	ESKİ	municipal	current	curated
+Gaziantep Su ve Kanalizasyon İdaresi	GASKİ	municipal	current	curated
+Hatay Su ve Kanalizasyon İdaresi	HATSU	municipal	current	curated
+Kahramanmaraş Su ve Kanalizasyon İdaresi	KASKİ	municipal	current	curated
+Kayseri Su ve Kanalizasyon İdaresi	KASKİ	municipal	current	curated
+Kocaeli Su ve Kanalizasyon İdaresi	İSU	municipal	current	curated
+Konya Su ve Kanalizasyon İdaresi	KOSKİ	municipal	current	curated
+Malatya Su ve Kanalizasyon İdaresi	MASKİ	municipal	current	curated
+Manisa Su ve Kanalizasyon İdaresi	MASKİ	municipal	current	curated
+Mardin Su ve Kanalizasyon İdaresi	MARSU	municipal	current	curated
+Mersin Su ve Kanalizasyon İdaresi	MESKİ	municipal	current	curated
+Muğla Su ve Kanalizasyon İdaresi	MUSKİ	municipal	current	curated
+Ordu Su ve Kanalizasyon İdaresi	OSKİ	municipal	current	curated
+Sakarya Su ve Kanalizasyon İdaresi	SASKİ	municipal	current	curated
+Samsun Su ve Kanalizasyon İdaresi	SASKİ	municipal	current	curated
+Şanlıurfa Su ve Kanalizasyon İdaresi	ŞUSKİ	municipal	current	curated
+Tekirdağ Su ve Kanalizasyon İdaresi	TESKİ	municipal	current	curated
+Trabzon İçme Suyu ve Kanalizasyon İdaresi	TİSKİ	municipal	current	curated
+Van Su ve Kanalizasyon İdaresi	VASKİ	municipal	current	curated
+Ahiler Kalkınma Ajansı	AHİKA	regional	current	curated
+Ankara Kalkınma Ajansı		regional	current	
+Batı Akdeniz Kalkınma Ajansı	BAKA	regional	current	curated
+Batı Karadeniz Kalkınma Ajansı	BAKKA	regional	current	curated
+Bursa Eskişehir Bilecik Kalkınma Ajansı	BEBKA	regional	current	wikipedia
+Çukurova Kalkınma Ajansı	ÇKA	regional	current	curated
+Dicle Kalkınma Ajansı	DİKA	regional	current	curated
+Doğu Akdeniz Kalkınma Ajansı	DOĞAKA	regional	current	curated
+Doğu Anadolu Kalkınma Ajansı	DAKA	regional	current	curated
+Doğu Karadeniz Kalkınma Ajansı	DOKA	regional	current	curated
+Doğu Marmara Kalkınma Ajansı	MARKA	regional	current	curated
+Fırat Kalkınma Ajansı	FKA	regional	current	curated
+Güney Ege Kalkınma Ajansı	GEKA	regional	current	curated
+Güney Marmara Kalkınma Ajansı	GMKA	regional	current	curated
+İpekyolu Kalkınma Ajansı	İKA	regional	current	curated
+İstanbul Kalkınma Ajansı	İSTKA	regional	current	curated
+İzmir Kalkınma Ajansı	İZKA	regional	current	curated
+Karacadağ Kalkınma Ajansı		regional	current	
+Kuzey Anadolu Kalkınma Ajansı	KUZKA	regional	current	curated
+Kuzeydoğu Anadolu Kalkınma Ajansı	KUDAKA	regional	current	curated
+Mevlana Kalkınma Ajansı	MEVKA	regional	current	curated
+Orta Anadolu Kalkınma Ajansı	ORAN	regional	current	curated
+Orta Karadeniz Kalkınma Ajansı	OKA	regional	current	curated
+Serhat Kalkınma Ajansı	SERKA	regional	current	curated
+Trakya Kalkınma Ajansı		regional	current	
+Zafer Kalkınma Ajansı	ZEKA	regional	current	curated
+Türkiye Odalar ve Borsalar Birliği	TOBB	professional	current	wikipedia
+Türkiye Esnaf ve Sanatkârları Konfederasyonu	TESK	professional	current	wikipedia
+Türkiye Ziraat Odaları Birliği	TZOB	professional	current	wikipedia
+Türkiye İhracatçılar Meclisi	TİM	professional	current	wikipedia
+Dış Ekonomik İlişkiler Kurulu	DEİK	professional	current	wikipedia
+İstanbul Ticaret Odası	İTO	professional	current	wikipedia
+İstanbul Sanayi Odası	İSO	professional	current	wikipedia
+Ankara Ticaret Odası	ATO	professional	current	wikipedia
+Ankara Sanayi Odası	ASO	professional	current	wikipedia
+İzmir Ticaret Odası	İZTO	professional	current	wikipedia
+Ege Bölgesi Sanayi Odası	EBSO	professional	current	curated
+Bursa Ticaret ve Sanayi Odası	BTSO	professional	current	wikipedia
+Türk Mühendis ve Mimar Odaları Birliği	TMMOB	professional	current	wikipedia
+Bilgisayar Mühendisleri Odası	BMO	professional	current	wikipedia
+Çevre Mühendisleri Odası	ÇMO	professional	current	wikipedia
+Elektrik Mühendisleri Odası	EMO	professional	current	wikipedia
+Harita ve Kadastro Mühendisleri Odası	HKMO	professional	current	wikipedia
+İnşaat Mühendisleri Odası	İMO	professional	current	wikipedia
+Jeofizik Mühendisleri Odası	JFMO	professional	current	wikipedia
+Jeoloji Mühendisleri Odası	JMO	professional	current	curated
+Kimya Mühendisleri Odası	KMO	professional	current	wikipedia
+Maden Mühendisleri Odası		professional	current	
+Makina Mühendisleri Odası	MMO	professional	current	wikipedia
+Mimarlar Odası		professional	current	
+Orman Mühendisleri Odası	OMO	professional	current	wikipedia
+Peyzaj Mimarları Odası	PMO	professional	current	wikipedia
+Şehir Plancıları Odası	ŞPO	professional	current	curated
+Ziraat Mühendisleri Odası	ZMO	professional	current	curated
+Türk Tabipleri Birliği	TTB	professional	current	wikipedia
+Türk Diş Hekimleri Birliği	TDB	professional	current	curated
+Türk Eczacıları Birliği	TEB	professional	current	wikipedia
+Türk Veteriner Hekimleri Birliği	TVHB	professional	current	wikipedia
+Türk Hemşireler Derneği	THD	professional	current	wikipedia
+Türkiye Serbest Muhasebeci Mali Müşavirler ve Yeminli Mali Müşavirler Odaları Birliği	TÜRMOB	professional	current	curated
+Türkiye Seyahat Acentaları Birliği	TÜRSAB	professional	current	wikipedia
+Türkiye Otelciler Birliği	TÜROB	professional	current	curated
+Türkiye Otelciler Federasyonu	TÜROFED	professional	current	curated
+Türkiye Millî Kooperatifler Birliği		professional	current	
+Türkiye Tarım Kredi Kooperatifleri	TKK	professional	current	curated
+Türkiye Hazır Beton Birliği	THBB	professional	current	curated
+Türkiye Müteahhitler Birliği	TMB	professional	current	wikipedia
+Uluslararası Nakliyeciler Derneği	UND	professional	current	wikipedia
+Otomotiv Sanayii Derneği	OSD	professional	current	wikipedia
+Gemi Mühendisleri Odası	GMO	professional	current	curated
+İstanbul Barosu		professional	current	
+Türk Sanayicileri ve İş İnsanları Derneği	TÜSİAD	business	current	wikipedia
+Müstakil Sanayici ve İş Adamları Derneği	MÜSİAD	business	current	wikipedia
+Türk Girişim ve İş Dünyası Konfederasyonu	TÜRKONFED	business	current	curated
+Tüm Sanayici ve İş Adamları Derneği	TÜMSİAD	business	current	wikipedia
+Anadolu Aslanları İşadamları Derneği	ASKON	business	current	curated
+Türkiye Genç İş İnsanları Derneği	TÜGİAD	business	current	curated
+Türkiye Genç İş İnsanları Konfederasyonu	TÜGİK	business	current	curated
+Türkiye Kadın Girişimciler Derneği	KAGİDER	business	current	wikipedia
+İktisadi Kalkınma Vakfı	İKV	business	current	wikipedia
+Türkiye Bilişim Derneği	TBD	business	current	wikipedia
+Türkiye Bilişim Vakfı	TBV	business	current	wikipedia
+Türkiye Bilişim Sanayicileri Derneği	TÜBİSAD	business	current	curated
+Türkiye İşveren Sendikaları Konfederasyonu	TİSK	union	current	wikipedia
+Türkiye Metal Sanayicileri Sendikası	MESS	union	current	curated
+Memur Sendikaları Konfederasyonu	Memur-Sen	union	current	wikipedia
+Türkiye Kamu Çalışanları Sendikaları Konfederasyonu	Türkiye Kamu-Sen	union	current	wikipedia
+Kamu Emekçileri Sendikaları Konfederasyonu	KESK	union	current	wikipedia
+Birleşik Kamu İşgörenleri Sendikaları Konfederasyonu	Birleşik Kamu-İş	union	current	wikipedia
+Eğitim ve Bilim Emekçileri Sendikası	Eğitim Sen	union	current	wikipedia
+Eğitimciler Birliği Sendikası	Eğitim-Bir-Sen	union	current	curated
+Sağlık ve Sosyal Hizmet Emekçileri Sendikası	SES	union	current	wikipedia
+Büro Emekçileri Sendikası	BES	union	current	wikipedia
+Türkiye Eğitim, Öğretim ve Bilim Hizmetleri Kolu Kamu Çalışanları Sendikası	Türk Eğitim-Sen	union	current	wikipedia
+Eğitim ve Bilim İşgörenleri Sendikası	Eğitim-İş	union	current	wikipedia
+Türkiye İşçi Sendikaları Konfederasyonu	Türk-İş	union	current	wikipedia
+Türkiye Devrimci İşçi Sendikaları Konfederasyonu	DİSK	union	current	wikipedia
+Hak İşçi Sendikaları Konfederasyonu	Hak-İş	union	current	wikipedia
+Türkiye Orman, Topraksu, Tarım ve Tarım Sanayii İşçileri Sendikası	Tarım-İş	union	current	wikipedia
+Türkiye Orman İşçileri Sendikası	Orman-İş	union	current	wikipedia
+Türkiye Tütün Müskirat Gıda ve Yardımcı İşçileri Sendikası	Tek Gıda-İş	union	current	wikipedia
+Türkiye Gıda ve Şeker Sanayi İşçileri Sendikası	Şeker-İş	union	current	wikipedia
+Türkiye Maden İşçileri Sendikası	Türk Maden-İş	union	current	wikipedia
+Genel Maden İşçileri Sendikası	Genel Maden-İş	union	current	wikipedia
+Türkiye Petro Kimya Lastik İşçileri Sendikası	Petrol-İş	union	current	wikipedia
+Türkiye Tekstil, Örme ve Giyim Sanayi İşçileri Sendikası	TEKSİF	union	current	wikipedia
+Deri, Dokuma ve Tekstilden Yapılan Her Türlü Giyim Eşyası İşleme Yerleri İşçileri Sendikası	DERİTEKS	union	current	wikipedia
+Türkiye Ağaç ve Kâğıt Sanayii İşçileri Sendikası	Ağaç-İş	union	current	wikipedia
+Türkiye Selüloz, Kâğıt ve Mamulleri Sendikası	Selüloz-İş	union	current	wikipedia
+Türkiye Telekomünikasyon, Posta, Telgraf, Telefon, İletişim, Bilişim, Çağrı Merkezi, Radyo, Televizyon İşçileri ve Hizmetlileri Sendikası	Haber-İş	union	current	wikipedia
+Türkiye Basın ve Yayın İşçileri Sendikası	Basın-İş	union	current	wikipedia
+Banka-Sigorta İşçileri Sendikası	BASİSEN	union	current	wikipedia
+Banka ve Sigorta İşçileri Sendikası	BASS	union	current	wikipedia
+Türkiye Ticaret, Koop, Eğitim, Büro ve Güzel Sanatlar İşçileri Sendikası	Tezkoop-İş	union	current	wikipedia
+Türkiye Kooperatif, Ticaret ve Büro İşçileri Sendikası	Türk Koop-İş	union	current	wikipedia
+Türkiye Çimento, Seramik, Toprak ve Cam Sanayi İşçileri Sendikası	Çimse-İş	union	current	wikipedia
+Çimento, Cam, Toprak Sanayi İşçileri Sendikası	Kristal-İş	union	current	wikipedia
+Türkiye Metal, Çelik, Mühim, Makine, Metalden Mamul Eşya ve Oto, Montaj ve Yardımcı İşçileri Sendikası	Türk Metal-İş	union	current	wikipedia
+Türkiye Yol, Yapı, İnşaat İşçileri Sendikası	Yol-İş	union	current	wikipedia
+Türkiye Enerji, Su, Gaz İşçileri Sendikası	Tes-İş	union	current	wikipedia
+Türkiye Sivil Havacılık Sendikası	Hava-İş	union	current	wikipedia
+Tüm Taşıma İşçileri Sendikası	TÜMTİS	union	current	wikipedia
+Türkiye Demiryolu İşçileri Sendikası	Demiryol-İş	union	current	wikipedia
+Türkiye Liman, Dok ve Gemi Sanayi İşçileri Sendikası	Dokgemi-İş	union	current	wikipedia
+Türkiye Denizciler Sendikası	Deniz-İş	union	current	wikipedia
+Türkiye Sağlık İşçileri Sendikası	Sağlık-İş	union	current	wikipedia
+Türkiye Otel, Lokanta ve Dinlenme Yerleri İşçileri Sendikası	TOLEYİS	union	current	wikipedia
+Türkiye Harb Sanayi ve Yardımcı İş Kolları İşçileri Sendikası	Harb-İş	union	current	wikipedia
+Güvenlik ve Savunma İşçileri Sendikası	Güvenlik-İş	union	current	wikipedia
+Türkiye Belediyeler ve Genel Hizmetler İşçileri Sendikası	Belediye-İş	union	current	wikipedia
+Türkiye Gıda Sanayii İşçileri Sendikası	Gıda-İş	union	current	wikipedia
+Türkiye Devrimci Maden Arama ve İşletme İşçileri Sendikası	Dev Maden-Sen	union	current	wikipedia
+Türkiye Petrol, Kimya ve Lastik Sanayii İşçileri Sendikası	Lastik-İş	union	current	wikipedia
+Tekstil İşçileri Sendikası	TEKSTİL	union	current	wikipedia
+Türkiye Tüm Kâğıt Selüloz Sanayii İşçileri Sendikası	Tümka-İş	union	current	wikipedia
+Devrimci İletişim ve Çağrı Merkezi Çalışanları Sendikası	Dev İletişim-İş	union	current	wikipedia
+Türkiye Basın, Yayın, Gazetecilik, Grafik-Tasarım, Baskı ve Ambalaj Sanayi İşçileri Sendikası	Basın-İş	union	current	wikipedia
+Türkiye Devrimci Banka ve Sigorta İşçileri Sendikası	Bank-Sen	union	current	wikipedia
+Sinema Emekçileri Sendikası	Sine-Sen	union	current	wikipedia
+Türkiye Sosyal Sigortalar, Eğitim, Büro, Ticaret, Kooperatif ve Güzel Sanatlar İşçileri Sendikası	Sosyal-İş	union	current	wikipedia
+Türkiye Porselen, Çimento, Cam, Tuğla ve Toprak Sanayi İşçileri Sendikası	Cam Keramik-İş	union	current	wikipedia
+Birleşik Metal İşçileri Sendikası	Birleşik Metal-İş	union	current	wikipedia
+Devrimci Yapı İşçileri Sendikası	Dev Yapı-İş	union	current	wikipedia
+Elektrik, Gaz ve Su Çalışanları Sendikası	Enerji-Sen	union	current	wikipedia
+Nakliye İşçileri Sendikası	Nakliyat-İş	union	current	wikipedia
+Liman, Tersane Gemi Yapım-Onarım İşçileri Sendikası	Limter-İş	union	current	wikipedia
+Devrimci Sağlık İşçileri Sendikası	Dev Sağlık-İş	union	current	wikipedia
+Devrimci Turizm İşçileri Sendikası	Dev Turizm-İş	union	current	wikipedia
+Özel Güvenlik İşçileri Sendikası	Güvenlik-Sen	union	current	wikipedia
+Türkiye Genel Hizmetler İşçileri Sendikası	Genel-İş	union	current	wikipedia
+Öz Ormancılık ve Tarım, Avcılık ve Balıkçılık İşçileri Sendikası	Öz Orman-İş	union	current	wikipedia
+Öz Tütün, Müskirat, Gıda Sanayii ve Yardımcı İşçileri Sendikası	Öz Gıda-İş	union	current	wikipedia
+Maden İşçileri Sendikası	Öz Maden-İş	union	current	wikipedia
+Petrol, Kimya, Lastik, Plastik İşçileri Sendikası	Öz Petrol-İş	union	current	wikipedia
+Tüm Dokuma, İplik, Trikotaj ve Giyim Sanayii İşçileri Sendikası	Öz İplik-İş	union	current	wikipedia
+Ağaç, Mantar, Sunta ve Mobilya Sanayii İşçileri Sendikası	Öz Ağaç-İş	union	current	wikipedia
+Medya İşçileri Sendikası	Medya-İş	union	current	wikipedia
+Öz Banka ve Sigorta Çalışanları Sendikası	Öz Finans-İş	union	current	wikipedia
+Büro, Eğitim, Güzel Sanatlar, Ticaret ve Kooperatif İşçileri Sendikası	Öz Büro-İş	union	current	wikipedia
+Toprak, Çimento, Seramik ve Cam İşçileri Sendikası	Öz Toprak-İş	union	current	wikipedia
+Demir, Çelik, Metal ve Metal Mamulleri İşçileri Sendikası	Çelik-İş	union	current	wikipedia
+Enerji İşçileri Sendikası	Enerji-İş	union	current	wikipedia
+Öz Hava, Kara ve Demiryolu Taşıma İş Sendikası	Öz Taşıma-İş	union	current	wikipedia
+Türkiye Liman ve Kara Tahmil-Tahliye İşçileri Sendikası	Liman-İş	union	current	wikipedia
+Öz Sağlık ve Sosyal Hizmet İşçileri Sendikası	Öz Sağlık-İş	union	current	wikipedia
+Türkiye Otel, Lokanta ve Eğlence Yerleri İşçileri Sendikası	OLEYİS	union	current	wikipedia
+Futbol Çalışanları Sendikası	Futbol-Sen	union	current	wikipedia
+Öz Savunma ve Güvenlik İşçileri Sendikası	Öz-İş	union	current	wikipedia
+Tüm Belediye ve Genel Hizmet İşçileri Sendikası	Hizmet-İş	union	current	wikipedia
+Türkiye Banka ve Sigorta İşçileri Sendikası	BANKSİS	union	current	wikipedia
+Metal Sanayii İşçileri Sendikası	Metsan-İş	union	current	wikipedia
+İlaç, Kimya, Petrol ve Lastik Sanayii İşçileri Sendikası	İlkim-İş	union	current	wikipedia
+Makine ve Kalıp Yapımı İşçileri Sendikası	Kalıp-İş	union	current	wikipedia
+Bilgi İşlem İşçileri Sendikası	Bil-İş	union	current	wikipedia
+Çelik Yapı İşçileri Sendikası	ÇEŞEN	union	current	wikipedia
+Yapım, Ağaç, Prefabrik Sanayii İşçileri Sendikası	Yapsan-İş	union	current	wikipedia
+Türkiye İnşaat Sanayii İşçileri Sendikası	İnsan-İş	union	current	wikipedia
+Baraj Enerji Su ve Gaz İşçileri Sendikası	Yeni Bes-İş	union	current	wikipedia
+Dokuma ve Örme İşçileri Sendikası	Doku Ör-İş	union	current	wikipedia
+Trikotaj, Örme, Boyama, Giyecek ve İplik Sanayii İşçileri Sendikası	TÖBGİS	union	current	wikipedia
+Müzik ve Sahne Sanatçıları Sendikası	Müzik-Sen	union	current	wikipedia
+Enerji Sanayii İşçileri Sendikası	Ensan-İş	union	current	wikipedia
+Turizm, Konaklama ve Eğlence Sanayii İşçileri Sendikası	Turkon-İş	union	current	wikipedia
+Tüm Sağlık Hizmetleri İşçileri Sendikası	Sıhhat-İş	union	current	wikipedia
+Tüm Belediye ve Konut İşçileri Sendikası	Konut-İş	union	current	wikipedia
+Demir, Çelik, Metal ve Oto Sanayii İşçileri Sendikası	Tek Metal-İş	union	current	wikipedia
+Bağımsız Tekstil İşçileri Sendikası	BATİS	union	current	wikipedia
+Dokuma, Örme, Boyama, Trikotaj ve Giyim İşçileri Sendikası	Dokuma-İş	union	current	wikipedia
+Temizlik İşçileri Sendikası	Tem-İş Sen	union	current	wikipedia
+Tekstil, Dokuma, Örme, Trikotaj, Boyama İşçileri Sendikası	Tekstil-Sen	union	current	wikipedia
+Taşımacılık ve Kargo Sanayii İşçileri Sendikası	Karsan-İş	union	current	wikipedia
+Kâğıt, Ambalaj ve Selüloz İşçileri Sendikası	Öz Kağıt-İş	union	current	wikipedia
+Birleşik Tekstil Dokuma ve Deri İşçileri Sendikası	Birtek-Sen	union	current	wikipedia
+Çağrı Merkezi, Posta, Telefon, Telgraf, Telekomünikasyon, İnternet ve İletişim İşçileri Sendikası	Çağrı-İş	union	current	wikipedia
+Tüm Memur Sendikaları Konfederasyonu	Tüm Memur-Sen	union	current	wikipedia
+Demokratik Sendikalar Konfederasyonu	DESK	union	current	wikipedia
+Kamu Çalışanları Hak Sendikaları Konfederasyonu	Hak-Sen	union	current	wikipedia
+Bağımsız Kamu Görevlileri Sendikaları Konfederasyonu	BASK	union	current	wikipedia
+Tüm Belediye ve Yerel Yönetim Hizmetleri Emekçileri Sendikası	Tüm-Bel-Sen	union	current	wikipedia
+Basın Yayın İletişim ve Posta Emekçileri Sendikası	Haber-Sen	union	current	wikipedia
+Kültür ve Sanat Emekçileri Sendikası	Kültür-Sanat Sen	union	current	wikipedia
+Yol, Yapı, Altyapı, Tapu ve Kadastro Emekçileri Sendikası	Yapıyol-Sen	union	current	wikipedia
+Birleşik Taşımacılık Çalışanları Sendikası	BTS	union	current	wikipedia
+Tarım Ormancılık Hizmet Kolu Kamu Emekçileri Sendikası	Tarım Orkam-Sen	union	current	wikipedia
+Enerji Sanayi ve Maden Kamu Emekçileri Sendikası	ESM	union	current	wikipedia
+Diyanet ve Vakıf Emekçileri Sendikası	DİVES	union	current	wikipedia
+Türkiye Büro Çalışanları Sendikası	Türk Büro-Sen	union	current	wikipedia
+Türkiye Eğitim ve Öğretim Bilim Hizmetleri Kolu Kamu Çalışanları Sendikası	Türk Eğitim-Sen	union	current	wikipedia
+Türkiye Sağlık ve Sosyal Hizmetler Kolu Kamu Görevlileri Sendikası	Türk Sağlık-Sen	union	current	wikipedia
+Türkiye Yerel Yönetim Hizmetleri Kolu Kamu Görevlileri Sendikası	Türk Yerel Hizmet-Sen	union	current	wikipedia
+Türkiye Haberleşme, Kâğıt ve Basın-Yayın Hizmet Kolu Kamu Çalışanları Sendikası	Türk Haber-Sen	union	current	wikipedia
+Türkiye Kültür ve Sanat Hizmetleri Kamu Görevlileri Sendikası	Türk Kültür-Sanat Sen	union	current	wikipedia
+Türkiye İmar ve İnşa Hizmetleri Kamu Görevlileri Sendikası	Türk İmar-Sen	union	current	wikipedia
+Türkiye Ulaştırma Hizmet Kolu Kamu Görevlileri Sendikası	Türk Ulaşım-Sen	union	current	wikipedia
+Türkiye Tarım-Orman ve Gıda Hizmet Kolu Kamu Görevlileri Sendikası	Türk Tarım Orman-Sen	union	current	wikipedia
+Türkiye Enerji, Sanayi ve Madencilik Hizmet Kolu Kamu Çalışanları Sendikası	Türk Enerji-Sen	union	current	wikipedia
+Türkiye Diyanet ve Vakıf Hizmetleri Kolu Kamu Görevlileri Sendikası	Türk Diyanet Vakıf-Sen	union	current	wikipedia
+Büro Memurları Sendikası	Büro Memur-Sen	union	current	wikipedia
+Sağlık ve Sosyal Hizmet Çalışanları Sendikası	Sağlık-Sen	union	current	wikipedia
+Belediye ve Özel İdare Çalışanları Birliği Sendikası	Bem Bir-Sen	union	current	wikipedia
+Birlik Haberleşme ve İletişim Çalışanları Sendikası	Birlik Haber-Sen	union	current	wikipedia
+Kültür, Turizm ve Sanat Çalışanları Sendikası	Kültür Memur-Sen	union	current	wikipedia
+Bayındır, İnşaat, Yol, Yapı, Tapu ve Kadastro Çalışanları Birliği Sendikası	Bayındır Memur-Sen	union	current	wikipedia
+Ulaştırma Çalışanları Memur Sendikası	Ulaştırma Memur-Sen	union	current	wikipedia
+Tarım-Orman Çalışanları Birliği Sendikası	TOÇ Bir-Sen	union	current	wikipedia
+Enerji, Sanayi ve Madencilik Hizmetleri Çalışanları Birliği Sendikası	Enerji Bir-Sen	union	current	wikipedia
+Türkiye Diyanet ve Vakıf Görevlileri Sendikası	Diyanet-Sen	union	current	wikipedia
+Anadolu Eğitim Sendikası	AES	union	current	wikipedia
+Bağımsız Tarım Orman ve Çevre Sendikası	Batoç-Sen	union	current	wikipedia
+Bağımsız Ulaştırma Çalışanları Sendikası	BUSEN	union	current	wikipedia
+Büro Hizmet Kolu Kamu Çalışanları Sendikası	Büro-İş	union	current	wikipedia
+Genel Sağlık ve Sosyal Hizmet Kolu Kamu Çalışanları Sendikası	Genel Sağlık-İş	union	current	wikipedia
+Tüm Yerel Yönetim Çalışanları Sendikası	Tüm Yerel-Sen	union	current	wikipedia
+Kültür ve Sanat Hizmet Kolu Kamu İşgörenleri Sendikası	Kültür Sanat-İş	union	current	wikipedia
+Ulaştırma Hizmet Kolu Kamu Emekçileri Sendikası	Ulaşım-İş	union	current	wikipedia
+Enerji, Sanayi ve Madencilik Hizmet Kolu İş Yerleri Kamu Çalışanları Sendikası	Enerji-İş	union	current	wikipedia
+Büro Çalışanları Hak Sendikası	Büro Hak-Sen	union	current	wikipedia
+Eğitim, Öğretim ve Bilim Çalışanları Hak Sendikası	Eğitim Hak-Sen	union	current	wikipedia
+Sağlık ve Sosyal Hizmet Çalışanları Hak Sendikası	Sağlık Hak-Sen	union	current	wikipedia
+Yerel Yönetim Çalışanları Hak Sendikası	Yerel Hak-Sen	union	current	wikipedia
+Basın, Yayın, İletişim ve Posta Çalışanları Hak Sendikası	Haber Hak-Sen	union	current	wikipedia
+Kültür, Sanat ve Turizm Çalışanları Hak Sendikası	Kültür Hak-Sen	union	current	wikipedia
+İmar Çalışanları Hak Sendikası	İmar Hak-Sen	union	current	wikipedia
+Ulaştırma ve Demiryolu Çalışanları Hak Sendikası	Udem Hak-Sen	union	current	wikipedia
+Tarım Orman ve Çevre Hak Sendikası	TOÇ Hak-Sen	union	current	wikipedia
+Enerji, Sanayi ve Madencilik Çalışanları Hak Sendikası	Enerji Hak-Sen	union	current	wikipedia
+Türkiye Demokratik Ofis Çalışanları Sendikası	Demokratik Ofis-Sen	union	current	wikipedia
+Demokratik Eğitim Çalışanları Sendikası	Demokratik Eğitim Sen	union	current	wikipedia
+Anadolu Sağlık ve Sosyal Hizmet Çalışanları Sendikası	Anadolu Sağlık-Sen	union	current	wikipedia
+Demokratik Belediye ve Özel İdare Çalışanları Birliği Sendikası	Belbir-Sen	union	current	wikipedia
+Türkiye Demokrat Haberleşme Çalışanları Sendikası	Demokrat Haber-Sen	union	current	wikipedia
+Ulaştırma Faal Memur Sendikası	Ulaştırma Faal-Sen	union	current	wikipedia
+Demokratik Tarım, Orman ve Çevre Çalışanları Sendikası	Dem-TOÇ-Sen	union	current	wikipedia
+Özerk Diyanet Vakfı Çalışanları Birliği Sendikası	Din Bir-Sen	union	current	wikipedia
+Demokrat Eğitimciler Sendikası	DES	union	current	wikipedia
+Tabip ve Diğer Sağlık Çalışanları Sağlık ve Sosyal Hizmetler Kamu Görevlileri Sendikası	Tabip-Sen	union	current	wikipedia
+Hekim ve Diğer Sağlık Çalışanları, Kamu Sağlık ve Sosyal Hizmetler Sendikası	HEKİMSEN	union	current	wikipedia
+Hekim Birliği, Sağlık ve Sosyal Hizmetler Çalışanları Sendikası	Hekim Birliği	union	current	wikipedia
+Cihan Sendikaları Konfederasyonu	Cihan-Sen	union	former	wikipedia
+Ufuk Büro Bankacılık Sendikası	Ufuk Büro-Sen	union	former	wikipedia
+Aktif Eğitimciler Sendikası	Aktif Eğitim-Sen	union	former	wikipedia
+Ufuk Sağlık ve Sosyal Bilimler Sendikası	Ufuk Sağlık-Sen	union	former	wikipedia
+Ufuk Yerel Yönetimler Sendikası	Ufuk Yerel-Sen	union	former	wikipedia
+Ufuk Basın Yayın Haber Sendikası	Ufuk Haber-Sen	union	former	wikipedia
+Ufuk Kültür Sanat Sendikası	Ufuk Kültür-Sen	union	former	wikipedia
+Ufuk Bayındırlık Sendikası	Ufuk Bayındır-Sen	union	former	wikipedia
+Ufuk Ulaştırma Sendikası	Ufuk Ulaştırma-Sen	union	former	wikipedia
+Ufuk Tarım Orman Sendikası	Ufuk Tarım-Orman-Sen	union	former	wikipedia
+Ufuk Enerji Sendikası	Ufuk Enerji-Sen	union	former	wikipedia
+Adalet ve Kalkınma Partisi	AK Parti,AKP	party	current	wikipedia
+Cumhuriyet Halk Partisi	CHP	party	current	wikipedia
+Milliyetçi Hareket Partisi	MHP	party	current	wikipedia
+Halkların Eşitlik ve Demokrasi Partisi	DEM Parti	party	current	wikipedia
+İYİ Parti	İYİ	party	current	wikipedia
+Hür Dava Partisi	HÜDA PAR	party	current	wikipedia
+Türkiye İşçi Partisi	TİP	party	current	wikipedia
+Yeniden Refah Partisi	YRP	party	current	wikipedia
+Demokratik Bölgeler Partisi	DBP	party	current	wikipedia
+Emek Partisi	EMEP	party	current	wikipedia
+Demokrat Parti	DP	party	current	wikipedia
+Demokratik Sol Parti	DSP	party	current	wikipedia
+Saadet Partisi	SP	party	current	wikipedia
+Demokrasi ve Atılım Partisi	DEVA	party	current	wikipedia
+Gelecek Partisi		party	current	
+Büyük Birlik Partisi	BBP	party	current	wikipedia
+Zafer Partisi	ZP	party	current	wikipedia
+Türkiye Komünist Partisi	TKP	party	current	wikipedia
+Anavatan Partisi	ANAP	party	current	wikipedia
+Sol Parti		party	current	
+Bağımsız Türkiye Partisi	BTP	party	current	wikipedia
+Anahtar Parti		party	current	
+Vatan Partisi		party	current	
+Yeni Parti		party	current	
+Halkın Kurtuluş Partisi	HKP	party	current	wikipedia
+Hak ve Özgürlükler Partisi	HAK-PAR	party	current	wikipedia
+Halkların Demokratik Partisi	HDP	party	current	wikipedia
+Refah Partisi	RP	party	former	wikipedia
+Fazilet Partisi	FP	party	former	wikipedia
+Doğru Yol Partisi	DYP	party	former	wikipedia
+Sosyaldemokrat Halkçı Parti	SHP	party	former	wikipedia
+Adalet Partisi	AP	party	former	curated
+Millî Selamet Partisi	MSP	party	former	wikipedia
+Millî Nizam Partisi	MNP	party	former	wikipedia
+Cumhuriyetçi Köylü Millet Partisi	CKMP	party	former	wikipedia
+Demokratik Toplum Partisi	DTP	party	former	wikipedia
+Barış ve Demokrasi Partisi	BDP	party	former	wikipedia
+Özgürlük ve Dayanışma Partisi	ÖDP	party	former	wikipedia
+Halkın Emek Partisi	HEP	party	former	wikipedia
+Serbest Cumhuriyet Fırkası	SCF	party	former	wikipedia
+İttihat ve Terakki Cemiyeti	İTC	party	former	wikipedia
+Türkiye Millî Olimpiyat Komitesi	TMOK	sport	current	wikipedia
+Türkiye Millî Paralimpik Komitesi	TMPK	sport	current	wikipedia
+Türkiye Futbol Federasyonu	TFF	sport	current	wikipedia
+Türkiye Basketbol Federasyonu	TBF	sport	current	wikipedia
+Türkiye Voleybol Federasyonu	TVF	sport	current	wikipedia
+Türkiye Hentbol Federasyonu	THF	sport	current	wikipedia
+Türkiye Güreş Federasyonu	TGF	sport	current	wikipedia
+Türkiye Atletizm Federasyonu	TAF	sport	current	wikipedia
+Türkiye Yüzme Federasyonu	TYF	sport	current	wikipedia
+Türkiye Satranç Federasyonu	TSF	sport	current	wikipedia
+Türkiye Tenis Federasyonu	TTF	sport	current	wikipedia
+Türkiye Cimnastik Federasyonu	TCF	sport	current	curated
+Türkiye Sualtı Sporları Federasyonu	TSSF	sport	current	wikipedia
+Türkiye Otomobil Sporları Federasyonu	TOSFED	sport	current	wikipedia
+Türkiye Motosiklet Federasyonu	TMF	sport	current	wikipedia
+Türkiye Dağcılık Federasyonu	TDF	sport	current	wikipedia
+Türkiye Kayak Federasyonu	TKF	sport	current	wikipedia
+Türkiye Okçuluk Federasyonu	TOF	sport	current	wikipedia
+Türkiye Espor Federasyonu	TESFED	sport	current	wikipedia
+Türkiye Jokey Kulübü	TJK	sport	current	wikipedia
+Merkez Hakem Kurulu	MHK	sport	current	curated
+Profesyonel Futbol Disiplin Kurulu	PFDK	sport	current	curated
+Türkiye Dopingle Mücadele Komisyonu		sport	current	
+Türkiye Radyo Televizyon Kurumu	TRT	media	current	wikipedia
+Anadolu Ajansı	AA	media	current	wikipedia
+Demirören Haber Ajansı	DHA	media	current	wikipedia
+İhlas Haber Ajansı	İHA	media	current	wikipedia
+ANKA Haber Ajansı	ANKA	media	current	wikipedia
+Türkiye Gazeteciler Cemiyeti	TGC	media	current	wikipedia
+Türkiye Gazeteciler Sendikası	TGS	media	current	wikipedia
+Basın Konseyi		media	current	
+Türkiye Musiki Eseri Sahipleri Meslek Birliği	MESAM	media	current	wikipedia
+Musiki Eseri Sahipleri Grubu Meslek Birliği	MSG	media	current	curated
+Müzik Yorumcuları Meslek Birliği	MÜYORBİR	media	current	wikipedia
+Türkiye Yayıncılar Birliği	TÜRKYAYBİR	media	current	curated
+Türkiye Yazarlar Sendikası	TYS	media	current	wikipedia
+Televizyon İzleme Araştırmaları Anonim Şirketi	TİAK	media	current	curated
+Doğan Haber Ajansı	DHA	media	former	wikipedia
+Cihan Haber Ajansı	CİHAN	media	former	wikipedia
+Türk Hava Kurumu	THK	ngo	current	wikipedia
+Türkiye Diyanet Vakfı	TDV	ngo	current	wikipedia
+Türk Eğitim Derneği	TED	ngo	current	wikipedia
+Türk Eğitim Vakfı	TEV	ngo	current	wikipedia
+Türkiye Eğitim Gönüllüleri Vakfı	TEGV	ngo	current	wikipedia
+Çağdaş Yaşamı Destekleme Derneği	ÇYDD	ngo	current	wikipedia
+Atatürkçü Düşünce Derneği	ADD	ngo	current	wikipedia
+Türkiye Erozyonla Mücadele, Ağaçlandırma ve Doğal Varlıkları Koruma Vakfı	TEMA	ngo	current	curated
+Türk Deniz Araştırmaları Vakfı	TÜDAV	ngo	current	wikipedia
+Arama Kurtarma Derneği	AKUT	ngo	current	wikipedia
+Lösemili Çocuklar Vakfı	LÖSEV	ngo	current	curated
+İnsan Hakları Derneği	İHD	ngo	current	wikipedia
+Türkiye İnsan Hakları Vakfı	TİHV	ngo	current	wikipedia
+İnsan Hakları ve Mazlumlar İçin Dayanışma Derneği	MAZLUMDER	ngo	current	wikipedia
+İnsan Hak ve Hürriyetleri ve İnsani Yardım Vakfı	İHH	ngo	current	curated
+Türkiye Üçüncü Sektör Vakfı	TÜSEV	ngo	current	wikipedia
+Sivil Toplum Geliştirme Merkezi	STGM	ngo	current	wikipedia
+Kadın Adayları Destekleme Derneği	KA-DER	ngo	current	wikipedia
+Kadın ve Demokrasi Vakfı	KADEM	ngo	current	curated
+Türkiye Kadın Dernekleri Federasyonu	TKDF	ngo	current	curated
+Kadın Cinayetlerini Durduracağız Platformu	KCDP	ngo	current	wikipedia
+İlim Yayma Cemiyeti		ngo	current	
+Türkiye Gençlik Vakfı	TÜGVA	ngo	current	wikipedia
+Türkiye Gençlik ve Eğitime Hizmet Vakfı	TÜRGEV	ngo	current	wikipedia
+Türkiye Teknoloji Takımı Vakfı	T3	ngo	current	wikipedia
+Doğal Hayatı Koruma Vakfı	WWF-Türkiye	ngo	current	curated
+İstanbul Kültür Sanat Vakfı	İKSV	ngo	current	wikipedia
+Türkiye Turing ve Otomobil Kurumu	TTOK	ngo	current	wikipedia
+Türkiye Trafik Kazaları Yardım Vakfı		ngo	current	
+Darüşşafaka Cemiyeti		ngo	current	
+Darülaceze Başkanlığı		ngo	current	
+Türkiye Spastik Çocuklar Vakfı		ngo	current	
+Toplum Gönüllüleri Vakfı	TOG	ngo	current	wikipedia
+Anne Çocuk Eğitim Vakfı	AÇEV	ngo	current	wikipedia
+Mehmetçik Vakfı		ngo	current	
+Türk Kalp Vakfı	TKV	ngo	current	wikipedia
+Türkiye Sakatlar Derneği	TSD	ngo	current	wikipedia
+Altı Nokta Körler Derneği		ngo	current	
+Tüketici Hakları Derneği	THD	ngo	current	curated
+Türkiye Emekliler Derneği	TÜED	ngo	current	curated
+Türk Ocakları		ngo	current	
+Türk Devletleri Teşkilatı	TDT	intergov	current	wikipedia
+Uluslararası Türk Kültürü Teşkilatı	TÜRKSOY	intergov	current	wikipedia
+Türk Devletleri Parlamenter Asamblesi	TÜRKPA	intergov	current	wikipedia
+İslam İşbirliği Teşkilatı	İİT	intergov	current	wikipedia
+Karadeniz Ekonomik İşbirliği Örgütü	KEİ	intergov	current	wikipedia
+Ekonomik İşbirliği Teşkilatı	EİT	intergov	current	wikipedia
+Akdeniz için Birlik		intergov	current	
+Avrupa Güvenlik ve İşbirliği Teşkilatı	AGİT	intergov	current	wikipedia
+Avrupa İnsan Hakları Mahkemesi	AİHM	intergov	current	wikipedia
+Avrupa Konseyi		intergov	current	
+Avrupa Birliği	AB	intergov	current	wikipedia
+Birleşmiş Milletler	BM	intergov	current	wikipedia
+Dünya Sağlık Örgütü	DSÖ	intergov	current	wikipedia
+Dünya Ticaret Örgütü	DTÖ	intergov	current	wikipedia
+Uluslararası Çalışma Örgütü	ILO	intergov	current	wikipedia
+Uluslararası Para Fonu	IMF	intergov	current	wikipedia
+Uluslararası Atom Enerjisi Ajansı	UAEA	intergov	current	wikipedia
+İslam Konferansı Örgütü	İKÖ	intergov	former	wikipedia
+Kuzey Kıbrıs Türk Cumhuriyeti	KKTC	trnc	current	wikipedia
+KKTC Cumhuriyet Meclisi		trnc	current	
+Kıbrıs Türk Güvenlik Kuvvetleri Komutanlığı	GKK	trnc	current	curated
+Bayrak Radyo Televizyon Kurumu	BRTK,BRT	trnc	current	wikipedia
+Yükseköğretim Planlama, Denetleme, Akreditasyon ve Koordinasyon Kurulu	YÖDAK	trnc	current	wikipedia
+Kıbrıs Türk Elektrik Kurumu	KIB-TEK	trnc	current	wikipedia
+Kıbrıs Türk Ticaret Odası	KTTO	trnc	current	wikipedia
+Kıbrıs Türk Sanayi Odası	KTSO	trnc	current	wikipedia
+Türk Ajansı Kıbrıs	TAK	trnc	current	wikipedia
+Ulusal Birlik Partisi	UBP	trnc	current	wikipedia
+Cumhuriyetçi Türk Partisi	CTP	trnc	current	wikipedia
+Halkın Partisi	HP	trnc	current	wikipedia
+Toplumcu Demokrasi Partisi	TDP	trnc	current	wikipedia
+Yeniden Doğuş Partisi	YDP	trnc	current	wikipedia
+Kıbrıs Türk Öğretmenler Sendikası	KTÖS	trnc	current	wikipedia
+Kıbrıs Türk Orta Eğitim Öğretmenler Sendikası	KTOEÖS	trnc	current	curated
+Kıbrıs Türk Futbol Federasyonu	KTFF	trnc	current	wikipedia
+Kıbrıs Türk Federe Devleti	KTFD	trnc	former	wikipedia
+Kıbrıs Türk Hava Yolları	KTHY	trnc	former	wikipedia
+Türk Mukavemet Teşkilatı	TMT	trnc	former	wikipedia
+Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi	ATÜ	university	current	wikipedia
+Çukurova Üniversitesi	ÇÜ	university	current	wikipedia
+Adıyaman Üniversitesi	ADYÜ	university	current	wikipedia
+Afyon Kocatepe Üniversitesi	AKÜ	university	current	wikipedia
+Afyonkarahisar Sağlık Bilimleri Üniversitesi	AFSÜ	university	current	wikipedia
+Ağrı İbrahim Çeçen Üniversitesi	AİÇÜ	university	current	curated
+Aksaray Üniversitesi	ASÜ	university	current	curated
+Amasya Üniversitesi	AÜ	university	current	wikipedia
+Jandarma ve Sahil Güvenlik Akademisi	JSGA	university	current	wikipedia
+Ankara Üniversitesi	AÜ	university	current	wikipedia
+Ankara Müzik ve Güzel Sanatlar Üniversitesi	MGÜ	university	current	wikipedia
+Ankara Hacı Bayram Veli Üniversitesi	AHBV,AHBVÜ	university	current	curated
+Gazi Üniversitesi	GÜ	university	current	wikipedia
+Ankara Sosyal Bilimler Üniversitesi	ASBÜ	university	current	wikipedia
+Hacettepe Üniversitesi	HÜ	university	current	wikipedia
+Orta Doğu Teknik Üniversitesi	ODTÜ	university	current	wikipedia
+Ankara Yıldırım Beyazıt Üniversitesi	AYBÜ	university	current	wikipedia
+Polis Akademisi		university	current	
+Ankara Bilim Üniversitesi	ABÜN	university	current	wikipedia
+Ankara Medipol Üniversitesi		university	current	
+Atılım Üniversitesi		university	current	
+Başkent Üniversitesi		university	current	
+Çankaya Üniversitesi		university	current	
+İhsan Doğramacı Bilkent Üniversitesi		university	current	
+Lokman Hekim Üniversitesi	LHÜ	university	current	wikipedia
+OSTİM Teknik Üniversitesi		university	current	
+TED Üniversitesi	TEDÜ	university	current	wikipedia
+TOBB Ekonomi ve Teknoloji Üniversitesi	TOBB ETÜ	university	current	wikipedia
+Ufuk Üniversitesi		university	current	
+Türk Hava Kurumu Üniversitesi	THKÜ	university	current	wikipedia
+Yüksek İhtisas Üniversitesi	YİÜ	university	current	wikipedia
+Akdeniz Üniversitesi	AÜ	university	current	wikipedia
+Alanya Alaaddin Keykubat Üniversitesi	ALKÜ	university	current	wikipedia
+Alanya Üniversitesi		university	current	
+Antalya Belek Üniversitesi		university	current	
+Antalya Bilim Üniversitesi	ABÜ	university	current	curated
+Ardahan Üniversitesi	ARÜ	university	current	curated
+Artvin Çoruh Üniversitesi	AÇÜ	university	current	wikipedia
+Aydın Adnan Menderes Üniversitesi	ADÜ	university	current	wikipedia
+Balıkesir Üniversitesi	BAÜN	university	current	wikipedia
+Bandırma Onyedi Eylül Üniversitesi	BANÜ	university	current	wikipedia
+Bartın Üniversitesi	BARÜ	university	current	curated
+Batman Üniversitesi	BATÜ	university	current	wikipedia
+Bayburt Üniversitesi	BAYÜ	university	current	wikipedia
+Bilecik Şeyh Edebali Üniversitesi	BŞEÜ	university	current	wikipedia
+Bingöl Üniversitesi		university	current	
+Bitlis Eren Üniversitesi	BEÜ	university	current	wikipedia
+Bolu Abant İzzet Baysal Üniversitesi	BAİBÜ	university	current	wikipedia
+Burdur Mehmet Akif Ersoy Üniversitesi	MAKÜ	university	current	wikipedia
+Bursa Teknik Üniversitesi	BTÜ	university	current	wikipedia
+Bursa Uludağ Üniversitesi	BUÜ	university	current	wikipedia
+Mudanya Üniversitesi		university	current	
+Çanakkale Onsekiz Mart Üniversitesi	ÇOMÜ	university	current	wikipedia
+Çankırı Karatekin Üniversitesi	ÇAKÜ	university	current	curated
+Hitit Üniversitesi		university	current	
+Pamukkale Üniversitesi	PAÜ	university	current	wikipedia
+Dicle Üniversitesi	DÜ	university	current	wikipedia
+Düzce Üniversitesi	DÜ	university	current	wikipedia
+Trakya Üniversitesi		university	current	
+Fırat Üniversitesi	FÜ	university	current	wikipedia
+Erzincan Binali Yıldırım Üniversitesi	EBYÜ	university	current	wikipedia
+Atatürk Üniversitesi		university	current	
+Erzurum Teknik Üniversitesi	ETÜ	university	current	wikipedia
+Anadolu Üniversitesi	ANAÜ	university	current	wikipedia
+Eskişehir Osmangazi Üniversitesi	ESOGÜ	university	current	wikipedia
+Eskişehir Teknik Üniversitesi	ESTÜ	university	current	wikipedia
+Gaziantep Üniversitesi	GAÜN	university	current	wikipedia
+Gaziantep İslam Bilim ve Teknoloji Üniversitesi	GİBTÜ	university	current	wikipedia
+Hasan Kalyoncu Üniversitesi	HKÜ	university	current	wikipedia
+Sanko Üniversitesi		university	current	
+Giresun Üniversitesi	GRÜ	university	current	curated
+Gümüşhane Üniversitesi		university	current	
+Hakkâri Üniversitesi		university	current	
+İskenderun Teknik Üniversitesi	İSTE	university	current	wikipedia
+Hatay Mustafa Kemal Üniversitesi	HMKÜ,MKÜ	university	current	wikipedia
+Iğdır Üniversitesi		university	current	
+Süleyman Demirel Üniversitesi	SDÜ	university	current	wikipedia
+Isparta Uygulamalı Bilimler Üniversitesi	ISUBÜ	university	current	wikipedia
+Boğaziçi Üniversitesi	BÜ,BOUN	university	current	wikipedia
+Galatasaray Üniversitesi	GSÜ	university	current	wikipedia
+İstanbul Medeniyet Üniversitesi	İMÜ	university	current	wikipedia
+İstanbul Teknik Üniversitesi	İTÜ	university	current	wikipedia
+İstanbul Üniversitesi	İÜ	university	current	wikipedia
+İstanbul Üniversitesi-Cerrahpaşa	İÜC	university	current	wikipedia
+Marmara Üniversitesi		university	current	
+Millî Savunma Üniversitesi	MSÜ	university	current	wikipedia
+Mimar Sinan Güzel Sanatlar Üniversitesi	MSGSÜ	university	current	wikipedia
+Türk-Alman Üniversitesi	TAÜ	university	current	wikipedia
+Türk-Japon Bilim ve Teknoloji Üniversitesi	TJÜ	university	current	wikipedia
+Sağlık Bilimleri Üniversitesi	SBÜ	university	current	wikipedia
+Yıldız Teknik Üniversitesi	YTÜ	university	current	wikipedia
+Acıbadem Mehmet Ali Aydınlar Üniversitesi		university	current	
+Altınbaş Üniversitesi		university	current	
+Bahçeşehir Üniversitesi	BAU	university	current	wikipedia
+Beykoz Üniversitesi		university	current	
+Bezmiâlem Vakıf Üniversitesi	BVÜ	university	current	wikipedia
+Biruni Üniversitesi		university	current	
+Demiroğlu Bilim Üniversitesi		university	current	
+Doğuş Üniversitesi	DOÜ	university	current	curated
+Fatih Sultan Mehmet Vakıf Üniversitesi	FSMVÜ	university	current	curated
+Fenerbahçe Üniversitesi	FBÜ	university	current	wikipedia
+Haliç Üniversitesi		university	current	
+Işık Üniversitesi		university	current	
+İbn Haldun Üniversitesi	İHÜ	university	current	wikipedia
+İstanbul 29 Mayıs Üniversitesi		university	current	
+İstanbul Arel Üniversitesi		university	current	
+İstanbul Atlas Üniversitesi		university	current	
+İstanbul Aydın Üniversitesi	İAÜ	university	current	curated
+İstanbul Beykent Üniversitesi		university	current	
+İstanbul Bilgi Üniversitesi	BİLGİ	university	current	wikipedia
+İstanbul Esenyurt Üniversitesi		university	current	
+İstanbul Galata Üniversitesi		university	current	
+İstanbul Gedik Üniversitesi		university	current	
+İstanbul Gelişim Üniversitesi	İGÜ	university	current	wikipedia
+İstanbul Kent Üniversitesi		university	current	
+İstanbul Kültür Üniversitesi	İKÜ	university	current	wikipedia
+İstanbul Medipol Üniversitesi		university	current	
+İstanbul Nişantaşı Üniversitesi		university	current	
+İstanbul Okan Üniversitesi		university	current	
+İstanbul Rumeli Üniversitesi	İRÜ	university	current	wikipedia
+İstanbul Sabahattin Zaim Üniversitesi	İZÜ	university	current	wikipedia
+İstanbul Sağlık ve Teknoloji Üniversitesi	İSTÜN	university	current	wikipedia
+İstanbul Ticaret Üniversitesi		university	current	
+İstanbul Topkapı Üniversitesi		university	current	
+İstanbul Yeni Yüzyıl Üniversitesi		university	current	
+İstinye Üniversitesi	İSÜ	university	current	wikipedia
+Kadir Has Üniversitesi	KHAS	university	current	wikipedia
+Koç Üniversitesi	KU	university	current	wikipedia
+Maltepe Üniversitesi		university	current	
+MEF Üniversitesi		university	current	
+Özyeğin Üniversitesi	ÖzÜ	university	current	curated
+Piri Reis Üniversitesi	PRÜ	university	current	curated
+Sabancı Üniversitesi	SÜ	university	current	wikipedia
+Üsküdar Üniversitesi		university	current	
+Yeditepe Üniversitesi		university	current	
+Dokuz Eylül Üniversitesi	DEÜ	university	current	wikipedia
+Ege Üniversitesi	EÜ	university	current	wikipedia
+İzmir Yüksek Teknoloji Enstitüsü	İYTE	university	current	wikipedia
+İzmir Kâtip Çelebi Üniversitesi	İKÇÜ	university	current	wikipedia
+İzmir Bakırçay Üniversitesi		university	current	
+İzmir Demokrasi Üniversitesi	İDÜ	university	current	wikipedia
+İzmir Ekonomi Üniversitesi	İEÜ	university	current	wikipedia
+İzmir Tınaztepe Üniversitesi		university	current	
+Yaşar Üniversitesi		university	current	
+Kahramanmaraş Sütçü İmam Üniversitesi	KSÜ	university	current	wikipedia
+Kahramanmaraş İstiklal Üniversitesi		university	current	
+Karabük Üniversitesi	KBÜ	university	current	wikipedia
+Karamanoğlu Mehmetbey Üniversitesi	KMÜ	university	current	wikipedia
+Kafkas Üniversitesi	KAÜ	university	current	curated
+Kastamonu Üniversitesi		university	current	
+Abdullah Gül Üniversitesi	AGÜ	university	current	wikipedia
+Erciyes Üniversitesi	ERÜ	university	current	curated
+Kayseri Üniversitesi		university	current	
+Nuh Naci Yazgan Üniversitesi	NNYÜ	university	current	curated
+Kırıkkale Üniversitesi	KKÜ	university	current	wikipedia
+Kırklareli Üniversitesi	KLÜ	university	current	wikipedia
+Kırşehir Ahi Evran Üniversitesi	AEÜ	university	current	curated
+Kilis 7 Aralık Üniversitesi		university	current	
+Gebze Teknik Üniversitesi	GTÜ	university	current	wikipedia
+Kocaeli Üniversitesi	KOÜ	university	current	wikipedia
+Kocaeli Sağlık ve Teknoloji Üniversitesi	KOSTÜ	university	current	wikipedia
+Konya Teknik Üniversitesi	KTÜN	university	current	wikipedia
+Necmettin Erbakan Üniversitesi	NEÜ	university	current	wikipedia
+Selçuk Üniversitesi	SÜ	university	current	curated
+Konya Gıda ve Tarım Üniversitesi	KGTÜ	university	current	wikipedia
+KTO Karatay Üniversitesi		university	current	
+Kütahya Dumlupınar Üniversitesi	DPÜ	university	current	wikipedia
+Kütahya Sağlık Bilimleri Üniversitesi	KSBÜ	university	current	wikipedia
+İnönü Üniversitesi		university	current	
+Malatya Turgut Özal Üniversitesi	MTÜ	university	current	curated
+Manisa Celal Bayar Üniversitesi	MCBÜ	university	current	wikipedia
+Mardin Artuklu Üniversitesi	MAÜ	university	current	curated
+Mersin Üniversitesi	MEÜ	university	current	wikipedia
+Tarsus Üniversitesi		university	current	
+Çağ Üniversitesi		university	current	
+Toros Üniversitesi		university	current	
+Muğla Sıtkı Koçman Üniversitesi	MSKÜ	university	current	wikipedia
+Muş Alparslan Üniversitesi	MŞÜ	university	current	curated
+Nevşehir Hacı Bektaş Veli Üniversitesi	NEVÜ	university	current	wikipedia
+Kapadokya Üniversitesi		university	current	
+Niğde Ömer Halisdemir Üniversitesi	NÖHÜ	university	current	curated
+Ordu Üniversitesi	ODÜ	university	current	wikipedia
+Osmaniye Korkut Ata Üniversitesi	OKÜ	university	current	wikipedia
+Recep Tayyip Erdoğan Üniversitesi	RTEÜ	university	current	wikipedia
+Sakarya Üniversitesi	SAÜ	university	current	wikipedia
+Sakarya Uygulamalı Bilimler Üniversitesi	SUBÜ	university	current	wikipedia
+Ondokuz Mayıs Üniversitesi	OMÜ	university	current	wikipedia
+Samsun Üniversitesi	SAMÜ	university	current	curated
+Siirt Üniversitesi	SİÜ	university	current	curated
+Sinop Üniversitesi		university	current	
+Sivas Cumhuriyet Üniversitesi	SCÜ	university	current	curated
+Sivas Bilim ve Teknoloji Üniversitesi	SBTÜ	university	current	curated
+Harran Üniversitesi	HRÜ	university	current	curated
+Şırnak Üniversitesi		university	current	
+Tekirdağ Namık Kemal Üniversitesi	NKÜ	university	current	wikipedia
+Tokat Gaziosmanpaşa Üniversitesi	TOGÜ,GOÜ	university	current	curated
+Karadeniz Teknik Üniversitesi	KTÜ	university	current	wikipedia
+Trabzon Üniversitesi	TRÜ	university	current	wikipedia
+Avrasya Üniversitesi		university	current	
+Munzur Üniversitesi		university	current	
+Uşak Üniversitesi		university	current	
+Van Yüzüncü Yıl Üniversitesi	YYÜ	university	current	wikipedia
+Yalova Üniversitesi		university	current	
+Yozgat Bozok Üniversitesi	YOBÜ	university	current	curated
+Zonguldak Bülent Ecevit Üniversitesi	ZBEÜ,BEÜ	university	current	curated
+Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi		university	current	
+Ataşehir Adıgüzel Meslek Yüksekokulu		university	current	
+İstanbul Sağlık ve Sosyal Bilimler Meslek Yüksekokulu		university	current	
+İstanbul Şişli Meslek Yüksekokulu		university	current	
+Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampüsü	ODTÜ KKK	university	current	wikipedia
+Ada Kent Üniversitesi		university	current	
+Akdeniz Karpaz Üniversitesi		university	current	
+Altınbaş Kıbrıs Üniversitesi		university	current	
+Arkın Yaratıcı Sanatlar ve Tasarım Üniversitesi	ARUCAD	university	current	wikipedia
+Atatürk Öğretmen Akademisi	AÖA	university	current	wikipedia
+Bahçeşehir Kıbrıs Üniversitesi		university	current	
+Doğu Akdeniz Üniversitesi	DAÜ	university	current	wikipedia
+Girne Amerikan Üniversitesi	GAÜ	university	current	wikipedia
+Girne Üniversitesi		university	current	
+Kıbrıs Amerikan Üniversitesi		university	current	
+Kıbrıs Aydın Üniversitesi		university	current	
+Kıbrıs Batı Üniversitesi		university	current	
+Kıbrıs Sağlık ve Toplum Bilimleri Üniversitesi		university	current	
+Kıbrıs Sosyal Bilimler Üniversitesi		university	current	
+Lefke Avrupa Üniversitesi	LAÜ	university	current	curated
+Netkent Akdeniz Araştırma ve Bilim Üniversitesi		university	current	
+Onbeş Kasım Kıbrıs Üniversitesi		university	current	
+Rauf Denktaş Üniversitesi		university	current	
+Uluslararası Final Üniversitesi	UFÜ	university	current	wikipedia
+Uluslararası Kıbrıs Üniversitesi	UKÜ	university	current	wikipedia
+Yakın Doğu Üniversitesi	YDÜ	university	current	wikipedia
+Gebze Yüksek Teknoloji Enstitüsü	GYTE	university	former	wikipedia
+İstanbul Şehir Üniversitesi		university	former	
+Fatih Üniversitesi		university	former	
+İpek Üniversitesi		university	former	
+Turgut Özal Üniversitesi		university	former	
+Bursa Orhangazi Üniversitesi		university	former	
+Kanuni Üniversitesi		university	former	
+Selahaddin Eyyubi Üniversitesi		university	former	
+Zirve Üniversitesi		university	former	
+Murat Hüdavendigar Üniversitesi		university	former	
+Süleyman Şah Üniversitesi		university	former	
+Gediz Üniversitesi		university	former	
+İzmir Üniversitesi		university	former	
+Şifa Üniversitesi		university	former	
+Melikşah Üniversitesi		university	former	
+Mevlana Üniversitesi		university	former	
+Canik Başarı Üniversitesi		university	former	
+Darülfünun		university	former	
