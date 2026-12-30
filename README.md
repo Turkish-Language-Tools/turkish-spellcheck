@@ -26,6 +26,10 @@ make bench   # Audit dictionaries and run trspell-10 benchmark (if hunspell CLI 
 
 > **Note:** `data/tdk_sync.tsv` is the canonical single source of truth for post-2023 TDK forms shared with `turkish-thesaurus`. Keep both repositories in sync whenever updating TDK entries.
 
+## Reporting problems
+
+Please report problems in the [extension repository](https://github.com/Turkish-Language-Tools/libreoffice-turkish-extension/issues/new/choose), which collects reports for all components.
+
 ## Licensing
 
 - This repository, its build scripts, and `tr_TR.aff` / `tr_TR.dic` (derived from `tdd-ai/hunspell-tr`): **Mozilla Public License v2.0 (MPL-2.0)** — see [LICENSE.md](LICENSE.md).
