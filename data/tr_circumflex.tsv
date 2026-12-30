@@ -131,9 +131,82 @@ dâhil	noun_e	TDK: included
 dâhilen	invar	TDK: internally
 dâhi	nispet_i	TDK: genius
 hâriç	noun_e_c	TDK: outside/excluding (hârici)
+hâricî	nispet_i	traditional: external
+hâriciye	noun_e_v	traditional: external affairs/surgery
 hâricen	invar	TDK: externally
 lânet	noun_e	Ottoman/literary circumflex form (retained)
 vâris	noun_e	TDK: heir
 vâkıf	noun_a	TDK: knowledgeable/aware
 zâhirî	nispet_i	TDK: apparent
 zât	noun_a	TDK: person/gentleman
+# Inflected forms the grammar checker suggests that the classes above do not generate.
+hâriçti	invar	inflected
+hâriçse	invar	inflected
+hâriçken	invar	inflected
+hâriçtekiler	invar	inflected
+hâricindeki	invar	inflected
+hâricindekiler	invar	inflected
+hâriciyeci	invar	inflected
+hâriciyecisi	invar	inflected
+dâhiliz	invar	inflected
+dâhilsin	invar	inflected
+dâhilsiniz	invar	inflected
+dâhilindeki	invar	inflected
+dâhilindekiler	invar	inflected
+dâhilinden	invar	inflected
+dâhiline	invar	inflected
+dâhiliyeci	invar	inflected
+dâhiliyecisi	invar	inflected
+dâhiyim	invar	inflected
+dâhisin	invar	inflected
+dâhiyiz	invar	inflected
+tâbidirler	invar	inflected
+tâbiyiz	invar	inflected
+tâbiydiler	invar	inflected
+tâbiyken	invar	inflected
+üçkâğıtçı	invar	inflected
+üçkâğıtçılık	invar	inflected
+hükûmetimiz	invar	inflected
+hükûmetiniz	invar	inflected
+hükûmetini	invar	inflected
+hükûmetine	invar	inflected
+hükûmetinin	invar	inflected
+hükûmetinden	invar	inflected
+hükûmetiyle	invar	inflected
+hükûmetimizin	invar	inflected
+hükûmetimize	invar	inflected
+hükûmetlerini	invar	inflected
+hükûmetlerinin	invar	inflected
+hükûmetlerine	invar	inflected
+hükûmetlerinde	invar	inflected
+hükûmetlerinden	invar	inflected
+imkânımız	invar	inflected
+imkânınız	invar	inflected
+imkânını	invar	inflected
+imkânına	invar	inflected
+imkânının	invar	inflected
+imkânından	invar	inflected
+imkânlarını	invar	inflected
+imkânlarının	invar	inflected
+imkânlarına	invar	inflected
+imkânlarında	invar	inflected
+imkânlarından	invar	inflected
+imkânlarımız	invar	inflected
+erkânımız	invar	inflected
+erkânımızı	invar	inflected
+erkânımızın	invar	inflected
+erkânımıza	invar	inflected
+erkânımızla	invar	inflected
+erkânınız	invar	inflected
+erkânını	invar	inflected
+erkânına	invar	inflected
+erkânının	invar	inflected
+erkânından	invar	inflected
+erkânıyla	invar	inflected
+erkânlarını	invar	inflected
+erkânlarının	invar	inflected
+erkânlarına	invar	inflected
+erkânlarında	invar	inflected
+erkânlarından	invar	inflected
+erkânlarıyla	invar	inflected
+erkânlarımız	invar	inflected

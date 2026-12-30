@@ -168,6 +168,9 @@ SFX_CLASSES = {
     ),
 }
 
+# Plain stem -> circumflex stem; endings are identical, so inflection can be copied.
+CIRCUMFLEX_TWINS = (("kağı", "kâğı"), ("reklam", "reklâm"), ("imkan", "imkân"), ("erkan", "erkân"))
+
 ICONV_PAIRS = [
     ("\u2019", "'"),  # right single quotation mark / curly apostrophe
     ("\u2018", "'"),  # left single quotation mark
@@ -408,6 +411,20 @@ def main():
                     added_tdk += 1
                 else:
                     added_circ += 1
+
+    # 1b. Give circumflex spellings every suffix the base dictionary has for the plain ones.
+    for plain, hatted in CIRCUMFLEX_TWINS:
+        for word in [w for w in roots_order if w.startswith(plain)]:
+            twin = hatted + word[len(plain):]
+            existed = twin in roots
+            for flag in list(roots[word]) or [None]:
+                if flag is not None:
+                    add_flag(roots_order, roots, twin, flag)
+                elif not existed:
+                    roots[twin] = []
+                    roots_order.append(twin)
+            if not existed:
+                added_circ += 1
 
     # 2. Acronyms & Zemberek proper nouns (KEEPCASE).
     acronym_rows = load_tsv_pairs(args.data_dir / "tr_acronyms.tsv")
