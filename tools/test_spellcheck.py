@@ -124,6 +124,24 @@ def expands_word(word, roots, sfx):
     return False
 
 
+def check_places(path, roots, sfx):
+    """Check the format of tr_places.tsv and that every name in it reached the dictionary."""
+    lines = [s for s in path.read_text(encoding="utf-8").splitlines() if s and not s.startswith("#")]
+    seen = set()
+    for line in lines:
+        name, kind, demonym, source, _english = line.split("\t")
+        assert name not in seen, f"Duplicate place {name}"
+        seen.add(name)
+        assert kind in ("continent", "country", "region", "province", "city", "nature", "language"), line
+        assert source in ("cldr", "wikidata", "curated"), line
+        assert not demonym or demonym[-2:] in ("lı", "li", "lu", "lü"), line
+        for token in f"{name} {demonym}".replace("-", " ").split():
+            low = token.replace("İ", "i").replace("I", "ı").lower()
+            assert token[0].islower() or any(expands_word(w, roots, sfx) for w in (token, low)), f"Missing {token}"
+        assert kind == "language" or not demonym or FLAG_KEEPCASE in roots[demonym.replace("-", " ").split()[-1]]
+    return len(lines)
+
+
 def main():
     parser = argparse.ArgumentParser(description="Validate generated Turkish Hunspell files")
     parser.add_argument("--aff", type=Path, required=True)
@@ -143,7 +161,14 @@ def main():
     aff_text = args.aff.read_text(encoding="utf-8")
     assert "BREAK '\n" in aff_text and "BREAK \u2019\n" in aff_text, "Missing apostrophe BREAK rules"
 
+    places = check_places(args.dic.parent / "data" / "tr_places.tsv", roots, sfx)
+
     must_accept = [
+        # Places, -lı/-li forms and languages (data/tr_places.tsv)
+        "Paris", "Londra", "Moskova", "Bakü", "Üsküp", "Kerkük", "Girne", "Gazimağusa", "Çekya", "Belarus", "Çad",
+        "Çelyabinsk", "Tümen", "Nijniy", "Şizuoka", "Şençen", "Ravalpindi", "Hiroşimalılar", "Kavasaki",
+        "Londralı", "Londralılar", "Parislilerin", "Bakülüyüm", "Üsküplüler", "Üsküplülerin", "Bakülüleri", "Bonnluların", "Berlinliyiz", "Ukraynaca",
+        "Ukraynacayı", "Estoncadan", "Zazacanın", "Vietnamcaya", "Zazaca", "Almancaya",
         # Circumflex words + inflections (harmony & consonant voicing)
         "hâlâ", "kâr", "kârı", "kârda", "kârlı",
         "kâğıt", "kâğıdı", "kâğıda", "kâğıtta", "kâğıtlar",
@@ -260,7 +285,7 @@ def main():
     print(
         f"PASS: {len(roots):,} roots, {len(sfx):,} SFX flags, "
         f"directives={sorted(directives)}, blocks={declared}, "
-        f"{len(must_accept)}/{len(must_accept)} linguistic checks passed."
+        f"{len(must_accept)}/{len(must_accept)} linguistic checks passed, {places} places present."
     )
     return 0
 

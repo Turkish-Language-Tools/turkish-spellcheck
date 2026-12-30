@@ -32,5 +32,6 @@ Please report problems in the [extension repository](https://github.com/Turkish-
 
 ## Licensing
 
+- Place and language names (`data/tr_places.tsv`): Unicode CLDR `tr` locale (**Unicode License v3**, see [data/LICENSE-unicode.txt](data/LICENSE-unicode.txt)), Wikidata labels (**CC0**) and curated additions.
 - This repository, its build scripts, and `tr_TR.aff` / `tr_TR.dic` (derived from `tdd-ai/hunspell-tr`): **Mozilla Public License v2.0 (MPL-2.0)** — see [LICENSE.md](LICENSE.md).
 - Supplementary Zemberek word banks (`data/tr_circumflex_zemberek.tsv`, `data/tr_zemberek_core.tsv`, `data/tr_zemberek_proper.txt`) extracted from [`ahmetaa/zemberek-nlp`](https://github.com/ahmetaa/zemberek-nlp): **Apache License 2.0**.

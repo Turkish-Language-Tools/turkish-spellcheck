@@ -168,6 +168,19 @@ SFX_CLASSES = {
     ),
 }
 
+
+def _demonym_rules(i, a):
+    """Endings after -lı/-li/-lu/-lü (Londralı+lar, Üsküplü+yüm), without apostrophe."""
+    after_plural = "ı" if a == "a" else "i"  # Üsküplüyü but Üsküplülerin
+    return [("0", s.replace("I", after_plural if s.startswith("lAr") else i).replace("A", a), ".") for s in (
+        "yI", "yA", "nIn", "dA", "dAn", "ylA", "dIr", "yIm", "sIn", "yIz", "sInIz", "ydI", "ymIş", "ysA", "sI", "mIz",
+        "lAr", "lArI", "lArIn", "lArA", "lArdA", "lArdAn", "lArlA", "lArdIr", "lIk", "dAki", "nInki",
+    )]
+
+
+for _flag, _i, _a in (("60012", "ı", "a"), ("60013", "i", "e"), ("60014", "u", "a"), ("60015", "ü", "e")):
+    SFX_CLASSES[f"demonym_{_i}"] = (_flag, _demonym_rules(_i, _a))
+
 # Plain stem -> circumflex stem; endings are identical, so inflection can be copied.
 CIRCUMFLEX_TWINS = (("kağı", "kâğı"), ("reklam", "reklâm"), ("imkan", "imkân"), ("erkan", "erkân"))
 
@@ -257,6 +270,35 @@ def tdd_has_word(word, roots, sfx_map):
                 if sfx_map.get(fl) == suf:
                     return True
     return False
+
+
+def tr_lower(word):
+    return word.replace("İ", "i").replace("I", "ı").lower()
+
+
+def add_places(rows, roots_order, roots, sfx_map):
+    """Add data/tr_places.tsv: names (KEEPCASE), inflected language names and -lı/-li forms."""
+    before = len(roots_order)
+
+    def add(word, cls=None):
+        # A capitalized common word (Doğu, Cumhuriyeti) is already accepted.
+        if cls is None and tdd_has_word(tr_lower(word), roots, sfx_map):
+            return
+        add_flag(roots_order, roots, word, FLAG_KEEPCASE)
+        if cls:
+            add_flag(roots_order, roots, word, SFX_CLASSES[cls][0])
+
+    for name, kind, demonym, *_ in rows:
+        if kind == "language":
+            add(name, {"a": "noun_av", "e": "noun_e_v"}.get(name[-1]))
+            continue
+        for token in name.replace("-", " ").split():
+            if token[0].isupper():
+                add(token)
+        if demonym:
+            last = demonym.replace("-", " ").split()[-1]
+            add(last, f"demonym_{last[-1]}")
+    return len(roots_order) - before
 
 
 def add_flag(roots_order, roots, word, flag):
@@ -456,6 +498,9 @@ def main():
             if not existed:
                 added_names += 1
 
+    # 2a'. Places and languages.
+    added_places = add_places(load_tsv_pairs(args.data_dir / "tr_places.tsv"), roots_order, roots, sfx_map)
+
     # 2b. Standard Turkish & SI/unit abbreviations (NOSUGGEST; optional KEEPCASE).
     abbr_path = args.data_dir / "tr_abbreviations.tsv"
     added_abbr = 0
@@ -557,7 +602,7 @@ def main():
 
     print(
         f"Built {args.out_dic} ({len(roots_order):,} entries, base={base_count:,}, "
-        f"+{added_circ} circ/core, +{added_tdk} tdk2023, +{added_acr} acronyms, +{added_abbr} abbrs, +{added_roman} roman, "
+        f"+{added_circ} circ/core, +{added_tdk} tdk2023, +{added_acr} acronyms, +{added_abbr} abbrs, +{added_roman} roman, +{added_places} places, "
         f"+{added_proper} zemberek-proper, +{added_names} names, +{added_ap} apostrophe-suffixes, "
         f"{len(nosuggest_words)} nosuggest, {len(forbidden_words)} forbidden, "
         f"{synced_count} tdk_sync rules)"

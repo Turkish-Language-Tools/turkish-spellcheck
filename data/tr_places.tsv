@@ -1,0 +1,1623 @@
+# Places and languages in Turkish.
+# Format: name<TAB>type<TAB>-lı/-li form (empty when unsure or unused)<TAB>source<TAB>English names
+# English names feed the grammar checker rule (Warsaw'a -> Varşova'ya); ambiguous ones (Jordan, Milan) are left out.
+# Types: continent, country (also territories), region, province (Türkiye), city, nature (seas, rivers, mountains…), language.
+# Sources: cldr = Unicode CLDR 'tr' locale (Unicode License v3); wikidata = Turkish labels of capitals and
+#          widely known cities (CC0); curated = added by hand.
+Afrika	continent	Afrikalı	curated	Africa
+Amerika	continent	Amerikalı	curated	Americas,America
+Asya	continent	Asyalı	curated	Asia
+Avrasya	continent	Avrasyalı	curated	
+Avrupa	continent	Avrupalı	curated	Europe
+Okyanusya	continent	Okyanusyalı	curated	Oceania
+ABD Virjin Adaları	country		cldr	
+Afganistan	country	Afganistanlı	cldr	Afghanistan
+Almanya	country	Almanyalı	cldr	Germany
+Amerika Birleşik Devletleri	country		cldr	United States
+Amerikan Samoası	country		cldr	American Samoa
+Andorra	country	Andorralı	cldr	
+Angola	country	Angolalı	cldr	
+Anguilla	country	Anguillalı	cldr	
+Antarktika	country	Antarktikalı	cldr	Antarctica
+Antigua ve Barbuda	country	Antigua ve Barbudalı	cldr	
+Arjantin	country	Arjantinli	cldr	Argentina
+Arnavutluk	country	Arnavutluklu	cldr	Albania
+Aruba	country	Arubalı	cldr	
+Avustralya	country	Avustralyalı	cldr	Australia
+Avusturya	country	Avusturyalı	cldr	Austria
+Azerbaycan	country	Azerbaycanlı	cldr	Azerbaijan
+Bahamalar	country	Bahamalı	cldr	Bahamas
+Bahreyn	country	Bahreynli	cldr	Bahrain
+Bangladeş	country	Bangladeşli	cldr	Bangladesh
+Barbados	country	Barbadoslu	cldr	
+Batı Sahra	country	Batı Sahralı	cldr	Western Sahara
+Belarus	country	Belaruslu	cldr	
+Belize	country	Belizeli	cldr	
+Belçika	country	Belçikalı	cldr	Belgium
+Benin	country	Beninli	cldr	
+Bermuda	country	Bermudalı	cldr	
+Bhutan	country	Bhutanlı	curated	
+Birleşik Arap Emirlikleri	country		cldr	United Arab Emirates
+Birleşik Krallık	country		cldr	United Kingdom
+Bolivya	country	Bolivyalı	cldr	Bolivia
+Bosna-Hersek	country	Bosna-Hersekli	cldr	
+Botsvana	country	Botsvanalı	cldr	Botswana
+Brezilya	country	Brezilyalı	cldr	Brazil
+Britanya Virjin Adaları	country		cldr	British Virgin Islands
+Brunei	country	Bruneili	cldr	
+Bulgaristan	country	Bulgaristanlı	cldr	Bulgaria
+Burkina Faso	country	Burkina Fasolu	cldr	
+Burma	country	Burmalı	curated	
+Burundi	country	Burundili	cldr	
+Butan	country	Butanlı	cldr	
+Cabo Verde	country		cldr	
+Cayman Adaları	country		cldr	Cayman Islands
+Cebelitarık	country	Cebelitarıklı	cldr	Gibraltar
+Cezayir	country	Cezayirli	cldr	Algeria,Algiers
+Cibuti	country	Cibutili	cldr	Djibouti
+Cook Adaları	country		cldr	Cook Islands
+Curaçao	country	Curaçaolu	cldr	
+Danimarka	country	Danimarkalı	cldr	Denmark
+Dominik Cumhuriyeti	country		cldr	Dominican Republic
+Dominika	country	Dominikalı	cldr	
+Doğu Timor	country	Doğu Timorlu	cldr	East Timor
+Ekvador	country	Ekvadorlu	cldr	Ecuador
+Ekvator Ginesi	country		cldr	Equatorial Guinea
+El Salvador	country	El Salvadorlu	cldr	
+Endonezya	country	Endonezyalı	cldr	Indonesia
+Eritre	country	Eritreli	cldr	Eritrea
+Ermenistan	country	Ermenistanlı	cldr	Armenia
+Estonya	country	Estonyalı	cldr	Estonia
+Esvatini	country	Esvatinili	cldr	Eswatini
+Etiyopya	country	Etiyopyalı	cldr	Ethiopia
+Falkland Adaları	country		cldr	Falkland Islands
+Faroe Adaları	country		cldr	Faroe Islands
+Fas	country	Faslı	cldr	Morocco
+Fiji	country	Fijili	cldr	
+Fildişi Sahili	country		cldr	Ivory Coast
+Filipinler	country	Filipinli	cldr	Philippines
+Filistin	country	Filistinli	cldr	Palestine
+Finlandiya	country	Finlandiyalı	cldr	Finland
+Fransa	country	Fransalı	cldr	France
+Fransız Guyanası	country		cldr	French Guiana
+Fransız Polinezyası	country		cldr	French Polynesia
+Gabon	country	Gabonlu	cldr	
+Gambiya	country	Gambiyalı	cldr	Gambia
+Gana	country	Ganalı	cldr	Ghana
+Gine	country	Gineli	cldr	Guinea
+Gine-Bissau	country	Gine-Bissaulu	cldr	Guinea-Bissau
+Grenada	country	Grenadalı	cldr	
+Grönland	country	Grönlandlı	cldr	Greenland
+Guadeloupe	country		cldr	
+Guam	country	Guamlı	cldr	
+Guatemala	country	Guatemalalı	cldr	
+Guernsey	country		cldr	
+Guyana	country	Guyanalı	cldr	
+Güney Afrika	country	Güney Afrikalı	cldr	South Africa
+Güney Kore	country	Güney Koreli	cldr	South Korea
+Güney Sudan	country	Güney Sudanlı	cldr	South Sudan
+Gürcistan	country	Gürcistanlı	cldr	
+Haiti	country	Haitili	cldr	
+Hindistan	country	Hindistanlı	cldr	India
+Hollanda	country	Hollandalı	cldr	Netherlands,Holland
+Honduras	country	Honduraslı	cldr	
+Hong Kong	country	Hong Konglu	cldr	
+Hırvatistan	country	Hırvatistanlı	cldr	Croatia
+Irak	country	Iraklı	cldr	Iraq
+Jamaika	country	Jamaikalı	cldr	Jamaica
+Japonya	country	Japonyalı	cldr	Japan
+Jersey	country		cldr	
+Kamboçya	country	Kamboçyalı	cldr	Cambodia
+Kamerun	country	Kamerunlu	cldr	Cameroon
+Kanada	country	Kanadalı	cldr	Canada
+Kanarya Adaları	country		cldr	Canary Islands
+Karadağ	country	Karadağlı	cldr	Montenegro
+Katar	country	Katarlı	cldr	Qatar
+Kazakistan	country	Kazakistanlı	cldr	Kazakhstan
+Kenya	country	Kenyalı	cldr	
+Kiribati	country	Kiribatili	cldr	
+Kolombiya	country	Kolombiyalı	cldr	Colombia
+Komorlar	country	Komorlu	cldr	Comoros
+Kongo	country	Kongolu	cldr	
+Kongo Cumhuriyeti	country		cldr	
+Kongo Demokratik Cumhuriyeti	country		cldr	
+Kosova	country	Kosovalı	cldr	Kosovo
+Kosta Rika	country	Kosta Rikalı	cldr	Costa Rica
+Kuveyt	country	Kuveytli	cldr	Kuwait
+Kuzey Kore	country	Kuzey Koreli	cldr	North Korea
+Kuzey Makedonya	country	Kuzey Makedonyalı	cldr	North Macedonia
+Kuzey Mariana Adaları	country		cldr	Northern Mariana Islands
+Küba	country	Kübalı	cldr	Cuba
+Kıbrıs	country	Kıbrıslı	cldr	Cyprus
+Kırgızistan	country	Kırgızistanlı	cldr	Kyrgyzstan
+Laos	country	Laoslu	cldr	
+Lesotho	country	Lesotholu	cldr	
+Letonya	country	Letonyalı	cldr	Latvia
+Liberya	country	Liberyalı	cldr	Liberia
+Libya	country	Libyalı	cldr	
+Liechtenstein	country		cldr	
+Lihtenştayn	country	Lihtenştaynlı	curated	
+Litvanya	country	Litvanyalı	cldr	Lithuania
+Lübnan	country	Lübnanlı	cldr	Lebanon
+Lüksemburg	country	Lüksemburglu	cldr	Luxembourg
+Macaristan	country	Macaristanlı	cldr	Hungary
+Madagaskar	country	Madagaskarlı	cldr	Madagascar
+Makao	country	Makaolu	cldr	Macao,Macau
+Malavi	country	Malavili	cldr	Malawi
+Maldivler	country	Maldivli	cldr	Maldives
+Malezya	country	Malezyalı	cldr	Malaysia
+Mali	country	Malili	cldr	
+Malta	country	Maltalı	cldr	
+Man Adası	country		cldr	Isle of Man
+Marshall Adaları	country		cldr	Marshall Islands
+Martinik	country	Martinikli	cldr	Martinique
+Mauritius	country	Mauritiuslu	cldr	
+Mayotte	country		cldr	
+Meksika	country	Meksikalı	cldr	Mexico
+Mikronezya	country	Mikronezyalı	cldr	Micronesia
+Moldova	country	Moldovalı	cldr	
+Monako	country	Monakolu	cldr	Monaco
+Montserrat	country	Montserratlı	cldr	
+Moritanya	country	Moritanyalı	cldr	Mauritania
+Mozambik	country	Mozambikli	cldr	Mozambique
+Moğolistan	country	Moğolistanlı	cldr	Mongolia
+Myanmar	country	Myanmarlı	cldr	
+Mısır	country	Mısırlı	cldr	Egypt
+Namibya	country	Namibyalı	cldr	Namibia
+Nauru	country	Naurulu	cldr	
+Nepal	country	Nepalli	cldr	
+Nijer	country	Nijerli	cldr	Niger
+Nijerya	country	Nijeryalı	cldr	Nigeria
+Nikaragua	country	Nikaragualı	cldr	Nicaragua
+Niue	country		cldr	
+Norveç	country	Norveçli	cldr	Norway
+Orta Afrika Cumhuriyeti	country		cldr	Central African Republic
+Pakistan	country	Pakistanlı	cldr	
+Palau	country	Palaulu	cldr	
+Panama	country	Panamalı	cldr	
+Papua Yeni Gine	country	Papua Yeni Gineli	cldr	Papua New Guinea
+Paraguay	country	Paraguaylı	cldr	
+Peru	country	Perulu	cldr	
+Polonya	country	Polonyalı	cldr	Poland
+Portekiz	country	Portekizli	cldr	Portugal
+Porto Riko	country	Porto Rikolu	cldr	Puerto Rico
+Reunion	country	Reunionlu	cldr	
+Romanya	country	Romanyalı	cldr	Romania
+Ruanda	country	Ruandalı	cldr	Rwanda
+Rusya	country	Rusyalı	cldr	Russia
+Saint Barthelemy	country		cldr	
+Saint Helena	country		cldr	
+Saint Kitts ve Nevis	country		cldr	
+Saint Lucia	country		cldr	
+Saint Martin	country		cldr	
+Saint Vincent ve Grenadinler	country		cldr	
+Samoa	country	Samoalı	cldr	
+San Marino	country	San Marinolu	cldr	
+Sao Tome ve Principe	country		cldr	
+Senegal	country	Senegalli	cldr	
+Seyşeller	country	Seyşelli	cldr	Seychelles
+Sierra Leone	country	Sierra Leoneli	cldr	
+Singapur	country	Singapurlu	cldr	Singapore
+Sint Maarten	country	Sint Maartenli	cldr	
+Slovakya	country	Slovakyalı	cldr	Slovakia
+Slovenya	country	Slovenyalı	cldr	Slovenia
+Solomon Adaları	country		cldr	Solomon Islands
+Somali	country	Somalili	cldr	Somalia
+Sri Lanka	country	Sri Lankalı	cldr	
+Sudan	country	Sudanlı	cldr	
+Surinam	country	Surinamlı	cldr	Suriname
+Suriye	country	Suriyeli	cldr	Syria
+Suudi Arabistan	country	Suudi Arabistanlı	cldr	Saudi Arabia
+Svaziland	country	Svazilandlı	cldr	Swaziland
+Sırbistan	country	Sırbistanlı	cldr	Serbia
+Tacikistan	country	Tacikistanlı	cldr	Tajikistan
+Tanzanya	country	Tanzanyalı	cldr	Tanzania
+Tayland	country	Taylandlı	cldr	Thailand
+Tayvan	country	Tayvanlı	cldr	Taiwan
+Timor-Leste	country		cldr	
+Togo	country	Togolu	cldr	
+Tokelau	country	Tokelaulu	cldr	
+Tonga	country	Tongalı	cldr	
+Trinidad ve Tobago	country	Trinidad ve Tobagolu	cldr	
+Tunus	country	Tunuslu	cldr	Tunisia,Tunis
+Turks ve Caicos Adaları	country		cldr	
+Tuvalu	country	Tuvalulu	cldr	
+Türkiye	country	Türkiyeli	cldr	Turkey
+Türkmenistan	country	Türkmenistanlı	cldr	Turkmenistan
+Uganda	country	Ugandalı	cldr	
+Ukrayna	country	Ukraynalı	cldr	Ukraine
+Umman	country	Ummanlı	cldr	Oman
+Uruguay	country	Uruguaylı	cldr	
+Vanuatu	country	Vanuatulu	cldr	
+Vatikan	country	Vatikanlı	cldr	Vatican City,Vatican
+Venezuela	country	Venezuelalı	cldr	
+Vietnam	country	Vietnamlı	cldr	
+Yemen	country	Yemenli	cldr	
+Yeni Kaledonya	country	Yeni Kaledonyalı	cldr	New Caledonia
+Yeni Zelanda	country	Yeni Zelandalı	cldr	New Zealand
+Yunanistan	country	Yunanistanlı	cldr	Greece
+Zambiya	country	Zambiyalı	cldr	Zambia
+Zimbabve	country	Zimbabveli	cldr	Zimbabwe
+Çad	country	Çadlı	cldr	
+Çek Cumhuriyeti	country		cldr	Czech Republic
+Çekya	country	Çekyalı	cldr	Czechia
+Çin	country	Çinli	cldr	China
+Özbekistan	country	Özbekistanlı	cldr	Uzbekistan
+Ürdün	country	Ürdünlü	cldr	
+İngiltere	country	İngiltereli	curated	England
+İran	country	İranlı	cldr	Iran
+İrlanda	country	İrlandalı	cldr	Ireland
+İspanya	country	İspanyalı	cldr	Spain
+İsrail	country	İsrailli	cldr	Israel
+İsveç	country	İsveçli	cldr	Sweden
+İsviçre	country	İsviçreli	cldr	Switzerland
+İtalya	country	İtalyalı	cldr	Italy
+İzlanda	country	İzlandalı	cldr	Iceland
+Şili	country	Şilili	cldr	Chile
+Abhazya	region	Abhazyalı	curated	Abkhazia
+Acara	region	Acaralı	curated	Adjara,Ajara
+Aiçi	region	Aiçili	curated	Aichi
+Alaska	region	Alaskalı	curated	
+Alsas	region	Alsaslı	curated	
+Anadolu	region	Anadolulu	curated	Anatolia
+Andra Pradeş	region	Andra Pradeşli	curated	Andhra Pradesh
+Arunaçal Pradeş	region	Arunaçal Pradeşli	curated	Arunachal Pradesh
+Balkan	region		curated	
+Balkanlar	region	Balkanlı	curated	Balkans
+Baltık	region		curated	
+Bask	region		curated	
+Batı Bengal	region	Batı Bengalli	curated	West Bengal
+Batı Şeria	region	Batı Şerialı	curated	West Bank
+Bavyera	region	Bavyeralı	curated	Bavaria
+Başkurdistan	region	Başkurdistanlı	curated	Bashkortostan
+Belucistan	region	Belucistanlı	curated	Balochistan,Baluchistan
+Bengal	region	Bengalli	curated	
+Besarabya	region	Besarabyalı	curated	
+Borneo	region	Borneolu	curated	
+Bosna	region	Bosnalı	curated	Bosnia
+Boğdan	region	Boğdanlı	curated	
+Bretanya	region	Bretanyalı	curated	
+Britanya	region	Britanyalı	curated	
+Buryatya	region	Buryatyalı	curated	Buryatia
+Cava	region	Cavalı	curated	
+Cecu	region	Ceculu	curated	Jeju
+Ciangsu	region	Ciangsulu	curated	Jiangsu
+Ciangşi	region	Ciangşili	curated	Jiangxi
+Dağlık Karabağ	region	Dağlık Karabağlı	curated	Nagorno-Karabakh
+Dağıstan	region	Dağıstanlı	curated	Dagestan
+Dobruca	region	Dobrucalı	curated	
+Doğu Türkistan	region	Doğu Türkistanlı	curated	East Turkestan
+Eflak	region	Eflaklı	curated	
+Endülüs	region	Endülüslü	curated	
+Epir	region	Epirli	curated	Epirus
+Flandre	region		curated	
+Florida	region	Floridalı	curated	
+Fucian	region	Fucianlı	curated	Fujian
+Gagavuzya	region	Gagavuzyalı	curated	
+Galiçya	region	Galiçyalı	curated	
+Galler	region	Gallerli	curated	Wales
+Girit	region	Giritli	curated	Crete
+Golan Tepeleri	region		curated	Golan Heights
+Guangşi	region	Guangşili	curated	Guangxi
+Guyçou	region	Guyçoulu	curated	Guizhou
+Gücerat	region	Güceratlı	curated	Gujarat
+Güney Amerika	region	Güney Amerikalı	curated	South America
+Güney Osetya	region	Güney Osetyalı	curated	South Ossetia
+Hadramut	region	Hadramutlu	curated	Hadhramaut,Hadramaut
+Hakasya	region	Hakasyalı	curated	Khakassia
+Havai	region	Havaili	curated	
+Hawaii	region	Hawaiili	curated	
+Hayber Pahtunhva	region	Hayber Pahtunhvalı	curated	Khyber Pakhtunkhwa
+Helmend	region	Helmendli	curated	Helmand
+Hersek	region	Hersekli	curated	
+Hicaz	region	Hicazlı	curated	Hejaz
+Himaçal Pradeş	region	Himaçal Pradeşli	curated	Himachal Pradesh
+Hokkaido	region	Hokkaidolu	curated	
+Honşu	region	Honşulu	curated	Honshu
+Horasan	region	Horasanlı	curated	Khorasan
+Huzistan	region	Huzistanlı	curated	Khuzestan
+Kafkasya	region	Kafkasyalı	curated	
+Kaliforniya	region	Kaliforniyalı	curated	California
+Kalmukya	region	Kalmukyalı	curated	Kalmykia
+Kamçatka	region	Kamçatkalı	curated	Kamchatka
+Karabağ	region	Karabağlı	curated	Karabakh
+Karakalpakistan	region	Karakalpakistanlı	curated	
+Karayipler	region	Karayipli	curated	Caribbean
+Karelya	region	Karelyalı	curated	Karelia
+Kastilya	region	Kastilyalı	curated	
+Katalonya	region	Katalonyalı	curated	Catalonia
+Keşmir	region	Keşmirli	curated	Kashmir
+Korfu	region	Korfulu	curated	Corfu
+Korsika	region	Korsikalı	curated	Corsica
+Kuzey Amerika	region	Kuzey Amerikalı	curated	North America
+Kuzey Osetya	region	Kuzey Osetyalı	curated	North Ossetia
+Kyuşu	region	Kyuşulu	curated	Kyushu
+Kürdistan	region	Kürdistanlı	curated	
+Kırım	region	Kırımlı	curated	Crimea
+Laponya	region	Laponyalı	curated	
+Latin Amerika	region	Latin Amerikalı	curated	Latin America
+Lombardiya	region	Lombardiyalı	curated	
+Madya Pradeş	region	Madya Pradeşli	curated	Madhya Pradesh
+Maharaştra	region	Maharaştralı	curated	Maharashtra
+Makedonya	region	Makedonyalı	curated	Macedonia
+Mançurya	region	Mançuryalı	curated	
+Maveraünnehir	region	Maveraünnehirli	curated	
+Mağrip	region	Mağripli	curated	
+Melanezya	region	Melanezyalı	curated	Melanesia
+Mezopotamya	region	Mezopotamyalı	curated	Mesopotamia
+Midilli	region	Midillili	curated	Lesbos
+Mordovya	region	Mordovyalı	curated	Mordovia
+Necid	region	Necidli	curated	Najd
+Ninova	region	Ninovalı	curated	Nineveh
+Normandiya	region	Normandiyalı	curated	Normandy
+Okinava	region	Okinavalı	curated	Okinawa
+Ontario	region	Ontariolu	curated	
+Orta Asya	region	Orta Asyalı	curated	Central Asia
+Orta Doğu	region	Orta Doğulu	curated	Middle East
+Osetya	region	Osetyalı	curated	Ossetia
+Patagonya	region	Patagonyalı	curated	
+Peloponez	region	Peloponezli	curated	Peloponnese
+Pencap	region	Pencaplı	curated	Punjab
+Polinezya	region	Polinezyalı	curated	Polynesia
+Provence	region	Provenceli	curated	
+Prusya	region	Prusyalı	curated	
+Quebec	region	Quebecli	curated	
+Queensland	region		curated	
+Racastan	region	Racastanlı	curated	Rajasthan
+Rodos	region	Rodoslu	curated	Rhodes
+Rumeli	region	Rumelili	curated	
+Sahalin	region	Sahalinli	curated	Sakhalin
+Saksonya	region	Saksonyalı	curated	Saxony
+Sakız	region	Sakızlı	curated	Chios
+Sardinya	region	Sardinyalı	curated	Sardinia
+Sibirya	region	Sibiryalı	curated	Siberia
+Sicilya	region	Sicilyalı	curated	Sicily
+Sincan	region	Sincanlı	curated	Xinjiang
+Sind	region	Sindli	curated	Sindh
+Sisam	region	Sisamlı	curated	Samos
+Siçuan	region	Siçuanlı	curated	Sichuan,Szechuan
+Sulawesi	region		curated	
+Sumatra	region	Sumatralı	curated	
+Tataristan	region	Tataristanlı	curated	Tatarstan
+Tazmanya	region	Tazmanyalı	curated	Tasmania
+Teksas	region	Teksaslı	curated	Texas
+Teselya	region	Teselyalı	curated	Thessaly
+Tibet	region	Tibetli	curated	
+Toskana	region	Toskanalı	curated	Tuscany
+Toçigi	region	Toçigili	curated	Tochigi
+Trakya	region	Trakyalı	curated	Thrace
+Transilvanya	region	Transilvanyalı	curated	
+Tuva	region	Tuvalı	curated	
+Udmurtya	region	Udmurtyalı	curated	Udmurtia
+Uttar Pradeş	region	Uttar Pradeşli	curated	Uttar Pradesh
+Uzak Doğu	region	Uzak Doğulu	curated	
+Vestfalya	region	Vestfalyalı	curated	
+Yakutistan	region	Yakutistanlı	curated	
+Yakın Doğu	region	Yakın Doğulu	curated	
+Yamanaşi	region	Yamanaşili	curated	Yamanashi
+Yünnan	region	Yünnanlı	curated	Yunnan
+Zufar	region	Zufarlı	curated	Dhofar
+Çeciang	region	Çecianglı	curated	Zhejiang
+Çeçenistan	region	Çeçenistanlı	curated	Chechnya
+Çinghay	region	Çinghaylı	curated	Qinghai
+Çukotka	region	Çukotkalı	curated	Chukotka
+Çuvaşistan	region	Çuvaşistanlı	curated	Chuvashia
+İnguşetya	region	İnguşetyalı	curated	Ingushetia
+İskandinavya	region	İskandinavyalı	curated	Scandinavia
+İskoçya	region	İskoçyalı	curated	Scotland
+İç Moğolistan	region	İç Moğolistanlı	curated	Inner Mongolia
+Şansi	region	Şansili	curated	Shanxi
+Şantung	region	Şantunglu	curated	Shandong
+Şensi	region	Şensili	curated	Shaanxi
+Şiga	region	Şigalı	curated	Shiga
+Şikoku	region	Şikokulu	curated	Shikoku
+Şimane	region	Şimaneli	curated	Shimane
+Adana	province	Adanalı	curated	
+Adıyaman	province	Adıyamanlı	curated	
+Afyonkarahisar	province	Afyonkarahisarlı	curated	
+Aksaray	province	Aksaraylı	curated	
+Amasya	province	Amasyalı	curated	
+Ankara	province	Ankaralı	curated	
+Antalya	province	Antalyalı	curated	
+Ardahan	province	Ardahanlı	curated	
+Artvin	province	Artvinli	curated	
+Aydın	province	Aydınlı	curated	
+Ağrı	province	Ağrılı	curated	
+Balıkesir	province	Balıkesirli	curated	
+Bartın	province	Bartınlı	curated	
+Batman	province	Batmanlı	curated	
+Bayburt	province	Bayburtlu	curated	
+Bilecik	province	Bilecikli	curated	
+Bingöl	province	Bingöllü	curated	
+Bitlis	province	Bitlisli	curated	
+Bolu	province	Bolulu	curated	
+Burdur	province	Burdurlu	curated	
+Bursa	province	Bursalı	curated	
+Denizli	province	Denizlili	curated	
+Diyarbakır	province	Diyarbakırlı	curated	
+Düzce	province	Düzceli	curated	
+Edirne	province	Edirneli	curated	
+Elazığ	province	Elazığlı	curated	
+Erzincan	province	Erzincanlı	curated	
+Erzurum	province	Erzurumlu	curated	
+Eskişehir	province	Eskişehirli	curated	
+Gaziantep	province	Gaziantepli	curated	
+Giresun	province	Giresunlu	curated	
+Gümüşhane	province	Gümüşhaneli	curated	
+Hakkâri	province	Hakkârili	curated	
+Hatay	province	Hataylı	curated	
+Isparta	province	Ispartalı	curated	
+Iğdır	province	Iğdırlı	curated	
+Kahramanmaraş	province	Kahramanmaraşlı	curated	
+Karabük	province	Karabüklü	curated	
+Karaman	province	Karamanlı	curated	
+Kars	province	Karslı	curated	
+Kastamonu	province	Kastamonulu	curated	
+Kayseri	province	Kayserili	curated	
+Kilis	province	Kilisli	curated	
+Kocaeli	province	Kocaelili	curated	
+Konya	province	Konyalı	curated	
+Kütahya	province	Kütahyalı	curated	
+Kırklareli	province	Kırklarelili	curated	
+Kırıkkale	province	Kırıkkaleli	curated	
+Kırşehir	province	Kırşehirli	curated	
+Malatya	province	Malatyalı	curated	
+Manisa	province	Manisalı	curated	
+Mardin	province	Mardinli	curated	
+Mersin	province	Mersinli	curated	
+Muğla	province	Muğlalı	curated	
+Muş	province	Muşlu	curated	
+Nevşehir	province	Nevşehirli	curated	
+Niğde	province	Niğdeli	curated	
+Ordu	province	Ordulu	curated	
+Osmaniye	province	Osmaniyeli	curated	
+Rize	province	Rizeli	curated	
+Sakarya	province	Sakaryalı	curated	
+Samsun	province	Samsunlu	curated	
+Siirt	province	Siirtli	curated	
+Sinop	province	Sinoplu	curated	
+Sivas	province	Sivaslı	curated	
+Tekirdağ	province	Tekirdağlı	curated	
+Tokat	province	Tokatlı	curated	
+Trabzon	province	Trabzonlu	curated	
+Tunceli	province	Tuncelili	curated	
+Uşak	province	Uşaklı	curated	
+Van	province	Vanlı	curated	
+Yalova	province	Yalovalı	curated	
+Yozgat	province	Yozgatlı	curated	
+Zonguldak	province	Zonguldaklı	curated	
+Çanakkale	province	Çanakkaleli	curated	
+Çankırı	province	Çankırılı	curated	
+Çorum	province	Çorumlu	curated	
+İstanbul	province	İstanbullu	curated	Istanbul
+İzmir	province	İzmirli	curated	Izmir
+Şanlıurfa	province	Şanlıurfalı	curated	
+Şırnak	province	Şırnaklı	curated	
+Aachen	city	Aachenli	curated	
+Abidjan	city	Abidjanlı	wikidata	
+Abu Dabi	city	Abu Dabili	wikidata	Abu Dhabi
+Acapulco	city	Acapulcolu	wikidata	
+Addis Ababa	city	Addis Ababalı	wikidata	
+Adelaide	city		wikidata	
+Aden	city	Adenli	wikidata	
+Afrin	city	Afrinli	curated	
+Agadir	city	Agadirli	wikidata	
+Agra	city	Agralı	wikidata	
+Ahmedabad	city	Ahmedabadlı	wikidata	
+Ahıska	city	Ahıskalı	curated	Akhaltsikhe
+Akabe	city	Akabeli	curated	Aqaba
+Akaşi	city	Akaşili	curated	Akashi
+Akihabara	city	Akihabaralı	curated	
+Akka	city	Akkalı	curated	
+Akmescit	city	Akmescitli	curated	
+Akra	city	Akralı	wikidata	
+Aktau	city	Aktaulu	curated	
+Aktöbe	city	Aktöbeli	curated	Aktobe
+Albuquerque	city		wikidata	
+Aligar	city	Aligarlı	curated	Aligarh
+Allahabad	city	Allahabadlı	wikidata	
+Almatı	city	Almatılı	wikidata	Almaty
+Amman	city	Ammanlı	wikidata	
+Amritsar	city	Amritsarlı	wikidata	
+Amsterdam	city	Amsterdamlı	wikidata	
+Andican	city	Andicanlı	curated	Andijan
+Andorra la Vella	city		wikidata	
+Antananarivo	city	Antananarivolu	wikidata	
+Anvers	city	Anversli	wikidata	Antwerp
+Apia	city	Apialı	wikidata	
+Arequipa	city		wikidata	
+Arhangelsk	city	Arhangelskli	curated	Arkhangelsk
+Asahikava	city	Asahikavalı	curated	Asahikawa
+Asmara	city	Asmaralı	wikidata	
+Astana	city	Astanalı	wikidata	
+Astrahan	city	Astrahanlı	curated	Astrakhan
+Asvan	city	Asvanlı	curated	Aswan
+Asyut	city	Asyutlu	curated	
+Atina	city	Atinalı	wikidata	Athens
+Atlanta	city	Atlantalı	curated	
+Atırau	city	Atıraulu	curated	
+Auckland	city		wikidata	
+Augsburg	city	Augsburglu	curated	
+Austin	city	Austinli	wikidata	
+Aşkabat	city	Aşkabatlı	wikidata	Ashgabat
+Baden-Baden	city		curated	
+Bahavalpur	city	Bahavalpurlu	curated	Bahawalpur
+Bahçesaray	city	Bahçesaraylı	curated	
+Bakü	city	Bakülü	wikidata	Baku
+Balaşiha	city	Balaşihalı	curated	Balashikha
+Bali	city	Balili	curated	
+Baltimore	city		curated	
+Bamako	city	Bamakolu	wikidata	
+Bandar Seri Begavan	city	Bandar Seri Begavanlı	wikidata	
+Bandung	city	Bandunglu	wikidata	
+Bangalor	city	Bangalorlu	curated	Bangalore,Bengaluru
+Bangkok	city	Bangkoklu	wikidata	
+Bangui	city	Banguili	wikidata	
+Banja Luka	city		curated	
+Banjul	city	Banjullu	wikidata	
+Banyaluka	city	Banyalukalı	curated	
+Baranoviçi	city	Baranoviçili	curated	Baranavichy
+Bari	city	Barili	curated	
+Barnaul	city	Barnaullu	wikidata	
+Barranquilla	city		wikidata	
+Barselona	city	Barselonalı	wikidata	Barcelona
+Basra	city	Basralı	wikidata	Basrah
+Basseterre	city		wikidata	
+Batum	city	Batumlu	curated	Batumi
+Bazel	city	Bazelli	curated	
+Bağdat	city	Bağdatlı	wikidata	Baghdad
+Belfast	city	Belfastlı	curated	
+Belgrad	city	Belgradlı	wikidata	Belgrade
+Belo Horizonte	city		wikidata	
+Benares	city	Benaresli	wikidata	
+Bender Abbas	city	Bender Abbaslı	curated	Bandar Abbas
+Berdyansk	city	Berdyansklı	curated	Berdiansk
+Bergen	city	Bergenli	curated	
+Berlin	city	Berlinli	wikidata	
+Bern	city	Bernli	wikidata	
+Beyrut	city	Beyrutlu	wikidata	Beirut
+Beytüllahim	city	Beytüllahimli	curated	Bethlehem
+Bilbao	city	Bilbaolu	curated	
+Bingazi	city	Bingazili	wikidata	Benghazi
+Bircend	city	Bircendli	curated	Birjand
+Birmingham	city		wikidata	
+Birüssebi	city	Birüssebili	curated	Beersheba
+Bissau	city		wikidata	
+Bişkek	city	Bişkekli	wikidata	Bishkek
+Blagoveşçensk	city	Blagoveşçenskli	curated	Blagoveshchensk
+Bloemfontein	city		wikidata	
+Bogota	city	Bogotalı	curated	
+Bolonya	city	Bolonyalı	curated	
+Bonn	city	Bonnlu	curated	
+Bopal	city	Bopallı	curated	Bhopal
+Bordeaux	city		curated	
+Boston	city	Bostonlu	wikidata	
+Braga	city	Bragalı	curated	
+Bratislava	city	Bratislavalı	wikidata	
+Brazavil	city	Brazavilli	curated	
+Brazzaville	city		wikidata	
+Bremen	city	Bremenli	wikidata	
+Bridgetown	city		wikidata	
+Brisbane	city		wikidata	
+Bristol	city	Bristollu	curated	
+Brno	city	Brnolu	curated	
+Brugge	city		curated	
+Brüksel	city	Brükselli	curated	Brussels
+Bubanesvar	city	Bubanesvarlı	curated	Bhubaneswar
+Budapeşte	city	Budapeşteli	wikidata	Budapest
+Buenos Aires	city		wikidata	
+Buffalo	city	Buffalolu	curated	
+Buhara	city	Buharalı	curated	Bukhara
+Bujumbura	city	Bujumburalı	wikidata	
+Burgaz	city	Burgazlı	curated	Burgas
+Burucerd	city	Burucerdli	curated	Borujerd
+Busan	city	Busanlı	wikidata	
+Buşehr	city	Buşehrli	curated	Bushehr
+Bükreş	city	Bükreşli	wikidata	Bucharest
+Cabalpur	city	Cabalpurlu	curated	Jabalpur
+Cakarta	city	Cakartalı	wikidata	Jakarta
+Calandar	city	Calandarlı	curated	Jalandhar
+Calgary	city		wikidata	
+Cali	city	Calili	wikidata	
+Cambridge	city		curated	
+Cammu	city	Cammulu	curated	Jammu
+Camnagar	city	Camnagarlı	curated	Jamnagar
+Canberra	city	Canberralı	wikidata	
+Cannes	city		curated	
+Cansi	city	Cansili	curated	Jhansi
+Cape Town	city		curated	
+Cardiff	city	Cardiffli	curated	
+Castries	city		wikidata	
+Caypur	city	Caypurlu	curated	Jaipur
+Celalabad	city	Celalabadlı	curated	Jalalabad
+Celum	city	Celumlu	curated	Jhelum
+Cemşidpur	city	Cemşidpurlu	curated	Jamshedpur
+Cenevre	city	Cenevreli	curated	Geneva
+Cenova	city	Cenovalı	wikidata	Genoa
+Cerablus	city	Cerabluslu	curated	Jarabulus
+Charlotte	city		wikidata	
+Chicago	city	Chicagolu	curated	
+Cidde	city	Ciddeli	wikidata	Jeddah
+Cinan	city	Cinanlı	curated	Jinan
+Cincinnati	city	Cincinnatili	curated	
+Cleveland	city	Clevelandlı	curated	
+Codpur	city	Codpurlu	curated	Jodhpur
+Columbus	city	Columbuslu	wikidata	
+Cork	city	Corklu	curated	
+Cotonou	city		wikidata	
+Curitiba	city	Curitibalı	wikidata	
+Cusco	city	Cuscolu	curated	
+Cuzco	city	Cuzcolu	curated	
+Daegu	city	Daegulu	wikidata	
+Dakar	city	Dakarlı	wikidata	
+Dakka	city	Dakkalı	curated	Dhaka
+Dalian	city	Dalianlı	wikidata	
+Dallas	city	Dallaslı	wikidata	
+Darfur	city	Darfurlu	curated	
+Darhan	city	Darhanlı	curated	Darkhan
+Darüsselam	city	Darüsselamlı	wikidata	
+Debrecen	city	Debrecenli	curated	
+Dedeağaç	city	Dedeağaçlı	curated	Alexandroupoli,Alexandroupolis
+Dehra Dun	city	Dehra Dunlu	curated	Dehradun
+Delhi	city	Delhili	wikidata	
+Demmam	city	Demmamlı	curated	Dammam
+Denpasar	city	Denpasarlı	wikidata	
+Denver	city	Denverli	wikidata	
+Dera	city	Deralı	curated	Daraa
+Dera Gazi Han	city	Dera Gazi Hanlı	curated	Dera Ghazi Khan
+Derne	city	Derneli	curated	Derna
+Detroit	city	Detroitli	wikidata	
+Deyrizor	city	Deyrizorlu	curated	Deir ez-Zor
+Dijon	city	Dijonlu	curated	
+Dimyat	city	Dimyatlı	curated	Damietta
+Dizful	city	Dizfullu	curated	Dezful
+Dnipro	city	Dniprolu	wikidata	
+Dobriç	city	Dobriçli	curated	Dobrich
+Dodoma	city	Dodomalı	wikidata	
+Doha	city	Dohalı	wikidata	
+Dohuk	city	Dohuklu	curated	
+Donetsk	city	Donetskli	wikidata	
+Dortmund	city	Dortmundlu	wikidata	
+Douala	city		wikidata	
+Dresden	city	Dresdenli	wikidata	
+Dubai	city	Dubaili	wikidata	
+Dublin	city	Dublinli	wikidata	
+Dubrovnik	city	Dubrovnikli	curated	
+Duhok	city	Duhoklu	curated	
+Duisburg	city	Duisburglu	wikidata	
+Durban	city	Durbanlı	wikidata	
+Duşanbe	city	Duşanbeli	wikidata	Dushanbe
+Dzerjinsk	city	Dzerjinskli	curated	Dzerzhinsk
+Düsseldorf	city	Düsseldorflu	wikidata	
+Ecmir	city	Ecmirli	curated	Ajmer
+Edinburgh	city		curated	
+Edmonton	city	Edmontonlu	wikidata	
+Eindhoven	city	Eindhovenli	curated	
+El Halil	city	El Halilli	curated	Hebron
+El Paso	city	El Pasolu	wikidata	
+Erbil	city	Erbilli	wikidata	
+Erdebil	city	Erdebilli	curated	Ardabil
+Eriha	city	Erihalı	curated	Jericho
+Erivan	city	Erivanlı	wikidata	Yerevan
+Eski Zağra	city	Eski Zağralı	curated	Stara Zagora
+Essen	city	Essenli	wikidata	
+Evrengabad	city	Evrengabadlı	curated	Aurangabad
+Eylat	city	Eylatlı	curated	Eilat
+Eçmiyadzin	city	Eçmiyadzinli	curated	Echmiadzin
+Faysalabad	city	Faysalabadlı	wikidata	Faisalabad
+Felluce	city	Felluceli	curated	Fallujah
+Fergana	city	Ferganalı	curated	
+Filadelfiya	city	Filadelfiyalı	curated	Philadelphia
+Filibe	city	Filibeli	curated	Plovdiv
+Floransa	city	Floransalı	curated	
+Fort Worth	city		wikidata	
+Frankfurt	city	Frankfurtlu	wikidata	
+Freetown	city		wikidata	
+Freiburg	city	Freiburglu	curated	
+Fresno	city	Fresnolu	wikidata	
+Fucisava	city	Fucisavalı	curated	Fujisawa
+Fukuoka	city	Fukuokalı	wikidata	
+Fukuşima	city	Fukuşimalı	curated	Fukushima
+Funabaşi	city	Funabaşili	curated	Funabashi
+Funafuti	city	Funafutili	wikidata	
+Fuçou	city	Fuçoulu	curated	Fuzhou
+Gaborone	city		wikidata	
+Gaziabad	city	Gaziabadlı	curated	Ghaziabad
+Gazimağusa	city	Gazimağusalı	curated	Famagusta
+Gazne	city	Gazneli	curated	Ghazni
+Gazze	city	Gazzeli	wikidata	Gaza
+Gdansk	city	Gdansklı	curated	
+Gence	city	Genceli	curated	
+Gent	city	Gentli	curated	
+Georgetown	city		wikidata	
+Gevaliyar	city	Gevaliyarlı	curated	Gwalior
+Girne	city	Girneli	curated	Kyrenia
+Gize	city	Gizeli	wikidata	Giza
+Glasgow	city		wikidata	
+Granada	city	Granadalı	curated	
+Graz	city	Grazlı	curated	
+Grenoble	city		curated	
+Grozni	city	Groznili	curated	Grozny
+Guadalajara	city	Guadalajaralı	wikidata	
+Guangçou	city	Guangçoulu	curated	Guangzhou
+Guayaquil	city		wikidata	
+Gucranvala	city	Gucranvalalı	curated	Gujranwala
+Guvahati	city	Guvahatili	curated	Guwahati
+Gvangcu	city	Gvangculu	curated	Gwangju
+Göteborg	city	Göteborglu	wikidata	Gothenburg
+Gözleve	city	Gözleveli	curated	Yevpatoriya,Yevpatoria
+Gümrü	city	Gümrülü	curated	Gyumri
+Gümülcine	city	Gümülcineli	curated	Komotini
+Güzelyurt	city	Güzelyurtlu	curated	
+Habarovsk	city	Habarovsklu	wikidata	Khabarovsk
+Halep	city	Halepli	wikidata	Aleppo
+Halifax	city		curated	
+Hama	city	Hamalı	curated	
+Hamburg	city	Hamburglu	wikidata	
+Han Yunus	city	Han Yunuslu	curated	Khan Yunis
+Hangçou	city	Hangçoulu	curated	Hangzhou
+Hankendi	city	Hankendili	curated	Stepanakert
+Hannover	city	Hannoverli	wikidata	Hanover
+Hanoi	city	Hanoili	wikidata	
+Hanoy	city	Hanoylu	curated	
+Hantı-Mansiysk	city	Hantı-Mansiyskli	curated	Khanty-Mansiysk
+Hanya	city	Hanyalı	curated	Chania
+Harare	city	Harareli	wikidata	
+Harbin	city	Harbinli	wikidata	
+Harkiv	city	Harkivli	wikidata	Kharkiv,Kharkov
+Hartum	city	Hartumlu	wikidata	Khartoum
+Hasavyurt	city	Hasavyurtlu	curated	Khasavyurt
+Haseke	city	Hasekeli	curated	Al-Hasakah,Hasakah
+Hasköy	city	Hasköylü	curated	Haskovo
+Havana	city	Havanalı	wikidata	
+Haydarabad	city	Haydarabadlı	wikidata	Hyderabad
+Hayfa	city	Hayfalı	curated	Haifa
+Haçinohe	city	Haçinoheli	curated	Hachinohe
+Haçioci	city	Haçiocili	curated	Hachioji
+Heidelberg	city	Heidelbergli	curated	
+Helsinki	city	Helsinkili	wikidata	
+Hemedan	city	Hemedanlı	curated	Hamadan
+Herat	city	Heratlı	wikidata	
+Herson	city	Hersonlu	curated	Kherson
+Higaşiosaka	city	Higaşiosakalı	curated	Higashiosaka
+Himeci	city	Himecili	curated	Himeji
+Himki	city	Himkili	curated	Khimki
+Hiroşima	city	Hiroşimalı	wikidata	Hiroshima
+Hive	city	Hiveli	curated	Khiva
+Hmelnitskiy	city	Hmelnitskiyli	curated	Khmelnytskyi
+Hocend	city	Hocendli	curated	Khujand
+Hokand	city	Hokandlı	curated	Kokand
+Honiara	city	Honiaralı	wikidata	
+Honolulu	city	Honolululu	curated	
+Hotan	city	Hotanlı	curated	Khotan
+Houston	city	Houstonlu	wikidata	
+Hovd	city	Hovdlu	curated	Khovd
+Hoy	city	Hoylu	curated	Khoy
+Hudeyde	city	Hudeydeli	curated	Hodeidah
+Huhhot	city	Huhhotlu	curated	Hohhot
+Huiçou	city	Huiçoulu	curated	Huizhou
+Humus	city	Humuslu	wikidata	Homs
+Hurgada	city	Hurgadalı	curated	Hurghada
+Hürremabad	city	Hürremabadlı	curated	Khorramabad
+Hürremşehr	city	Hürremşehrli	curated	Khorramshahr
+Indianapolis	city	Indianapolisli	wikidata	
+Innsbruck	city	Innsbrucklu	curated	
+Jeleznodorojnıy	city	Jeleznodorojnıylı	curated	Zheleznodorozhny
+Jitomir	city	Jitomirli	curated	Zhytomyr
+Johannesburg	city	Johannesburglu	wikidata	
+Kabil	city	Kabilli	wikidata	Kabul
+Kagoşima	city	Kagoşimalı	curated	Kagoshima
+Kahire	city	Kahireli	wikidata	Cairo
+Kakogava	city	Kakogavalı	curated	Kakogawa
+Kaliningrad	city	Kaliningradlı	curated	
+Kalkandelen	city	Kalkandelenli	curated	Tetovo
+Kalküta	city	Kalkütalı	wikidata	Kolkata,Calcutta
+Kamensk-Uralskiy	city	Kamensk-Uralskiyli	curated	Kamensk-Uralsky
+Kampala	city	Kampalalı	wikidata	
+Kamışlı	city	Kamışlılı	curated	Qamishli
+Kanagava	city	Kanagavalı	curated	Kanagawa
+Kanazava	city	Kanazavalı	curated	Kanazawa
+Kandehar	city	Kandeharlı	wikidata	Kandahar
+Kandiye	city	Kandiyeli	curated	Heraklion
+Kanpur	city	Kanpurlu	wikidata	
+Kansas City	city		wikidata	
+Kap Şehri	city		wikidata	
+Karakas	city	Karakaslı	wikidata	
+Karaçi	city	Karaçili	wikidata	Karachi
+Karağandı	city	Karağandılı	wikidata	
+Karlsruhe	city	Karlsruheli	curated	
+Kassel	city	Kasselli	curated	
+Katmandu	city	Katmandulu	wikidata	Kathmandu
+Kaunas	city	Kaunaslı	curated	
+Kavagoe	city	Kavagoeli	curated	Kawagoe
+Kavala	city	Kavalalı	curated	
+Kavasaki	city	Kavasakili	curated	
+Kawasaki	city		wikidata	
+Kazablanka	city	Kazablankalı	wikidata	
+Kazan	city	Kazanlı	wikidata	
+Kazvin	city	Kazvinli	curated	Qazvin
+Kaşan	city	Kaşanlı	curated	Kashan
+Kaşgar	city	Kaşgarlı	curated	Kashgar
+Kaşiva	city	Kaşivalı	curated	Kashiwa
+Kefe	city	Kefeli	curated	
+Kerbela	city	Kerbelalı	curated	Karbala
+Kerkük	city	Kerküklü	curated	Kirkuk
+Kesela	city	Keselalı	curated	Kassala
+Ketta	city	Kettalı	curated	Quetta
+Kiel	city	Kielli	curated	
+Kiev	city	Kievli	wikidata	Kyiv
+Kigali	city	Kigalili	wikidata	
+Kingston	city	Kingstonlu	wikidata	
+Kingstown	city		wikidata	
+Kinşasa	city	Kinşasalı	wikidata	
+Kirmanşah	city	Kirmanşahlı	curated	Kermanshah
+Kitakyuşu	city	Kitakyuşulu	curated	Kitakyushu
+Kişinev	city	Kişinevli	wikidata	Chisinau
+Kobani	city	Kobanili	curated	
+Kobe	city	Kobeli	wikidata	
+Kolombo	city	Kolombolu	wikidata	
+Konakri	city	Konakrili	wikidata	
+Konstantin	city	Konstantinli	curated	
+Kopenhag	city	Kopenhaglı	wikidata	Copenhagen
+Kordoba	city	Kordobalı	curated	
+Kostanay	city	Kostanaylı	curated	
+Koçin	city	Koçinli	wikidata	
+Koşigaya	city	Koşigayalı	curated	Koshigaya
+Krakov	city	Krakovlu	curated	Krakow,Cracow
+Krasnodar	city	Krasnodarlı	wikidata	
+Krıvıy Rih	city	Krıvıy Rihli	curated	Kryvyi Rih
+Kuala Lumpur	city	Kuala Lumpurlu	wikidata	
+Kudüs	city	Kudüslü	wikidata	Jerusalem
+Kum	city	Kumlu	curated	Qom
+Kumamoto	city	Kumamotolu	curated	
+Kunduz	city	Kunduzlu	curated	
+Kunming	city	Kunmingli	wikidata	
+Kuraşiki	city	Kuraşikili	curated	Kurashiki
+Kurtuba	city	Kurtubalı	curated	
+Kutaisi	city	Kutaisili	curated	
+Kyoto	city	Kyotolu	wikidata	
+Kökşetau	city	Kökşetaulu	curated	Kokshetau
+Köln	city	Kölnlü	wikidata	Cologne
+Köstence	city	Köstenceli	curated	
+Kırcaali	city	Kırcaalili	curated	Kardzhali
+Kızıl	city	Kızıllı	curated	Kyzyl
+Kızılorda	city	Kızılordalı	curated	Kyzylorda
+La Paz	city	La Pazlı	wikidata	
+Lagos	city	Lagoslu	wikidata	
+Lahey	city	Laheyli	wikidata	The Hague
+Lahor	city	Lahorlu	wikidata	Lahore
+Lançou	city	Lançoulu	curated	Lanzhou
+Las Vegas	city	Las Vegaslı	wikidata	
+Lazkiye	city	Lazkiyeli	curated	Latakia
+Leeds	city		wikidata	
+Lefkoşa	city	Lefkoşalı	wikidata	Nicosia
+Leipzig	city	Leipzigli	wikidata	
+Leknev	city	Leknevli	curated	Lucknow
+Lenkeran	city	Lenkeranlı	curated	Lankaran
+Libreville	city		wikidata	
+Liciang	city	Licianglı	curated	Lijiang
+Liege	city		curated	
+Lille	city		curated	
+Lilongwe	city		wikidata	
+Lima	city	Limalı	wikidata	
+Linz	city	Linzli	curated	
+Liuçou	city	Liuçoulu	curated	Liuzhou
+Liverpool	city	Liverpoollu	wikidata	
+Lizbon	city	Lizbonlu	wikidata	Lisbon
+Ljubljana	city	Ljubljanalı	wikidata	
+Lodz	city	Lodzlu	curated	
+Londra	city	Londralı	wikidata	London
+Los Angeles	city		curated	
+Lozan	city	Lozanlı	curated	Lausanne
+Luanda	city	Luandalı	wikidata	
+Ludiyana	city	Ludiyanalı	curated	Ludhiana
+Luksor	city	Luksorlu	curated	Luxor
+Lusaka	city	Lusakalı	wikidata	
+Lviv	city	Lvivli	wikidata	
+Lyon	city	Lyonlu	wikidata	
+Lyubertsi	city	Lyubertsili	curated	Lyubertsy
+Maastricht	city	Maastrichtli	curated	
+Madrid	city	Madridli	wikidata	
+Maebaşi	city	Maebaşili	curated	Maebashi
+Mahaçkale	city	Mahaçkaleli	wikidata	Makhachkala
+Mainz	city	Mainzli	curated	
+Maisur	city	Maisurlu	curated	Mysore
+Majuro	city	Majurolu	wikidata	
+Malaga	city	Malagalı	curated	
+Malmö	city	Malmölü	curated	
+Managua	city	Managualı	wikidata	
+Manastır	city	Manastırlı	curated	Bitola
+Manaus	city	Manauslu	wikidata	
+Manchester	city	Manchesterli	curated	
+Mandalay	city		wikidata	
+Manila	city	Manilalı	wikidata	
+Mannheim	city	Mannheimli	curated	
+Maputo	city	Maputolu	wikidata	
+Mar del Plata	city		curated	
+Marakeş	city	Marakeşli	curated	
+Maribor	city	Mariborlu	curated	
+Mariupol	city	Mariupollu	curated	
+Marsilya	city	Marsilyalı	wikidata	Marseille,Marseilles
+Maseru	city	Maserulu	wikidata	
+Maskat	city	Maskatlı	wikidata	Muscat
+Matsuyama	city	Matsuyamalı	curated	
+Mbabane	city		wikidata	
+Medan	city	Medanlı	wikidata	
+Medellin	city	Medellinli	curated	
+Medine	city	Medineli	wikidata	Medina
+Mekke	city	Mekkeli	curated	Mecca
+Meksiko	city	Meksikolu	wikidata	Mexico City
+Melbourne	city		wikidata	
+Memphis	city		wikidata	
+Merakeş	city	Merakeşli	wikidata	Marrakesh,Marrakech
+Merv	city	Mervli	curated	
+Mezarışerif	city	Mezarışerifli	curated	Mazar-i-Sharif,Mazar-e-Sharif
+Meşhed	city	Meşhedli	curated	Mashhad
+Miami	city	Miamili	curated	
+Milano	city	Milanolu	wikidata	
+Milwaukee	city		wikidata	
+Minneapolis	city	Minneapolisli	curated	
+Minsk	city	Minskli	wikidata	
+Misrata	city	Misratalı	curated	
+Mitroviça	city	Mitroviçalı	curated	Mitrovica
+Miyazaki	city	Miyazakili	curated	
+Modena	city	Modenalı	curated	
+Mogadişo	city	Mogadişolu	curated	
+Mogadişu	city	Mogadişulu	wikidata	
+Mombasa	city	Mombasalı	wikidata	
+Monrovia	city	Monrovialı	wikidata	
+Monterrey	city		wikidata	
+Montevideo	city	Montevideolu	wikidata	
+Montreal	city	Montrealli	wikidata	
+Moroni	city	Moronili	wikidata	
+Moskova	city	Moskovalı	wikidata	Moscow
+Mostar	city	Mostarlı	curated	
+Mtsheta	city	Mtshetalı	curated	Mtskheta
+Mumbai	city	Mumbaili	wikidata	
+Muradabad	city	Muradabadlı	curated	Moradabad
+Murmansk	city	Murmansklı	curated	
+Musul	city	Musullu	wikidata	Mosul
+Münbiç	city	Münbiçli	curated	Manbij
+Münih	city	Münihli	wikidata	Munich
+Mıkolayiv	city	Mıkolayivli	curated	Mykolaiv
+Mıtişçi	city	Mıtişçili	curated	Mytishchi
+Naberejnıye Çelnı	city	Naberejnıye Çelnılı	curated	Naberezhnye Chelny
+Nablus	city	Nabluslu	curated	
+Nagano	city	Naganolu	curated	
+Nagasaki	city	Nagasakili	curated	
+Nagazaki	city	Nagazakili	curated	
+Nagoya	city	Nagoyalı	wikidata	
+Nagpur	city	Nagpurlu	wikidata	
+Nahodka	city	Nahodkalı	curated	Nakhodka
+Nahçıvan	city	Nahçıvanlı	curated	Nakhchivan
+Nairobi	city	Nairobili	wikidata	
+Nalçik	city	Nalçikli	curated	Nalchik
+Namangan	city	Namanganlı	curated	
+Nankin	city	Nankinli	wikidata	Nanjing
+Nantes	city		curated	
+Napoli	city	Napolili	wikidata	Naples
+Nara	city	Naralı	curated	
+Nashville	city		wikidata	
+Nassau	city		wikidata	
+Nasıra	city	Nasıralı	curated	Nazareth
+Navabşah	city	Navabşahlı	curated	Nawabshah
+Naypyidaw	city		wikidata	
+Naşik	city	Naşikli	curated	Nashik
+Necef	city	Necefli	curated	Najaf
+New Orleans	city		curated	
+New York	city	New Yorklu	wikidata	
+Neyagava	city	Neyagavalı	curated	Neyagawa
+Ngerulmud	city	Ngerulmudlu	wikidata	
+Niamey	city		wikidata	
+Niigata	city	Niigatalı	curated	
+Nijnekamsk	city	Nijnekamsklı	curated	Nizhnekamsk
+Nijnevartovsk	city	Nijnevartovsklu	curated	Nizhnevartovsk
+Nijniy Novgorod	city	Nijniy Novgorodlu	curated	Nizhny Novgorod,Nizhniy Novgorod,Nizhni Novgorod
+Nijniy Tagil	city	Nijniy Tagilli	curated	Nizhny Tagil
+Niş	city	Nişli	curated	
+Nişabur	city	Nişaburlu	curated	Nishapur
+Nişinomiya	city	Nişinomiyalı	curated	Nishinomiya
+Novi Pazar	city	Novi Pazarlı	curated	
+Novi Sad	city		curated	
+Novosibirsk	city	Novosibirskli	wikidata	
+Novoçerkassk	city	Novoçerkassklı	curated	Novocherkassk
+Nuakşot	city	Nuakşotlu	wikidata	Nouakchott
+Nukus	city	Nukuslu	curated	
+Nürnberg	city	Nürnbergli	wikidata	Nuremberg
+Odessa	city	Odessalı	wikidata	
+Ohri	city	Ohrili	curated	Ohrid
+Okayama	city	Okayamalı	curated	
+Oklahoma City	city		wikidata	
+Omsk	city	Omsklu	wikidata	
+Orehovo-Zuyevo	city	Orehovo-Zuyevolu	curated	Orekhovo-Zuyevo
+Orenburg	city	Orenburglu	wikidata	
+Orlando	city	Orlandolu	curated	
+Osaka	city	Osakalı	wikidata	
+Ostrava	city	Ostravalı	curated	
+Ottava	city	Ottavalı	curated	
+Ottawa	city		wikidata	
+Ouagadougou	city		wikidata	
+Oxford	city		curated	
+Oş	city	Oşlu	curated	Osh
+Padova	city	Padovalı	curated	
+Palembang	city	Palembanglı	wikidata	
+Palermo	city	Palermolu	wikidata	
+Palikir	city	Palikirli	wikidata	
+Paramaribo	city	Paramaribolu	wikidata	
+Paris	city	Parisli	wikidata	
+Parma	city	Parmalı	curated	
+Patna	city	Patnalı	wikidata	
+Pecs	city	Pecsli	curated	
+Pekin	city	Pekinli	wikidata	Beijing
+Perm	city	Permli	wikidata	
+Petersburg	city	Petersburglu	curated	
+Petropavlovsk-Kamçatskiy	city	Petropavlovsk-Kamçatskiyli	curated	Petropavlovsk-Kamchatsky
+Peşaver	city	Peşaverli	wikidata	Peshawar
+Philadelphia	city		curated	
+Phoenix	city		wikidata	
+Phuket	city	Phuketli	curated	
+Pilsen	city	Pilsenli	curated	
+Pire	city	Pireli	curated	Piraeus
+Pirlepe	city	Pirlepeli	curated	Prilep
+Pisa	city	Pisalı	curated	
+Pittsburgh	city		curated	
+Plevne	city	Plevneli	curated	Pleven
+Pnom Pen	city	Pnom Penli	curated	Phnom Penh
+Podgorica	city	Podgoricalı	wikidata	
+Pokara	city	Pokaralı	curated	Pokhara
+Port Louis	city		wikidata	
+Port Moresby	city		wikidata	
+Port Vila	city	Port Vilalı	wikidata	
+Port of Spain	city		wikidata	
+Port-au-Prince	city		wikidata	
+Portland	city	Portlandlı	wikidata	
+Porto	city	Portolu	curated	
+Porto Alegre	city		wikidata	
+Porto-Novo	city	Porto-Novolu	wikidata	
+Potsdam	city	Potsdamlı	curated	
+Poznan	city	Poznanlı	curated	
+Prag	city	Praglı	wikidata	Prague
+Praia	city		wikidata	
+Pretoria	city	Pretorialı	wikidata	
+Prizren	city	Prizrenli	curated	
+Priştine	city	Priştineli	wikidata	Pristina
+Pune	city		wikidata	
+Pyongyang	city	Pyongyanglı	wikidata	
+Quezon City	city		wikidata	
+Quito	city		wikidata	
+Rabat	city	Rabatlı	wikidata	
+Rahim Yar Han	city	Rahim Yar Hanlı	curated	Rahim Yar Khan
+Rakka	city	Rakkalı	curated	Raqqa
+Raleigh	city		wikidata	
+Ramadi	city	Ramadili	curated	
+Ramallah	city		wikidata	
+Ravalpindi	city	Ravalpindili	curated	Rawalpindi
+Raypur	city	Raypurlu	curated	Raipur
+Recife	city		wikidata	
+Refah	city		curated	Rafah
+Rennes	city		curated	
+Reşt	city	Reştli	curated	Rasht
+Riga	city	Rigalı	wikidata	
+Rio de Janeiro	city		wikidata	
+Riyad	city	Riyadlı	wikidata	Riyadh
+Roma	city	Romalı	wikidata	Rome
+Rosario	city	Rosariolu	wikidata	
+Roseau	city		wikidata	
+Rostock	city	Rostocklu	curated	
+Rostov	city	Rostovlu	curated	
+Rostov-na-Donu	city	Rostov-na-Donulu	wikidata	
+Rotterdam	city	Rotterdamlı	wikidata	
+Rusçuk	city	Rusçuklu	curated	
+Ryazan	city	Ryazanlı	wikidata	
+Rıbinsk	city	Rıbinskli	curated	Rybinsk
+Sacramento	city	Sacramentolu	wikidata	
+Saitama	city		wikidata	
+Salt Lake City	city		curated	
+Salzburg	city	Salzburglu	curated	
+Samara	city	Samaralı	wikidata	
+San Diego	city	San Diegolu	wikidata	
+San Francisco	city	San Franciscolu	wikidata	
+San Jose	city		curated	
+San Salvador	city	San Salvadorlu	wikidata	
+Sana	city	Sanalı	curated	Sanaa,Sana'a
+Santa Barbara	city		curated	
+Santa Fe	city		curated	
+Santiago	city	Santiagolu	wikidata	
+Santo Domingo	city	Santo Domingolu	wikidata	
+Sapporo	city	Sapporolu	wikidata	
+Saratov	city	Saratovlu	wikidata	
+Saraybosna	city	Saraybosnalı	wikidata	Sarajevo
+Sargoda	city	Sargodalı	curated	Sargodha
+Sayda	city	Saydalı	curated	Sidon
+Saygon	city	Saygonlu	curated	
+Seattle	city		wikidata	
+Sebha	city	Sebhalı	curated	
+Sebzevar	city	Sebzevarlı	curated	Sabzevar
+Selanik	city	Selanikli	curated	Thessaloniki,Salonica
+Semerkant	city	Semerkantlı	wikidata	Samarkand
+Sendai	city		wikidata	
+Senendec	city	Senendecli	curated	Sanandaj
+Serpuhov	city	Serpuhovlu	curated	Serpukhov
+Seul	city	Seullü	wikidata	Seoul
+Sevilla	city	Sevillalı	curated	Seville
+Sheffield	city	Sheffieldli	wikidata	
+Sidney	city	Sidneyli	wikidata	
+Siena	city	Sienalı	curated	
+Simferopol	city	Simferopollu	curated	
+Sircan	city	Sircanlı	curated	Sirjan
+Sivastopol	city	Sivastopollu	curated	Sevastopol
+Siyalkot	city	Siyalkotlu	curated	Sialkot
+Sofya	city	Sofyalı	wikidata	
+Sohum	city	Sohumlu	curated	Sukhumi
+Soçi	city	Soçili	curated	Sochi
+Split	city	Splitli	curated	
+Sri Jayawardenapura-Kotte	city		wikidata	
+Starıy Oskol	city	Starıy Oskollu	curated	Stary Oskol
+Stockholm	city	Stockholmlu	wikidata	
+Stokholm	city	Stokholmlu	curated	
+Strazburg	city	Strazburglu	curated	Strasbourg
+Stuttgart	city	Stuttgartlı	wikidata	
+Sucre	city		wikidata	
+Sumgayıt	city	Sumgayıtlı	curated	Sumqayit,Sumgait
+Surabaya	city	Surabayalı	wikidata	
+Surat	city	Suratlı	wikidata	
+Suva	city	Suvalı	wikidata	
+Suvon	city	Suvonlu	curated	Suwon
+Suçou	city	Suçoulu	curated	Suzhou
+Sydney	city	Sydneyli	curated	
+São Paulo	city	São Paulolu	curated	
+Süleymaniye	city	Süleymaniyeli	curated	Sulaymaniyah
+Sıktıvkar	city	Sıktıvkarlı	curated	Syktyvkar
+Sızran	city	Sızranlı	curated	Syzran
+Tahran	city	Tahranlı	wikidata	Tehran
+Taif	city	Taifli	curated	
+Taipei	city		wikidata	
+Taldıkorgan	city	Taldıkorganlı	curated	Taldykorgan
+Tallinn	city		wikidata	
+Tampere	city	Tampereli	curated	
+Tanca	city	Tancalı	wikidata	Tangier
+Tartu	city	Tartulu	curated	
+Tartus	city	Tartuslu	curated	
+Taşkent	city	Taşkentli	wikidata	Tashkent
+Tebriz	city	Tebrizli	curated	Tabriz
+Tebük	city	Tebüklü	curated	Tabuk
+Tegucigalpa	city	Tegucigalpalı	wikidata	
+Tel Aviv	city	Tel Avivli	curated	
+Telafer	city	Telaferli	curated	
+Temeşvar	city	Temeşvarlı	curated	
+Thimphu	city		wikidata	
+Thiruvananthapuram	city		wikidata	
+Tientsin	city	Tientsinli	wikidata	Tianjin
+Tiflis	city	Tiflisli	wikidata	Tbilisi
+Tijuana	city	Tijuanalı	wikidata	
+Tikrit	city	Tikritli	curated	
+Tilimsan	city	Tilimsanlı	curated	Tlemcen
+Timbuktu	city	Timbuktulu	curated	
+Tiran	city	Tiranlı	wikidata	Tirana
+Tirmiz	city	Tirmizli	curated	Termez
+Tokorozava	city	Tokorozavalı	curated	Tokorozawa
+Tokuşima	city	Tokuşimalı	curated	Tokushima
+Tokyo	city	Tokyolu	wikidata	
+Tomsk	city	Tomsklu	wikidata	
+Torino	city	Torinolu	wikidata	Turin
+Toronto	city	Torontolu	wikidata	
+Toulouse	city		wikidata	
+Toyohaşi	city	Toyohaşili	curated	Toyohashi
+Trablus	city	Trabluslu	wikidata	Tripoli
+Trablusşam	city	Trablusşamlı	curated	
+Travnik	city	Travnikli	curated	
+Trieste	city	Triesteli	curated	
+Tshinvali	city	Tshinvalili	curated	Tskhinvali
+Tucson	city	Tucsonlu	wikidata	
+Turfan	city	Turfanlı	curated	
+Turku	city	Turkulu	curated	
+Tuzla	city	Tuzlalı	curated	
+Tümen	city	Tümenli	curated	Tyumen
+Türkistan	city	Türkistanlı	curated	Turkestan
+Türkmenbaşı	city	Türkmenbaşılı	curated	
+Udaypur	city	Udaypurlu	curated	Udaipur
+Ufa	city	Ufalı	curated	
+Ujgorod	city	Ujgorodlu	curated	Uzhhorod
+Ulan Batur	city	Ulan Baturlu	wikidata	Ulaanbaatar
+Ulyanovsk	city	Ulyanovsklu	wikidata	
+Uppsala	city	Uppsalalı	curated	
+Urmiye	city	Urmiyeli	curated	Urmia
+Urumçi	city	Urumçili	wikidata	Ürümqi,Urumqi
+Utrecht	city	Utrechtli	curated	
+Vaduz	city	Vaduzlu	wikidata	
+Vakayama	city	Vakayamalı	curated	Wakayama
+Valensiya	city	Valensiyalı	curated	
+Valletta	city		wikidata	
+Valparaiso	city	Valparaisolu	curated	
+Vancouver	city	Vancouverli	wikidata	
+Varna	city	Varnalı	curated	
+Varşova	city	Varşovalı	wikidata	Warsaw
+Vehran	city	Vehranlı	wikidata	
+Velikiy Novgorod	city	Velikiy Novgorodlu	curated	Veliky Novgorod
+Veliko Tırnovo	city	Veliko Tırnovolu	curated	Veliko Tarnovo
+Venedik	city	Venedikli	curated	Venice
+Vençou	city	Vençoulu	curated	Wenzhou
+Verona	city	Veronalı	curated	
+Veyhay	city	Veyhaylı	curated	Weihai
+Vicayavada	city	Vicayavadalı	curated	Vijayawada
+Victoria	city	Victorialı	wikidata	
+Vientiane	city		wikidata	
+Vilnius	city	Vilniuslu	wikidata	
+Vinnitsya	city	Vinnitsyalı	curated	Vinnytsia
+Visakapatnam	city	Visakapatnamlı	curated	Visakhapatnam
+Viyana	city	Viyanalı	wikidata	Vienna
+Vladivostok	city	Vladivostoklu	wikidata	
+Volgograd	city	Volgogradlı	wikidata	
+Voljskiy	city	Voljskiyli	curated	Volzhsky
+Voronej	city	Voronejli	wikidata	Voronezh
+Vuhan	city	Vuhanlı	wikidata	Wuhan
+Vuhu	city	Vuhulu	curated	Wuhu
+Vuşi	city	Vuşili	curated	Wuxi
+Vıborg	city	Vıborglu	curated	Vyborg
+Washington	city	Washingtonlu	wikidata	
+Wellington	city		wikidata	
+Wiesbaden	city		curated	
+Windhoek	city		wikidata	
+Winnipeg	city		wikidata	
+Wuzhong	city		wikidata	
+Yafa	city	Yafalı	curated	Jaffa
+Yakova	city	Yakovalı	curated	
+Yakubabad	city	Yakubabadlı	curated	Jacobabad
+Yalta	city	Yaltalı	curated	
+Yamoussoukro	city		wikidata	
+Yangon	city	Yangonlu	wikidata	
+Yangçou	city	Yangçoulu	curated	Yangzhou
+Yanya	city	Yanyalı	curated	Ioannina
+Yaren	city	Yarenli	wikidata	
+Yarkent	city	Yarkentli	curated	Yarkand
+Yaroslavl	city	Yaroslavllı	wikidata	
+Yaunde	city	Yaundeli	wikidata	
+Yaçiyo	city	Yaçiyolu	curated	Yachiyo
+Yekaterinburg	city	Yekaterinburglu	wikidata	
+Yeni Delhi	city	Yeni Delhili	wikidata	New Delhi
+Yezd	city	Yezdli	curated	Yazd
+Yinçuan	city	Yinçuanlı	curated	Yinchuan
+Yiçang	city	Yiçanglı	curated	Yichang
+Yokkaiçi	city	Yokkaiçili	curated	Yokkaichi
+Yokohama	city	Yokohamalı	wikidata	
+Yoşkar-Ola	city	Yoşkar-Olalı	curated	Yoshkar-Ola
+Yujno-Sahalinsk	city	Yujno-Sahalinskli	curated	Yuzhno-Sakhalinsk
+Zadar	city	Zadarlı	curated	
+Zagreb	city	Zagrebli	wikidata	
+Zahidan	city	Zahidanlı	curated	Zahedan
+Zaho	city	Zaholu	curated	
+Zaporijya	city	Zaporijyalı	wikidata	Zaporizhzhia,Zaporizhia
+Zaragoza	city	Zaragozalı	curated	
+Zencan	city	Zencanlı	curated	Zanjan
+Zerka	city	Zerkalı	curated	Zarqa
+Zürih	city	Zürihli	curated	Zurich
+Çandigar	city	Çandigarlı	curated	Chandigarh
+Çangçou	city	Çangçoulu	curated	Changzhou
+Çangçun	city	Çangçunlu	wikidata	Changchun
+Çangşa	city	Çangşalı	wikidata	Changsha
+Çaoçou	city	Çaoçoulu	curated	Chaozhou
+Çeboksarı	city	Çeboksarılı	curated	Cheboksary
+Çelyabinsk	city	Çelyabinskli	curated	Chelyabinsk
+Çengde	city	Çengdeli	curated	Chengde
+Çengdu	city	Çengdulu	wikidata	Chengdu
+Çengçou	city	Çengçoulu	wikidata	Zhengzhou
+Çennay	city	Çennaylı	wikidata	Chennai
+Çerepovets	city	Çerepovetsli	curated	Cherepovets
+Çerkası	city	Çerkasılı	curated	Cherkasy
+Çerkessk	city	Çerkesskli	curated	Cherkessk
+Çernihiv	city	Çernihivli	curated	Chernihiv
+Çernivtsi	city	Çernivtsili	curated	Chernivtsi
+Çernobil	city	Çernobilli	curated	Chernobyl,Chornobyl
+Çiang May	city	Çiang Maylı	curated	Chiang Mai
+Çiba	city	Çibalı	curated	Chiba
+Çigasaki	city	Çigasakili	curated	Chigasaki
+Çimkent	city	Çimkentli	curated	Shymkent
+Çingdao	city	Çingdaolu	curated	Qingdao
+Çinhuangdao	city	Çinhuangdaolu	curated	Qinhuangdao
+Çita	city	Çitalı	curated	Chita
+Çittagong	city	Çittagonglu	curated	Chittagong
+Çiçihar	city	Çiçiharlı	curated	Qiqihar
+Çongçing	city	Çongçingli	curated	Chongqing
+Çongşan	city	Çongşanlı	curated	Zhongshan
+Çoybalsan	city	Çoybalsanlı	curated	Choibalsan
+Çuançou	city	Çuançoulu	curated	Quanzhou
+Çuhay	city	Çuhaylı	curated	Zhuhai
+Üsküp	city	Üsküplü	wikidata	Skopje
+İbaraki	city	İbarakili	curated	Ibaraki
+İdlib	city	İdlibli	curated	Idlib
+İjevsk	city	İjevskli	wikidata	Izhevsk
+İnçon	city	İnçonlu	curated	Incheon
+İrbid	city	İrbidli	curated	Irbid
+İrkutsk	city	İrkutsklu	wikidata	Irkutsk
+İsfahan	city	İsfahanlı	wikidata	Isfahan
+İskenderiye	city	İskenderiyeli	wikidata	
+İskeçe	city	İskeçeli	curated	Xanthi
+İslamabad	city	İslamabadlı	wikidata	Islamabad
+İvaki	city	İvakili	curated	Iwaki
+İvano-Frankivsk	city	İvano-Frankivskli	curated	Ivano-Frankivsk
+İvanovo	city	İvanovolu	curated	Ivanovo
+İçihara	city	İçiharalı	curated	Ichihara
+İçinomiya	city	İçinomiyalı	curated	Ichinomiya
+Şahtı	city	Şahtılı	curated	Shakhty
+Şam	city	Şamlı	wikidata	Damascus
+Şanghay	city	Şanghaylı	wikidata	Shanghai
+Şantou	city	Şantoulu	curated	Shantou
+Şaoguan	city	Şaoguanlı	curated	Shaoguan
+Şarm el-Şeyh	city	Şarm el-Şeyhli	curated	Sharm El Sheikh
+Şeki	city	Şekili	curated	Sheki
+Şenyang	city	Şenyanglı	curated	Shenyang
+Şençen	city	Şençenli	curated	Shenzhen
+Şeyhupura	city	Şeyhupuralı	curated	Sheikhupura
+Şiamen	city	Şiamenli	curated	Xiamen
+Şian	city	Şianlı	curated	Xi'an,Xian
+Şibuya	city	Şibuyalı	curated	Shibuya
+Şiciaçuang	city	Şiciaçuanglı	curated	Shijiazhuang
+Şikago	city	Şikagolu	wikidata	Chicago
+Şimonoseki	city	Şimonosekili	curated	Shimonoseki
+Şincuku	city	Şincukulu	curated	Shinjuku
+Şining	city	Şiningli	curated	Xining
+Şiraz	city	Şirazlı	curated	Shiraz
+Şizuoka	city	Şizuokalı	curated	Shizuoka
+Şumnu	city	Şumnulu	curated	Shumen
+Şuçou	city	Şuçoulu	curated	Xuzhou
+Şuşa	city	Şuşalı	curated	Shusha
+Şçolkovo	city	Şçolkovolu	curated	Shchyolkovo
+Adriyatik	nature		curated	
+Akdeniz	nature	Akdenizli	curated	Mediterranean
+Alpler	nature		curated	Alps
+Altay	nature	Altaylı	curated	Altai
+Amazon	nature		curated	
+And	nature		curated	
+Apeninler	nature		curated	
+Ararat	nature		curated	
+Atlantik	nature		curated	
+Azak	nature		curated	
+Baykal	nature		curated	Baikal
+Baykal Gölü	nature		curated	Lake Baikal
+Ceyhun	nature		curated	
+Dicle	nature		curated	Tigris
+Dinyeper	nature		curated	Dnieper
+Dinyester	nature		curated	Dniester
+Don	nature		curated	
+Ege	nature	Egeli	curated	Aegean
+Elbruz	nature		curated	
+Everest	nature		curated	
+Fırat	nature		curated	Euphrates
+Ganj	nature		curated	Ganges
+Gobi	nature		curated	
+Hazar	nature		curated	
+Hazar Denizi	nature		curated	Caspian Sea
+Himalayalar	nature		curated	Himalayas
+Hürmüz	nature	Hürmüzlü	curated	Hormuz
+Issık Göl	nature		curated	Issyk-Kul
+Kafkaslar	nature		curated	Caucasus
+Karadeniz	nature	Karadenizli	curated	Black Sea
+Karpatlar	nature		curated	
+Kilimanjaro	nature		curated	
+Kızıldeniz	nature		curated	Red Sea
+Kızılırmak	nature		curated	
+Manş	nature		curated	
+Marmara	nature	Marmaralı	curated	
+Mekong	nature		curated	
+Meriç	nature		curated	
+Missisipi	nature		curated	
+Mississippi	nature		curated	
+Nil	nature		curated	
+Pasifik	nature		curated	
+Pireneler	nature		curated	
+Ren	nature		curated	
+Sahra	nature		curated	
+Sarı Irmak	nature		curated	Yellow River
+Sen	nature		curated	
+Seyhun	nature		curated	
+Sina	nature		curated	
+Süveyş	nature		curated	Suez
+Toroslar	nature		curated	
+Tuna	nature		curated	Danube
+Ural	nature		curated	
+Urallar	nature		curated	
+Volga	nature		curated	
+Yangtze	nature		curated	
+Yenisey	nature		curated	Yenisei
+Yeşilırmak	nature		curated	
+İdil	nature		curated	
+İndus	nature		curated	
+Abhazca	language		cldr	
+Adigece	language		cldr	
+Afrikaanca	language		cldr	
+Akadca	language		curated	
+Alabamaca	language		cldr	
+Almanca	language		cldr	
+Amharca	language		cldr	
+Aniice	language		cldr	
+Anişininice	language		cldr	
+Aragonca	language		cldr	
+Aramice	language		cldr	
+Arapça	language		cldr	
+Arayanice	language		cldr	
+Arnavutça	language		cldr	
+Arpitanca	language		cldr	
+Assamca	language		cldr	
+Asturyasça	language		cldr	
+Atikamekçe	language		cldr	
+Avestçe	language		cldr	
+Aynuca	language		cldr	
+Azerbaycanca	language		curated	
+Azerice	language		curated	
+Açece	language		cldr	
+Balkarca	language		curated	
+Baskça	language		cldr	
+Başkırtça	language		cldr	
+Belarusça	language		cldr	
+Beluçça	language		cldr	
+Bengalce	language		cldr	
+Boşnakça	language		cldr	
+Bretonca	language		cldr	
+Brohice	language		cldr	
+Bulgarca	language		cldr	
+Buryatça	language		cldr	
+Dakotaca	language		cldr	
+Danca	language		cldr	
+Dargince	language		cldr	
+Darice	language		cldr	
+Endonezce	language		cldr	
+Ermenice	language		cldr	
+Esperanto	language		curated	
+Estonca	language		cldr	
+Farsça	language		cldr	
+Felemenkçe	language		cldr	
+Filipince	language		cldr	
+Fince	language		cldr	
+Flamanca	language		cldr	
+Fransızca	language		cldr	
+Gagavuzca	language		cldr	
+Galce	language		cldr	
+Galiçyaca	language		cldr	
+Gilanice	language		cldr	
+Gotça	language		cldr	
+Guçince	language		cldr	
+Göktürkçe	language		curated	
+Güceratça	language		cldr	
+Gürcüce	language		cldr	
+Halkomelemce	language		cldr	
+Haydaca	language		cldr	
+Hemşince	language		curated	
+Hintçe	language		cldr	
+Hititçe	language		cldr	
+Hollandaca	language		curated	
+Hotanca	language		cldr	
+Hupaca	language		cldr	
+Hırvatça	language		cldr	
+Japonca	language		cldr	
+Kabardeyce	language		cldr	
+Kabiliyece	language		cldr	
+Kalmıkça	language		cldr	
+Kangrice	language		cldr	
+Kantonca	language		cldr	
+Karakalpakça	language		cldr	
+Karaçayca	language		curated	
+Karelyaca	language		cldr	
+Katalanca	language		cldr	
+Kazakça	language		cldr	
+Keldanice	language		curated	
+Kernevekçe	language		cldr	
+Kiribatice	language		cldr	
+Kiçece	language		cldr	
+Komorca	language		cldr	
+Korece	language		cldr	
+Korsikaca	language		cldr	
+Krice	language		cldr	
+Krikçe	language		cldr	
+Kumukça	language		cldr	
+Kürtçe	language		cldr	
+Kıptice	language		cldr	
+Kırgızca	language		cldr	
+Kırmançça	language		cldr	
+Lakotaca	language		cldr	
+Latince	language		cldr	
+Lazca	language		cldr	
+Lehçe	language		cldr	
+Letonca	language		cldr	
+Lezgice	language		cldr	
+Ligurca	language		cldr	
+Limburgca	language		cldr	
+Litvanca	language		cldr	
+Livonca	language		cldr	
+Lombardça	language		cldr	
+Lüksemburgca	language		cldr	
+Macarca	language		cldr	
+Makedonca	language		cldr	
+Makuaca	language		cldr	
+Malayca	language		cldr	
+Malgaşça	language		cldr	
+Maltaca	language		cldr	
+Mazenderanca	language		cldr	
+Megrelce	language		cldr	
+Moldovaca	language		cldr	
+Moğolca	language		cldr	
+Napolice	language		cldr	
+Nepalce	language		cldr	
+Nogayca	language		cldr	
+Norveççe	language		cldr	
+Osetçe	language		cldr	
+Osmanlıca	language		curated	
+Pencapça	language		cldr	
+Peştuca	language		cldr	
+Piyemontece	language		cldr	
+Pomakça	language		curated	
+Portekizce	language		cldr	
+Prusyaca	language		cldr	
+Romanca	language		cldr	
+Romanyolca	language		cldr	
+Romanşça	language		cldr	
+Rumence	language		cldr	
+Rusince	language		cldr	
+Rusça	language		cldr	
+Sahurca	language		cldr	
+Samogitçe	language		cldr	
+Sanskritçe	language		curated	
+Sicilyaca	language		cldr	
+Silezyaca	language		cldr	
+Slavca	language		curated	
+Slovakça	language		cldr	
+Slovence	language		cldr	
+Somalice	language		cldr	
+Svahilice	language		curated	
+Sümerce	language		cldr	
+Süryanice	language		cldr	
+Sırpça	language		cldr	
+Tacikçe	language		cldr	
+Tagalogca	language		cldr	
+Tagişçe	language		cldr	
+Tahltanca	language		cldr	
+Talışça	language		cldr	
+Tamilce	language		cldr	
+Tatarca	language		cldr	
+Tatça	language		cldr	
+Tayca	language		cldr	
+Tibetçe	language		cldr	
+Tlingitçe	language		cldr	
+Tsakonca	language		cldr	
+Tuluca	language		cldr	
+Tuvaca	language		cldr	
+Tuvalyanca	language		cldr	
+Türkmence	language		cldr	
+Türkçe	language		cldr	
+Udmurtça	language		cldr	
+Ukraynaca	language		cldr	
+Ulahça	language		cldr	
+Urduca	language		cldr	
+Uygurca	language		cldr	
+Valonca	language		cldr	
+Venedikçe	language		cldr	
+Vietnamca	language		cldr	
+Volofça	language		cldr	
+Votça	language		cldr	
+Yakutça	language		cldr	
+Yapça	language		cldr	
+Yorubaca	language		cldr	
+Yunanca	language		cldr	
+Zazaca	language		cldr	
+Zelandaca	language		cldr	
+Zhuangca	language		cldr	
+Zuluca	language		cldr	
+Zunice	language		cldr	
+Çağatayca	language		cldr	
+Çekçe	language		cldr	
+Çerokice	language		cldr	
+Çeçence	language		cldr	
+Çilkotince	language		cldr	
+Çince	language		cldr	
+Çuvaşça	language		cldr	
+Özbekçe	language		cldr	
+İbranice	language		cldr	
+İngilizce	language		cldr	
+İnguşça	language		cldr	
+İnyupikçe	language		cldr	
+İrlandaca	language		cldr	
+İskoçça	language		cldr	
+İspanyolca	language		cldr	
+İsveççe	language		cldr	
+İtalyanca	language		cldr	
+İzlandaca	language		cldr	
+Şayence	language		cldr	
